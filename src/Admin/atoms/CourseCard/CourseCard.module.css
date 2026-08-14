@@ -1,0 +1,25 @@
+.frame {
+  @apply w-full h-[142px] phone:h-auto  relative px-4 pt-4 pb-2 bg-white rounded-lg border border-[#c2c2c2] flex flex-row;
+}
+.leftPane {
+  @apply w-[10%] h-full  flex justify-center items-center  phone:invisible phone:w-0 phone:h-0;
+}
+.middlePane {
+  @apply w-[80%] h-full flex justify-between flex-col relative phone:w-full;
+}
+.rightPane {
+  @apply w-[10%] h-full  flex justify-end phone:invisible phone:w-0 phone:h-0;
+}
+
+.topArea {
+  @apply w-full h-8 flex justify-between  items-center;
+}
+.courseNameText {
+  @apply text-neutral-800 text-xl mt-6 font-medium;
+}
+.taskContainer {
+  @apply h-6 justify-start items-center  gap-1 mt-6 inline-flex;
+}
+.dateContainer {
+  @apply h-6 justify-start items-center  gap-1 mt-[13.5px] inline-flex;
+}

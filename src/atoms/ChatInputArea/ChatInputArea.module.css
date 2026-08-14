@@ -1,0 +1,15 @@
+.container {
+  @apply flex-1 p-3 rounded-lg outline outline-1 outline-offset-[-1px] outline-neutral-600 inline-flex flex-col justify-center items-center gap-2.5 overflow-hidden bg-white;
+}
+
+.row {
+  @apply self-stretch inline-flex justify-start items-center gap-6;
+}
+
+.inputGroup {
+  @apply flex-1 flex justify-start items-center gap-3;
+}
+
+.textarea {
+  @apply flex-1 justify-start text-neutral-600 text-base leading-6 w-full resize-none outline-none border-none bg-transparent max-h-[6rem] overflow-y-auto;
+}

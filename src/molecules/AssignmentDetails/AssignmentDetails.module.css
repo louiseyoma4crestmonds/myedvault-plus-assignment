@@ -1,0 +1,77 @@
+.style1 {
+  @apply w-full flex flex-col items-start justify-start gap-3 text-[#6B7280];
+}
+
+.style2 {
+  @apply w-full flex flex-col items-start justify-start gap-3;
+}
+
+.style3 {
+  @apply w-full flex flex-col items-start justify-center gap-3;
+}
+
+.style4 {
+  @apply w-full flex flex-row items-start gap-1;
+}
+
+.descriptionstyle5 {
+  @apply relative leading-[150%];
+}
+
+.style5 {
+  @apply relative leading-[150%] whitespace-nowrap;
+  flex: 0 0 50px;
+  /* Fixed width for the label */
+}
+
+.style6 {
+  @apply relative leading-[150%] font-medium text-[#262626];
+  word-break: break-word;
+  /* Ensure long text wraps properly */
+  flex: 1;
+  /* Take remaining space */
+}
+
+.descriptionText {
+  @apply self-stretch text-neutral-800 text-sm font-medium leading-tight whitespace-pre-line;
+}
+
+.style7 {
+  @apply w-full flex flex-col items-start justify-start gap-4;
+}
+
+.style8 {
+  @apply w-full flex flex-col items-start justify-start gap-1;
+}
+
+.style9 {
+  @apply w-full rounded-lg bg-white border border-[#E9E9E9] flex flex-col md:flex-row items-start md:items-center justify-start py-2.5 px-4 gap-4 text-[#262626];
+}
+
+.style10 {
+  @apply w-9 h-9 relative;
+}
+
+.style11 {
+  @apply absolute p-[0.2rem] top-0 left-0 rounded-[4.5px] bg-[#F5F5F5] border border-[#E9E9E9] w-full h-full box-border;
+}
+
+.style12 {
+  @apply flex-1 rounded-lg flex flex-col items-center justify-center;
+}
+
+.style13 {
+  @apply flex flex-col items-start justify-start w-full;
+}
+
+.style14 {
+  @apply flex flex-row items-center justify-center text-xs text-[#7B7B7B];
+}
+
+.style15 {
+  @apply relative leading-[150%] flex items-center;
+}
+
+.style16 {
+  @apply rounded border border-[#4856DD] w-full md:w-auto flex flex-row items-center justify-center md:justify-start py-2 px-2 gap-1 text-sm text-[#4856DD] self-start md:self-auto;
+}

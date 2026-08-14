@@ -1,0 +1,19 @@
+.style1 {
+  @apply flex flex-row items-start justify-start gap-[10px];
+}
+
+.style2 {
+  @apply w-[327px] rounded border border-gray-300 bg-gray-50 box-border flex flex-row items-start justify-start px-4 py-3 focus-within:border-blue-500 transition-colors;
+}
+
+.style3 {
+  @apply relative shrink-0 overflow-hidden;
+}
+
+.style4 {
+  @apply flex-1 bg-transparent border-none focus:outline-none text-sm leading-[125%] text-gray-800 placeholder:text-gray-400;
+}
+
+.style5 {
+  @apply w-[42px] h-[42px] rounded-lg border border-gray-300 bg-[#4856dd] flex items-center justify-center cursor-pointer;
+}

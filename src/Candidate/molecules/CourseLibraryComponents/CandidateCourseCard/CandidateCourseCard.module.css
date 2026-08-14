@@ -1,0 +1,17 @@
+.frame {
+  @apply w-full  border-[0.5px] border-[#C2C2C2] rounded-md shadow-sm flex flex-col justify-between gap-4 pt-[12px] pb-[16px] px-[12px];
+}
+.imageArea {
+  @apply w-full h-[148px] phone:h-[90px] bg-[#EDEEFC66] flex justify-center items-center;
+}
+/* h-12 */
+.title {
+  @apply w-full max-h-12 line-clamp-2  font-bold text-[20px] phone:text-[16px] leading-[135%] phone:leading-[140%] text-[#262626] phone:whitespace-normal phone:truncate;
+}
+/* truncate */
+.fullWidth {
+  @apply w-full;
+}
+.halfWidth {
+  @apply w-1/2;
+}

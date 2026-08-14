@@ -1,0 +1,51 @@
+/* Main Container */
+.container {
+  @apply w-full self-stretch px-4 py-8 bg-white rounded-xl inline-flex flex-col justify-start items-start mt-4 gap-2.5;
+}
+
+/* Content Wrapper */
+.contentWrapper {
+  @apply self-stretch flex flex-col justify-start items-start gap-6;
+}
+
+/* Header Section */
+.header {
+  @apply self-stretch inline-flex justify-between items-center border-b border-neutral-200 pb-4;
+}
+
+/* Desktop Button */
+.desktopButton {
+  @apply hidden sm:block;
+}
+
+.desktopButtonInner {
+  @apply py-2 px-4 rounded outline outline-1 outline-offset-[-1px] text-indigo-600 outline-indigo-600 flex justify-center text-sm font-normal items-center gap-1.5;
+}
+
+/* Loading State */
+.loadingText {
+  @apply text-gray-500;
+}
+
+/* Error State */
+.errorText {
+  @apply text-red-500;
+}
+
+/* Course Cards Container */
+.courseCardsContainer {
+  @apply w-[320px] sm:w-full;
+}
+
+.scrollableContainer {
+  @apply overflow-x-auto sm:overflow-x-visible;
+}
+
+/* Mobile Button */
+.mobileButton {
+  @apply block sm:hidden mt-4 w-full;
+}
+
+.mobileButtonInner {
+  @apply w-full py-2 px-4 rounded outline outline-1 outline-offset-[-1px] text-indigo-600 outline-indigo-600 flex justify-center text-sm font-normal items-center gap-1.5;
+}

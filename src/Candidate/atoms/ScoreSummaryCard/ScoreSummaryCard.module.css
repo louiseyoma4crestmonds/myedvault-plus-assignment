@@ -1,0 +1,19 @@
+.scoreCardContainer {
+  @apply flex flex-row place-content-center gap-x-1;
+}
+
+.scoreCardBadge {
+  @apply flex items-start;
+}
+
+.scoreCardContent {
+  @apply flex flex-row items-center justify-center;
+}
+
+.scoreCardTitle {
+  @apply text-crest-sub-text flex justify-center text-xs;
+}
+
+.scoreNumber {
+  @apply font-medium text-base text-[#3D3D3D];
+}

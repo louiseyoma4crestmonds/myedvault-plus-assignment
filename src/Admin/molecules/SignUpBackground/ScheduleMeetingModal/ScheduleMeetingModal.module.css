@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full  overflow-y-auto flex justify-center;
+}
+.innerFrame {
+  @apply w-[55%] phone:w-full  phone:h-auto phone:mx-2 my-8 pb-4 bg-white rounded-lg;
+}

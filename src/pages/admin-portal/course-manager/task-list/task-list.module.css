@@ -1,0 +1,3 @@
+.frame {
+  @apply w-[99.8%] h-[calc(100vh-140px)] phone:h-[calc(100vh-210px)]  mt-0.5 ml-0.5 flex flex-col justify-center items-center;
+}

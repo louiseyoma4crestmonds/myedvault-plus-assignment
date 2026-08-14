@@ -1,0 +1,27 @@
+.style1 {
+  @apply self-stretch relative flex flex-col justify-start items-start;
+}
+
+.style2 {
+  @apply self-stretch px-4 pt-6 pb-4 border-neutral-200 inline-flex justify-between items-center gap-2 overflow-hidden;
+}
+
+.style3 {
+  @apply flex-1 flex justify-start items-center gap-2 md:gap-12;
+}
+
+.style4 {
+  @apply flex-1 md:w-[465px] self-stretch flex justify-start items-center gap-2;
+}
+
+.style5 {
+  @apply w-6 h-6 px-3 py-[2.40px] bg-red-500 rounded-[96px] flex justify-center items-center;
+}
+
+.style6 {
+  @apply flex items-center gap-2;
+}
+
+.style7 {
+  @apply flex items-center gap-2 md:hidden;
+}

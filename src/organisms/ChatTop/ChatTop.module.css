@@ -1,0 +1,3 @@
+.container {
+  @apply w-full inline-flex justify-start items-center;
+}

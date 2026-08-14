@@ -1,0 +1,3 @@
+.VidHistoryBack {
+  @apply text-lg font-normal text-crest-brown cursor-pointer ml-6;
+}

@@ -1,0 +1,11 @@
+.frame {
+  @apply w-full h-[680px] phone:h-auto flex justify-between gap-x-10 phone:gap-y-10 phone:flex-col;
+}
+/* h-[750px] */
+.leftPane {
+  @apply w-1/2 phone:w-full h-full rounded-3xl relative flex flex-col p-6 phone:pb-0;
+  /* @apply w-1/2 phone:w-full h-full rounded-3xl relative flex flex-col p-6 phone:pb-0; */
+}
+.rightPane {
+  @apply w-1/2 phone:w-full h-full rounded-3xl relative flex flex-col p-6 phone:pb-0;
+}

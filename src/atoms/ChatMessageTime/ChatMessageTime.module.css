@@ -1,0 +1,3 @@
+.text {
+  @apply text-neutral-500 text-sm whitespace-nowrap;
+}

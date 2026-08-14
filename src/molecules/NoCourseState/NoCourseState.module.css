@@ -1,0 +1,7 @@
+.style1 {
+  @apply self-stretch flex flex-col justify-center items-center gap-4;
+}
+
+.style2 {
+  @apply text-center justify-start text-neutral-600 text-xl font-normal leading-loose;
+}

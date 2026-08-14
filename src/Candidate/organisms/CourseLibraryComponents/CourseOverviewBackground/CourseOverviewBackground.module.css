@@ -1,0 +1,38 @@
+.frame {
+  @apply w-screen h-screen bg-[#FAFAFA] phone:flex phone:flex-col;
+}
+
+.titleArea {
+  @apply w-full h-[98px]  flex justify-between items-center px-[48px] bg-white phone:px-[16px];
+}
+
+.titleArea2 {
+  @apply w-full  text-[#262626] text-[36px] font-medium px-4 mt-4 phone:text-[24px];
+}
+
+.overviewFrame {
+  @apply w-full  h-[calc(100vh-105px)]  flex flex-col px-[48px]  overflow-y-auto phone:px-[16px];
+}
+.topPane {
+  @apply w-full phone:h-[53px]  my-4;
+}
+
+.innerFrame {
+  @apply w-full h-full phone:h-auto mt-6 flex justify-between gap-x-[32px]  phone:justify-start phone:flex-col;
+}
+.leftPane {
+  @apply w-[75%] phone:w-full h-full bg-white p-4 flex flex-col;
+}
+.rightPane {
+  @apply w-[25%] phone:w-full h-full bg-white rounded-lg p-[20px];
+}
+
+.tabArea {
+  @apply w-full h-[46px] flex border-b border-b-[#DEDEDE];
+}
+.overviewTab {
+  @apply w-[164px] h-full text-[20px] cursor-pointer text-[#FC4409] border-b border-b-[#FC4409] flex justify-center;
+}
+.moduleTab {
+  @apply w-[164px]  h-[46px] text-[20px] cursor-pointer flex justify-center text-[#555555];
+}

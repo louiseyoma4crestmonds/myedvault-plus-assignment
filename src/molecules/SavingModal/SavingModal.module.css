@@ -1,0 +1,12 @@
+.container {
+  @apply w-[480px] py-12 bg-white rounded-lg outline outline-1 outline-offset-[-0.5px] outline-neutral-200 inline-flex flex-col justify-center items-center gap-6 mx-4 md:mx-0;
+  /* horizontal margin 4 on mobile, reset on medium+ screens */
+}
+
+.imageWrapper {
+  @apply w-[106px] h-[106px] flex justify-center items-center;
+}
+
+.text {
+  @apply text-center justify-center text-neutral-800 text-base font-normal leading-normal;
+}

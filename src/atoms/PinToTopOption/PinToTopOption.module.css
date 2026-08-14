@@ -1,0 +1,7 @@
+.style1 {
+  @apply w-full h-12 px-5 py-4 border-b-[0.40px] border-stone-300 inline-flex justify-start items-center gap-2;
+}
+
+.style2 {
+  @apply justify-start text-neutral-800 text-sm font-normal leading-5;
+}

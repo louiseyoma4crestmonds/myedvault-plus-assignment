@@ -1,0 +1,24 @@
+.certificatePopupWrapper {
+  @apply bg-crest-white w-3/5 rounded-lg pb-12 phone:w-4/5;
+}
+.certificatePopupText {
+  @apply w-full flex justify-center text-2xl text-crest-gray font-bold text-center phone:text-lg;
+}
+.certificatePopupTitle {
+  @apply text-5xl font-extrabold text-crest-black text-center mt-3 phone:text-3xl phone:mt-1;
+}
+.certificatePopupSpan {
+  @apply text-base font-normal text-crest-gray px-48 text-center mt-2 break-words phone:text-sm phone:px-8;
+}
+.certificatePopupBtn {
+  @apply bg-[#9747FF] px-3 py-2 text-base font-normal text-crest-white rounded flex items-center gap-2;
+}
+.certificatePopupBtnDiv {
+  @apply flex justify-center mt-8;
+}
+.downloadButton {
+  @apply flex items-center phone:w-full phone:justify-center py-4 px-5 bg-[#5C35C3] rounded-lg text-crest-white font-semibold;
+}
+.nextButton {
+  @apply flex phone:justify-center py-4 px-9 border border-[#5C35C3] rounded-lg text-[#5C35C3]  font-semibold;
+}

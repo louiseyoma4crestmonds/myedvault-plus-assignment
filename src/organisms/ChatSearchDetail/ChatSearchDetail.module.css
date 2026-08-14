@@ -1,0 +1,15 @@
+.container {
+  @apply w-full max-w-[100vw] sm:w-[523px] bg-white rounded-t-xl sm:rounded-xl shadow-lg border-r border-stone-300 flex flex-col overflow-x-hidden h-full sm:h-[400px];
+}
+
+.scrollArea {
+  @apply min-h-0 flex-1 overflow-y-scroll;
+}
+
+.scrollAreaEmpty {
+  @apply min-h-0 flex flex-1 items-center justify-center overflow-y-scroll;
+}
+
+.resultsWrapper {
+  @apply w-full pt-4;
+}

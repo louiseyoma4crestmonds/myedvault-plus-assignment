@@ -1,0 +1,103 @@
+.style1 {
+  @apply w-full p-4 box-border text-sm text-[#3c3c3c] flex flex-col;
+}
+
+@screen sm {
+  .style1 {
+    @apply flex-row items-center justify-between;
+  }
+}
+
+.style2 {
+  @apply text-[#192435] text-center block mb-4;
+}
+
+@screen sm {
+  .style2 {
+    @apply text-left inline mb-0;
+  }
+}
+
+.style3 {
+  @apply flex items-center gap-4;
+}
+
+.style4 {
+  @apply text-black;
+}
+
+.style5 {
+  @apply relative;
+}
+
+.style6 {
+  @apply h-8 flex items-center justify-between px-3 py-1.5 border border-[#c8ccd2] rounded bg-white shadow-inner;
+}
+
+.style7 {
+  @apply text-[15px] text-[#999fa7];
+}
+
+.style8 {
+  @apply ml-2;
+}
+
+.style9 {
+  @apply absolute z-10 bottom-full mb-1 w-[47px] bg-white border border-[#c8ccd2] rounded shadow-lg max-h-40 overflow-y-auto;
+}
+
+.style10 {
+  @apply px-3 py-1 text-[15px] cursor-pointer hover:bg-gray-100 w-full;
+}
+
+.style11 {
+  @apply bg-[#edeefc] text-[#4856dd] w-full;
+}
+
+.style12 {
+  @apply text-[#999fa7];
+}
+
+.style13 {
+  @apply flex items-center border border-[#555] rounded overflow-hidden ml-auto;
+}
+
+@screen sm {
+  .style13 {
+    @apply ml-0;
+  }
+}
+
+.style14 {
+  @apply p-2 hover:bg-gray-50 transition-colors disabled:opacity-50 w-10 h-10 flex items-center justify-center;
+}
+
+.style15 {
+  @apply w-4 h-4 relative;
+}
+
+.style16 {
+  @apply px-2 py-2 text-[#7b7b7b] flex items-center justify-center min-w-[20px];
+}
+
+.style17 {
+  @apply px-2 py-2 border-x border-[#555] min-w-[30px] h-10 flex items-center justify-center;
+}
+
+.style18 {
+  @apply bg-[#edeefc] text-[#4856dd] font-medium;
+}
+
+.style19 {
+  @apply text-[#7b7b7b] hover:bg-gray-50;
+}
+
+.style20 {
+  @apply mx-auto;
+}
+
+@screen sm {
+  .style20 {
+    @apply ml-0 mx-0;
+  }
+}

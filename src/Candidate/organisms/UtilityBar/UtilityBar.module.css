@@ -1,0 +1,3 @@
+.utilityBarContainer {
+  @apply phone:hidden tablet:hidden   tablet:mt-5 laptop:flex pl-4;
+}

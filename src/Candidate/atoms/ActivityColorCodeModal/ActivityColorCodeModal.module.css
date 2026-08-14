@@ -1,0 +1,14 @@
+.activityColorModalContainer {
+  @apply w-24 h-10 bg-white flex;
+}
+
+.activityModalContainer {
+  @apply w-4 h-4 bg-white rotate-45 flex mr-auto ml-auto -mt-2;
+}
+
+.activityColorOuterContainer {
+  @apply -ml-24 -mt-14;
+}
+.activityColorModalContent {
+  @apply text-xs p-1;
+}

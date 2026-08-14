@@ -1,0 +1,28 @@
+.sidenav1 {
+  @apply w-full flex flex-col items-start justify-start gap-1;
+}
+
+.sidenav2 {
+  @apply w-full rounded flex flex-row items-start justify-start p-3 box-border cursor-pointer transition;
+}
+
+.sidenav2:hover {
+  @apply bg-[#edeefc] text-[#4856dd];
+}
+
+.sidenav3 {
+  @apply w-full rounded bg-[#edeefc] flex items-start justify-start p-3 text-[#4856dd] font-bold cursor-pointer;
+}
+
+.sidenav3:hover {
+  /* No hover effect for selected */
+  @apply bg-[#edeefc] text-[#4856dd];
+}
+
+.sidenav4 {
+  @apply flex-1 relative font-medium flex items-center justify-between w-full;
+}
+
+.chatBadge {
+  @apply ml-auto inline-flex items-center justify-center min-w-[20px] h-5 px-1 bg-[#4856dd] text-white text-xs font-medium rounded-full;
+}

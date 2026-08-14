@@ -1,0 +1,49 @@
+.noteFrame {
+  @apply w-11/12 h-[calc(88vh-7rem)] bg-crest-white rounded-lg px-2 relative;
+}
+
+.titleBar {
+  @apply w-full my-2.5 flex justify-between border-b-2 pb-1 phone:border-none;
+}
+.noteButton {
+  @apply font-bold text-[#4856DD] text-lg;
+}
+.noteButton2 {
+  @apply font-bold text-[#4856DD] text-lg;
+}
+.noteButton3 {
+  @apply font-bold text-[#4856DD] text-lg phone:hidden;
+}
+.allNoteButton {
+  @apply font-normal text-sm cursor-pointer;
+}
+.noteTitle {
+  @apply w-full h-8 border-none outline-none bg-crest-background mt-1.5 rounded-sm px-2;
+}
+.textFrame {
+  @apply w-full h-[calc(80%-6rem)];
+}
+.messageArea {
+  @apply w-full h-[calc(100%-2rem)] bg-crest-background resize-none mt-4 rounded-sm p-2 border-none outline-none;
+}
+.messageArea2 {
+  @apply w-full h-[calc(100%-2rem)] bg-crest-background text-[#3C3C3C] resize-none mt-4 rounded-md p-2 border-none outline-none;
+}
+/* .saveButtonArea {
+  @apply   ;
+} */
+.saveButton {
+  @apply w-full;
+}
+.noteTitle2 {
+  @apply w-full text-lg text-crest-black truncate font-medium;
+}
+.messageBody2 {
+  @apply w-full text-base text-[#818181] font-normal outline-none max-h-[30px]  text-ellipsis truncate overflow-hidden;
+}
+.noteActionWrapper {
+  @apply w-full flex justify-between text-xs mt-2;
+}
+.noteActionWrapper2 {
+  @apply flex justify-between w-full gap-2;
+}

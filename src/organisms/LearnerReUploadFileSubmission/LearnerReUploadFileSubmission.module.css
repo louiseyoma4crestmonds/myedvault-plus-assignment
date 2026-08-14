@@ -1,0 +1,63 @@
+.container {
+  @apply w-[calc(100%-1rem)] sm:w-[90%] md:w-[80%] lg:w-[652px] mx-auto my-4 sm:my-8 bg-white rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 flex flex-col justify-start items-start;
+}
+
+/* Header */
+.header {
+  @apply self-stretch p-6 inline-flex justify-start items-center;
+}
+
+.headerContent {
+  @apply flex-1 flex justify-start items-center;
+}
+
+.title {
+  @apply justify-start text-neutral-800 text-lg font-bold font-['GT_Walsheim_Pro'] leading-relaxed;
+}
+
+.closeButton {
+  @apply cursor-pointer p-1;
+}
+
+/* Dividers */
+.divider {
+  @apply self-stretch h-px bg-neutral-200;
+}
+
+.footerDivider {
+  @apply self-stretch h-px bg-stone-300;
+}
+
+/* Content */
+.content {
+  @apply self-stretch px-4 py-4 flex flex-col justify-start items-start gap-8;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.noFileText {
+  @apply text-neutral-600 text-sm;
+}
+
+/* Footer */
+.footer {
+  @apply self-stretch p-6 inline-flex justify-between items-center;
+}
+
+.backButton {
+  @apply px-8 py-3.5 rounded outline outline-1 outline-offset-[-1px] outline-indigo-600 flex justify-center items-center gap-2.5;
+}
+
+.backButtonInner {
+  @apply text-center justify-center text-indigo-600 text-base font-normal leading-tight;
+}
+
+.uploadButton {
+  @apply px-8 py-3.5 bg-indigo-600 rounded flex justify-center items-center gap-2.5;
+}
+
+.uploadButtonInner {
+  @apply text-center justify-center text-white text-base font-normal leading-tight;
+}

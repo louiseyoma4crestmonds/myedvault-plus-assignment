@@ -1,0 +1,9 @@
+.frame {
+  @apply w-full flex flex-col p-4 h-[300px] overflow-y-auto;
+}
+.selectOption {
+  @apply w-[200px] h-[52px] border border-[#4856DD] text-[#4856DD] rounded-[4px] mt-4 flex items-center justify-center text-[16px];
+}
+.noteListFrame {
+  @apply w-full flex flex-col gap-y-[10px] py-10;
+}

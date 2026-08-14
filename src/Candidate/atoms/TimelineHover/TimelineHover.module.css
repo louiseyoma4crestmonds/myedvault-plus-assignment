@@ -1,0 +1,22 @@
+.timelineHoverContainer {
+  @apply w-5/12 h-3/4 bg-crest-white rounded-md pl-5 pr-4 pb-4 mt-3 pt-4;
+}
+
+.timelineHoverTitle {
+  @apply text-xs font-medium text-crest-dark-brown pb-4;
+}
+
+.timelineHoverDate {
+  @apply text-xs font-normal text-crest-ash101 pb-3;
+}
+
+.timelineHoverLink {
+  @apply text-xs font-normal text-crest-pink underline break-all;
+}
+
+.timelineHoverLinkText {
+  @apply text-xs font-normal text-crest-ash101 w-24;
+}
+.timelineHoverLinkTextContainer {
+  @apply flex mt-3.5;
+}

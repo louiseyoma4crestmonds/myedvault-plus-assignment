@@ -1,0 +1,65 @@
+.container {
+  @apply flex px-2 sm:px-2 py-2 w-full;
+}
+
+.justifyEnd {
+  @apply justify-end;
+}
+
+.justifyStart {
+  @apply justify-start;
+}
+
+.bubble {
+  @apply relative px-3 py-2 rounded-lg max-w-[70%] sm:max-w-md;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.bubbleSender {
+  @apply mr-3 ml-20 rounded-tr-none;
+  background-color: #c6cbf4;
+}
+
+.bubbleReceiver {
+  @apply ml-3 bg-white rounded-tl-none;
+  box-shadow: 0px 2px 6px rgba(225, 225, 225, 0.15);
+}
+
+.tailRight {
+  @apply absolute -right-3 top-0;
+}
+
+.tailLeft {
+  @apply absolute -left-3 top-0;
+}
+
+.contentText {
+  @apply text-neutral-800 text-sm font-normal leading-5 whitespace-pre-wrap break-words w-full;
+}
+
+.deliveredRow {
+  @apply flex justify-start items-center gap-1 mt-1 whitespace-nowrap;
+}
+
+.deliveredText {
+  @apply text-neutral-600 text-sm font-normal leading-5;
+}
+
+.highlighted {
+  outline: 1.5px solid #4f46e5;
+  outline-offset: 14px;
+  border-radius: 0;
+  animation: chat-border-blink 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes chat-border-blink {
+  0%,
+  100% {
+    outline-color: #4f46e5;
+  }
+
+  50% {
+    outline-color: transparent;
+  }
+}

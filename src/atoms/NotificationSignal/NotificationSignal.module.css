@@ -1,0 +1,3 @@
+.notificationsignal {
+  @apply absolute top-[12.92px] left-[27.69px] w-[5.5px] h-[5.5px] bg-[#ff352d] rounded-full z-10;
+}

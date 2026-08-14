@@ -1,0 +1,43 @@
+.cardWrapper {
+  @apply self-stretch sm:mx-0 px-4 py-3 bg-white rounded-lg outline outline-1 outline-offset-[-1px] outline-gray-200 flex flex-col sm:flex-row gap-4;
+}
+
+.fileInfoWrapper {
+  @apply flex flex-row flex-1 items-center gap-4;
+}
+
+.iconContainer {
+  @apply w-12 h-12 relative shrink-0;
+}
+
+.iconBackground {
+  @apply w-12 h-12 left-0 top-0 absolute bg-neutral-100 rounded-md border-[0.75px] border-gray-200;
+}
+
+.iconInner {
+  @apply w-8 h-8 left-[8.25px] top-[8.25px] absolute overflow-hidden;
+}
+
+.fileDetails {
+  @apply flex flex-col justify-center items-start gap-1 min-w-0;
+}
+
+.fileName {
+  @apply text-neutral-800 text-xs sm:text-sm font-bold leading-tight truncate;
+}
+
+.fileSize {
+  @apply text-neutral-500 text-xs sm:text-sm font-normal leading-tight;
+}
+
+.downloadWrapper {
+  @apply sm:w-auto py-1 flex justify-start sm:justify-end;
+}
+
+.downloadButton {
+  @apply w-full sm:w-auto px-4 py-1 text-[#4856DD] text-sm font-normal rounded-lg outline outline-1 outline-offset-[-1px] outline-[#4856DD] flex justify-center items-center gap-1;
+}
+
+.newBadgeContainer {
+  @apply absolute -top-5 -right-2 z-10;
+}

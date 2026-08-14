@@ -1,0 +1,20 @@
+.frame {
+  @apply w-full h-full flex;
+}
+.navArea {
+  @apply w-[198px] h-full bg-crest-white;
+}
+
+.mainPane {
+  @apply w-full phone:w-full h-full;
+}
+.titleBar {
+  @apply w-full h-[8%] text-neutral-700 text-2xl phone:text-lg phone:px-2 font-bold flex items-center px-8;
+}
+.mainContent {
+  @apply w-full h-full phone:h-[99%] flex items-center;
+}
+
+/* h-[92%] */
+
+/* scrollbar scrollbar-thin scrollbar-thumb-gray-900 scrollbar-track-gray-100 */

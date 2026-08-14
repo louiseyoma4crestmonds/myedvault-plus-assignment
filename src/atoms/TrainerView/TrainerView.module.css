@@ -1,0 +1,19 @@
+.style1 {
+  @apply w-full flex flex-col;
+}
+
+.style2 {
+  @apply flex flex-row items-center p-3;
+}
+
+.style3 {
+  @apply w-full h-px bg-gray-200;
+}
+
+.style4 {
+  @apply px-20 py-1 rounded-lg;
+}
+
+.label {
+  @apply leading-[150%] text-xs sm:text-sm text-blue-700 truncate hover:cursor-pointer bg-blue-200 rounded-[5px] px-20 py-1;
+}

@@ -1,0 +1,15 @@
+.style1 {
+  @apply self-stretch text-left;
+}
+
+.style2 {
+  @apply text-indigo-600 text-sm font-normal font-['GT_Walsheim_Pro'] underline leading-5;
+}
+
+.style3 {
+  @apply text-neutral-600 text-sm font-normal font-['GT_Walsheim_Pro'] leading-5;
+}
+
+.style4 {
+  @apply text-blue-600 cursor-pointer hover:underline;
+}

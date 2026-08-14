@@ -1,0 +1,31 @@
+.frame {
+  @apply w-full sticky left-0 top-0 bg-white z-20 flex phone:flex-col justify-between items-center px-36 py-[14px] gap-[32px] phone:gap-0 shadow-sm phone:px-4 phone:justify-start phone:h-[74px];
+}
+
+.mobileNavFrame {
+  @apply w-full bg-white  absolute left-0 top-0 z-20 phone:px-4 py-[20px] transition  delay-150 duration-300 ease-in-out;
+}
+.mobileNavItemsArea {
+  @apply w-full px-4 text-[16px] leading-[150%] pt-8 text-[#555555] flex flex-col gap-y-6;
+}
+.mobileButtonArea {
+  @apply w-full flex mt-8 mb-4 justify-between px-8 gap-x-8;
+}
+.logoArea {
+  @apply inline phone:w-full phone:flex phone:h-auto  phone:justify-between phone:w-full  phone:block;
+}
+.logoArea2 {
+  @apply inline phone:w-full phone:flex  phone:mr-4  phone:h-auto  phone:justify-between phone:w-full  phone:block;
+}
+
+.middleArea {
+  @apply inline text-xl  text-[#555555] flex gap-x-8  phone:invisible phone:w-0;
+}
+
+.rightPane {
+  @apply flex gap-x-4 inline phone:invisible phone:w-0;
+}
+
+.sidebar_header {
+  @apply visible flex  items-center  laptop:hidden tablet:hidden desktop:hidden plasma:hidden;
+}

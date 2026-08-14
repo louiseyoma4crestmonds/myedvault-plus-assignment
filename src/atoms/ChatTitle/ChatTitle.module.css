@@ -1,0 +1,7 @@
+.style1 {
+  @apply left-0 top-0 absolute justify-center text-neutral-800 text-4xl font-medium leading-[54px];
+}
+
+.container {
+  @apply flex-1 h-14 relative;
+}

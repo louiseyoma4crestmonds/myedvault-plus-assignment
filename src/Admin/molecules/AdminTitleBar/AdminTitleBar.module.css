@@ -1,0 +1,7 @@
+.frame {
+  @apply w-full h-16 phone:h-12 flex items-center justify-between px-10 phone:px-2 bg-white phone:justify-start;
+}
+
+.appTitle {
+  @apply phone:w-full phone:text-2xl text-3xl font-bold text-gray-700;
+}

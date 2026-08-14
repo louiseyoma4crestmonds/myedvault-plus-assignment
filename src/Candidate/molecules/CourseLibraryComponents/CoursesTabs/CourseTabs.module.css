@@ -1,0 +1,19 @@
+.frame {
+  @apply w-full inline-block gap-x-3 phone:mt-4  whitespace-break-spaces phone:whitespace-nowrap phone:overflow-x-auto phone:scrollbar-hide;
+}
+.Bnt {
+  @apply h-[52px] phone:h-[45px] text-[16px] m-2 cursor-pointer text-start inline-block   px-[32px] phone:px-[20px] py-[14px] phone:py-[10px] rounded-md  ease-in-out duration-300;
+}
+
+.allTab {
+  @apply text-[#4856DD] bg-[#EDEEFC] border-[#4856DD];
+}
+.notStartedTab {
+  @apply text-[#262626] bg-[#F5F5F5] border-[#262626];
+}
+.inProgressTab {
+  @apply text-[#FC4409] bg-[#FCE7E566] border-[#FC4409];
+}
+.completedTab {
+  @apply text-[#05AA4B] bg-[#EAF5E866] border-[#05AA4B];
+}

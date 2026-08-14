@@ -1,0 +1,19 @@
+.recieptFrame {
+  @apply w-[50%] mx-8 h-auto bg-white rounded-md flex flex-col pb-8 phone:w-full phone:mx-8;
+}
+
+.userName {
+  @apply mt-4 mb-2 text-2xl text-crest-pink text-center font-bold;
+}
+
+.heading {
+  @apply mt-4 text-xl text-crest-pink text-center font-bold;
+}
+
+.text1 {
+  @apply px-8  text-black text-center font-semibold leading-tight mb-2;
+}
+
+.buttonArea {
+  @apply w-full px-20 mt-8 flex flex-row justify-between;
+}

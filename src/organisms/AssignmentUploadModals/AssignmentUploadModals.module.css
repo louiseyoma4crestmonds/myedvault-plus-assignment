@@ -1,0 +1,19 @@
+.style1 {
+  @apply fixed inset-0 z-[50] bg-black bg-opacity-50 flex items-center justify-center;
+}
+
+.style2 {
+  @apply fixed inset-0 z-[60] bg-black bg-opacity-50 flex items-center justify-center;
+}
+
+.style3 {
+  @apply fixed inset-0 z-[300] bg-black bg-opacity-50 flex items-center justify-center;
+}
+
+.style4 {
+  @apply fixed inset-0 z-[70] bg-black bg-opacity-50 flex items-center justify-center p-4;
+}
+
+.style5 {
+  @apply fixed inset-0 z-[80] bg-black bg-opacity-50 flex items-center justify-center;
+}

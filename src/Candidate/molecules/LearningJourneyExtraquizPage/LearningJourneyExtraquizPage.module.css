@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full h-full;
+}
+.bodyContent {
+  @apply mt-12 px-4;
+}

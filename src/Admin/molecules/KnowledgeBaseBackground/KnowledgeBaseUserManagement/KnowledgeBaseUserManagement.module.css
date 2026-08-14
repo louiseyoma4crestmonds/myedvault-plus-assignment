@@ -1,0 +1,9 @@
+.frame {
+  @apply w-full flex flex-col ml-5  phone:mx-0 text-[16px] phone:text-[14px];
+}
+.innerFrame {
+  @apply w-full flex flex-col;
+}
+.highlightfirst {
+  background-color: red; /* Or any other desired highlight color */
+}

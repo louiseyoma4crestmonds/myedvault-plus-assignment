@@ -1,0 +1,5 @@
+.frame {
+}
+.sidebarBrand {
+  @apply cursor-pointer;
+}

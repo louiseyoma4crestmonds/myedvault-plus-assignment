@@ -1,0 +1,11 @@
+.style1 {
+  @apply w-12 h-12 p-2 rounded-full flex justify-center items-center gap-2.5;
+}
+
+.style2 {
+  @apply bg-white;
+}
+
+.style3 {
+  @apply bg-neutral-100;
+}

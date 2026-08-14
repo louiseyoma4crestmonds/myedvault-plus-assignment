@@ -1,0 +1,7 @@
+.banner {
+  @apply flex flex-row justify-between phone:flex-col py-4 border-b;
+}
+
+.title {
+  @apply self-center phone:text-2xl  font-bold text-3xl;
+}

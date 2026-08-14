@@ -1,0 +1,30 @@
+.container {
+  @apply w-full px-4 py-1 bg-white inline-flex justify-start items-center gap-4 shrink-0;
+  position: relative;
+  z-index: 1;
+  box-shadow: none;
+}
+
+.backButton {
+  @apply md:hidden;
+}
+
+.backButtonImage {
+  @apply rounded-full;
+}
+
+.userInfo {
+  @apply flex-1 inline-flex flex-col justify-start items-start gap-[3px];
+}
+
+.userNameWrapper {
+  @apply self-stretch justify-center text-neutral-800 text-xl font-normal leading-6;
+}
+
+.userRoleWrapper {
+  @apply self-stretch justify-center text-neutral-600 text-sm font-normal leading-5;
+}
+
+.moreButton {
+  @apply p-1 bg-neutral-100 rounded flex justify-center items-center cursor-pointer gap-2.5;
+}

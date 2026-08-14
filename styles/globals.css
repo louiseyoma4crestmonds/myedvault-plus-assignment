@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: GT Walsheim Pro;
+  src: local("GT Walsheim Pro Regular"), local("GTWalsheimProRegular"),
+    url("/fonts/GTWalsheimProRegular.woff2") format("woff2"),
+    url("/fonts/GTWalsheimProRegular.woff") format("woff"),
+    url("/fonts/GTWalsheimProRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: GT Walsheim Pro;
+  src: local("GT Walsheim Pro Medium"), local("GTWalsheimProMedium"),
+    url("/fonts/GTWalsheimProMedium.woff2") format("woff2"),
+    url("/fonts/GTWalsheimProMedium.woff") format("woff"),
+    url("/fonts/GTWalsheimProMedium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: GT Walsheim Pro;
+  src: local("GT Walsheim Pro Bold"), local("GTWalsheimProBold"),
+    url("/fonts/GTWalsheimProBold.woff2") format("woff2"),
+    url("/fonts/GTWalsheimProBold.woff") format("woff"),
+    url("/fonts/GTWalsheimProBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@layer base {
+  html {
+    position: relative;
+    font-family: GT Walsheim Pro, sans-serif;
+  }
+}
+
+@layer components {
+  .my-table-spacing {
+    border-spacing: theme("spacing.0");
+    -webkit-border-vertical-spacing: 3rem;
+  }
+}
+
+/* add the code bellow */
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+
+.quill > * {
+  border-color: inherit !important;
+  color: inherit !important;
+}
+.quill > .ql-toolbar {
+  /* border radius of the toolbar */
+  border-radius: 5px 5px 0 0;
+}
+.quill > .ql-container {
+  /* border radius of the container and for font size*/
+  font-size: inherit;
+  border-radius: 0 0 5px 5px;
+}
+.ql-toolbar.ql-snow .ql-picker-label {
+  color: inherit !important;
+  opacity: 0.76;
+}
+.ql-snow .ql-picker {
+  color: inherit !important;
+}
+.quill > .ql-container > .ql-editor {
+  /* height: 250px; */
+  height: 150px;
+}
+.quill > .ql-container > .ql-editor.ql-blank::before {
+  /* for placeholder */
+  color: inherit;
+}
+.ql-snow.ql-toolbar button svg {
+  opacity: 0.76;
+  color: currentColor;
+}
+.ql-snow .ql-stroke {
+  /* for the border of the editor */
+  stroke: currentColor !important;
+}
+.ql-snow .ql-fill {
+  /* for the bg color */
+  fill: currentColor !important;
+}
+.ql-picker-item {
+  /* for dropdown */
+  color: #444 !important;
+}

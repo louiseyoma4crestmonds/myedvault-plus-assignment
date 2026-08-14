@@ -1,0 +1,7 @@
+.activeNavItem {
+  @apply text-sm font-medium text-crest-red border-b-4 rounded-sm border-b-crest-red cursor-pointer;
+}
+
+.notActiveNavItem {
+  @apply text-crest-ash105  border-b-0 cursor-pointer;
+}

@@ -1,0 +1,6 @@
+.frame {
+  @apply w-[557px]  phone:w-[95%]  h-auto bg-crest-white rounded-md px-6 pb-8 pt-4;
+}
+.titleArea {
+  @apply w-full h-14 flex justify-end;
+}

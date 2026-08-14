@@ -1,0 +1,13 @@
+.frame {
+  @apply w-full  bg-white flex flex-col phone:overflow-x-hidden relative;
+}
+.contentArea {
+  @apply w-full flex  px-36 phone:flex-col phone:px-5 phone:pt-6;
+}
+/* pt-[32px] */
+.leftPane {
+  @apply w-[25%] flex justify-center phone:w-full phone:justify-start;
+}
+.rightPane {
+  @apply w-[75%]  phone:w-full phone:pt-6;
+}

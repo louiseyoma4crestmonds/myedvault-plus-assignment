@@ -1,0 +1,29 @@
+.frame {
+  @apply flex phone:h-auto relative justify-between border border-[#F5F5F5] py-2 px-3 text-sm cursor-pointer  active:border-[#808080]  active:cursor-grabbing;
+}
+
+.menuFrame {
+  @apply w-[148px] phone:invisible phone:w-0 phone:h-0 origin-top-right right-6 bg-white top-8 z-10 absolute py-4 border border-[#f0f0f0] rounded-lg;
+}
+.menuFrameInner {
+  @apply flex phone:invisible phone:w-0 phone:h-0 items-center px-4 text-[#262626] text-sm font-normal flex  justify-start items-start;
+}
+.menuFrameDelete {
+  @apply flex phone:invisible phone:w-0 phone:h-0 items-center px-4 text-[#ff2728] text-sm font-normal;
+}
+.phoneFrame {
+  @apply desktop:hidden phone:visible tablet:hidden w-full h-full flex justify-between pr-2;
+}
+/* 
+.draggable-item {
+  padding: 10px;
+  margin: 5px;
+  background-color: #e9e8e8;
+  border: 1px solid #808080;
+  cursor: grab; 
+}
+
+.draggable-item.dragging {
+  opacity: 0.7; 
+  cursor: grabbing;
+}  */

@@ -1,0 +1,35 @@
+.style1 {
+  @apply self-stretch mt-2 flex flex-col justify-start items-center gap-4;
+}
+
+.style2 {
+  @apply self-stretch flex flex-col justify-center items-start gap-1;
+}
+
+.style3 {
+  @apply self-stretch inline-flex justify-start items-center gap-1;
+}
+
+.style4 {
+  @apply flex-1 flex justify-between items-center;
+}
+
+.style5 {
+  @apply justify-start text-neutral-800 text-sm font-bold leading-tight;
+}
+
+.style6 {
+  @apply justify-start text-gray-500 text-xs font-normal leading-none;
+}
+
+.style7 {
+  @apply self-stretch inline-flex justify-start items-start gap-2;
+}
+
+.style8 {
+  @apply justify-start text-gray-500 text-base font-normal leading-normal;
+}
+
+.style9 {
+  @apply self-stretch h-0 outline outline-1 outline-offset-[-0.50px] outline-gray-100;
+}

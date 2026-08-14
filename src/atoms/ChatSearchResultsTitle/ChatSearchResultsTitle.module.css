@@ -1,0 +1,3 @@
+.title {
+  @apply text-neutral-800 text-xl font-medium leading-8;
+}

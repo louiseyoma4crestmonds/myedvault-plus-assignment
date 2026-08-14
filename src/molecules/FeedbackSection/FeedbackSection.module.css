@@ -1,0 +1,27 @@
+.emptyState {
+  @apply w-full h-52 inline-flex flex-col justify-center items-center gap-4;
+}
+
+.emptyStateText {
+  @apply self-stretch text-center justify-start text-neutral-500 text-base font-normal font-['GT_Walsheim_Pro'] leading-normal;
+}
+
+.emptyStateButton {
+  @apply text-center justify-center text-indigo-600 text-sm font-normal px-6 py-2 rounded outline outline-1 outline-offset-[-1px] outline-indigo-600 inline-flex items-center gap-2.5;
+}
+
+.feedbackContainer {
+  @apply w-full flex flex-col gap-4;
+}
+
+.feedbackItem {
+  @apply w-full p-3 rounded-lg outline outline-1 outline-offset-[-1px] outline-gray-200 flex flex-col gap-2;
+}
+
+.statusBadge {
+  @apply w-[120px] p-2 rounded inline-flex justify-center items-center gap-1;
+}
+
+.statusText {
+  @apply text-[10px] font-medium leading-none;
+}

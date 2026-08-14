@@ -1,0 +1,3 @@
+import LeaveAssignmentToCourseManagerConfirmation from "./LeaveAssignmentToCourseManagerConfirmation";
+
+export default LeaveAssignmentToCourseManagerConfirmation;

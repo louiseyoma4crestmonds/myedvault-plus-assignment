@@ -1,0 +1,10 @@
+.frame {
+  @apply w-full h-full  phone:overflow-y-auto px-8 phone:px-2;
+}
+
+.pageTitle {
+  @apply w-full h-[5%] flex items-center text-2xl font-bold text-[#3c3c3c] my-4;
+}
+.innerFrame {
+  @apply w-full  h-[85%] bg-crest-white rounded-lg px-14 phone:px-4 py-6 mt-2 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-500 scrollbar-track-gray-200;
+}

@@ -1,0 +1,29 @@
+.frame {
+  @apply w-3/5 h-[70%] rounded-lg mt-10 flex flex-row shadow-md phone:w-full phone:mx-4 phone:flex-col;
+}
+
+.leftPane {
+  @apply w-2/5 h-full bg-orange-100 rounded-tl-lg phone:rounded-tr-lg rounded-bl-lg phone:rounded-bl-none phone:rounded-br-none flex flex-col phone:w-full phone:h-auto;
+}
+
+.rightPane {
+  @apply w-3/5 h-full bg-crest-white rounded-tr-lg rounded-br-lg phone:rounded-tr-none px-10 phone:px-6 phone:w-full;
+}
+.leftInnerFrame {
+  @apply w-full h-[calc(100%-12px)];
+}
+.introText {
+  @apply text-3xl font-bold text-crest-black text-center mt-20 phone:mt-8;
+}
+.topicText {
+  @apply text-base text-crest-black mt-12 phone:mt-4;
+}
+.topicText2 {
+  @apply text-3xl font-bold text-crest-black mt-4 phone:text-2xl phone:mt-1;
+}
+.textStyle3 {
+  @apply ml-2 h-7;
+}
+.bottonArea {
+  @apply w-full mt-10 phone:mt-8 flex gap-8 justify-start  flex-col phone:justify-start phone:flex-col phone:items-start;
+}

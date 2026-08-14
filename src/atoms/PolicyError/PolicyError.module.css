@@ -1,0 +1,7 @@
+.container {
+  @apply flex justify-center items-center py-20;
+}
+
+.text {
+  @apply text-red-500 text-lg;
+}

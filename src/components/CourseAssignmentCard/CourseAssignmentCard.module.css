@@ -1,0 +1,37 @@
+.coursesWrapper {
+  @apply self-stretch flex gap-4 overflow-x-auto sm:overflow-x-visible;
+}
+
+.courseCard {
+  @apply min-w-[260px] sm:min-w-0 flex-1 p-4 bg-white rounded-xl outline outline-1 outline-neutral-200 inline-flex flex-col justify-center items-start gap-2.5;
+
+  box-shadow: 4px 6px 16px 0px rgba(0, 0, 0, 0.05);
+}
+
+.courseHeader {
+  @apply self-stretch inline-flex justify-start items-center gap-5;
+}
+
+.courseContent {
+  @apply flex-1 self-stretch inline-flex flex-col justify-start items-start gap-4;
+}
+
+.courseTitleWrapper {
+  @apply self-stretch flex flex-col justify-start items-start gap-2;
+}
+
+.courseTitle {
+  @apply self-stretch justify-center text-neutral-800 text-lg font-medium leading-snug;
+}
+
+.courseFooter {
+  @apply self-stretch inline-flex justify-between items-center flex-wrap content-center;
+}
+
+.footerInfo {
+  @apply py-1 rounded-lg flex justify-start items-center gap-1;
+}
+
+.footerText {
+  @apply justify-start text-neutral-400 text-sm font-normal leading-tight;
+}

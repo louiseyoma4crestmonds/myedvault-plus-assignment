@@ -1,0 +1,9 @@
+.frame {
+  @apply w-full  relative;
+}
+.bankStepArea {
+  @apply ml-12 mt-8 text-black phone:ml-4 md:ml-6;
+}
+.boldText {
+  @apply font-bold;
+}

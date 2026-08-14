@@ -1,0 +1,49 @@
+.navFrame {
+  @apply select-none;
+}
+.navLink {
+  @apply flex items-center gap-2 px-2 py-1;
+}
+
+/* .navLink svg {
+  @apply fill-crest-sub-text;
+} */
+
+.navLink:hover,
+.navLink:hover {
+  @apply rounded-lg bg-[#C6CBF4] px-2 py-1;
+}
+
+.navLinkActive:hover,
+.navLinkActive:hover {
+  @apply rounded-lg bg-[#C6CBF4] px-3 py-1.5;
+}
+
+.navLinkActive,
+.navLinkActive {
+  @apply w-full  rounded-lg bg-[#4856DD] text-crest-white px-3 py-1.5;
+}
+
+/* .navLinkActive svg {
+  @apply ml-2;
+} */
+
+/* 
+.navLinkText {
+  @apply ml-3 text-crest-sub-text;
+} */
+.subItems {
+  @apply w-full h-auto flex items-center py-1 pl-4  text-[#3C3C3C]  rounded-md hover:bg-[#C6CBF4]  mt-2 cursor-pointer;
+}
+.subItemsActive {
+  @apply w-full h-auto flex items-center py-1 pl-4  text-[#3C3C3C]  rounded-md hover:bg-[#C6CBF4] hover:text-crest-red mt-2 cursor-pointer;
+}
+.subItemsInActive {
+  @apply w-full h-auto flex items-center pl-4 py-1  text-[#3C3C3C] rounded-md hover:bg-[#C6CBF4]  mt-2 cursor-default text-crest-sub-text;
+}
+.subItemsCompleted {
+  @apply w-full h-auto flex items-center pl-4 py-1  text-[#3C3C3C] rounded-md hover:bg-[#C6CBF4]  mt-2 cursor-pointer text-black;
+}
+.subItemsSelected {
+  @apply w-full h-auto flex items-center py-1 pl-4 bg-[#EDEEFC] text-[16px] font-medium text-[#4856DD] rounded-md hover:bg-[#C6CBF4] hover:text-[#3C3C3C] mt-2 cursor-pointer;
+}

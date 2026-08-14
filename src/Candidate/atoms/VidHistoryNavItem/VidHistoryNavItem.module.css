@@ -1,0 +1,6 @@
+.vidHistoryNavActive {
+  @apply text-lg border-b-4 border-b-[#F27A53] font-medium text-crest-brown cursor-pointer phone:text-sm;
+}
+.vidHistoryNavNotActive {
+  @apply border-b-2 font-normal text-lg cursor-pointer hover:text-crest-red phone:text-sm;
+}

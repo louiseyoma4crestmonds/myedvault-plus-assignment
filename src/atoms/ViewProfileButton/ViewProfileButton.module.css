@@ -1,0 +1,9 @@
+.container {
+  @apply self-stretch px-6 py-3 rounded outline outline-1 outline-offset-[-1px] inline-flex justify-center items-center gap-1.5 cursor-pointer;
+  outline-color: #4856dd;
+}
+
+.text {
+  @apply text-center justify-center text-sm font-normal leading-4;
+  color: #4856dd;
+}

@@ -1,0 +1,7 @@
+.container {
+  @apply rounded border border-[#dedede] bg-[#f9fafb] flex items-center px-4 gap-2 focus-within:outline-none focus-within:border-blue-500 focus-within:bg-white;
+}
+
+.defaultSize {
+  @apply w-96 h-10;
+}

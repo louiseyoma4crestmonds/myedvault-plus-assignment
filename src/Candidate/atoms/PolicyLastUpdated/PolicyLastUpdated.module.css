@@ -1,0 +1,7 @@
+.container {
+  @apply self-start sm:self-end px-5 py-3 bg-neutral-100 rounded-3xl border-l-4 border-r-4 border-t-[0.60px] border-b-[0.60px] border-neutral-800 inline-flex justify-center items-center gap-1;
+}
+
+.text {
+  @apply text-center justify-start text-neutral-800 text-base font-normal font-['GT_Walsheim_Pro'] leading-5;
+}

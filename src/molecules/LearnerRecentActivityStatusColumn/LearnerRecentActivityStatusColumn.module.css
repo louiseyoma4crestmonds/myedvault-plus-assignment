@@ -1,0 +1,7 @@
+.container {
+  @apply w-full flex flex-col text-sm items-start justify-start;
+}
+
+.empty {
+  @apply p-4 text-gray-500 text-sm;
+}

@@ -1,0 +1,21 @@
+export type ObjectiveCardProps = {
+  title: string;
+  index: number;
+  timeForQuiz?: string;
+  image?: any;
+  status: string | JSX.Element;
+  duration: string;
+  coins: number;
+  attempts: number;
+  score: number;
+  currentTask: any;
+  // userTasks:any;
+  gotoLearningPage: (taskId: number) => void;
+  setShowModal: (arg: boolean) => void;
+  setModalValue: (arg: any) => void;
+  blinkState: boolean;
+  isMobile?: boolean;
+  courseStarted: number;
+  userToken: string;
+  userMainId: number;
+};

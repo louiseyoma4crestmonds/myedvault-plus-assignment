@@ -1,0 +1,3 @@
+.trialSection {
+  @apply w-full h-full bg-yellow300 px-4 py-2 phone:mb-5;
+}

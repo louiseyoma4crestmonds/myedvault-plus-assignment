@@ -1,0 +1,28 @@
+.progressBarFrame {
+  @apply w-full flex;
+}
+
+.progressRightPane {
+  @apply w-full h-[6px] flex justify-between items-center;
+}
+.progressInnerFrame {
+  @apply w-full h-full phone:w-full bg-gray-300 rounded-md;
+}
+.greenBar {
+  @apply h-4 bg-crest-green p-0.5 text-center text-xs font-medium leading-none  rounded-lg;
+}
+.percentageValue {
+  @apply text-[14px] phone:text-[10px] text-[#555555];
+}
+
+.sideDisplay {
+  @apply font-bold text-[18px] text-[#262626] flex-row justify-center items-center gap-x-2;
+}
+
+/* 
+.progressBar{
+  width: 23%;
+  height: 100%;
+  border-radius: 10px;
+  background-color: rgb(10, 158, 10);
+} */

@@ -1,0 +1,11 @@
+.style1 {
+  @apply w-full bg-gray-50 flex flex-row items-center p-4 text-xs text-[#3c3c3c] border-y border-gray-300 sm:border-0;
+}
+
+.style2 {
+  @apply uppercase leading-[150%] text-[0.7rem] sm:text-xs;
+}
+
+.style3 {
+  @apply ml-2 cursor-pointer;
+}

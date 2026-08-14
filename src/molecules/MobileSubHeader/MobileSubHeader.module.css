@@ -1,0 +1,19 @@
+.style1 {
+  @apply flex md:hidden w-full relative flex-row items-center justify-between px-4 py-1 text-left text-sm text-[#4856dd] border-b border-[#f0f0f0];
+}
+
+.style2 {
+  @apply relative;
+}
+
+.style3 {
+  @apply flex flex-row items-center justify-end gap-4;
+}
+
+.style4 {
+  @apply flex flex-row items-center justify-start gap-1 text-base text-[#3c3c3c];
+}
+
+.style5 {
+  @apply relative;
+}

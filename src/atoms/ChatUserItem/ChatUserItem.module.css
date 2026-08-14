@@ -1,0 +1,19 @@
+.style1 {
+  @apply px-3 py-2 flex items-center gap-3 border-b border-stone-200 hover:bg-stone-50 cursor-pointer;
+}
+
+.style2 {
+  @apply w-14 h-14 rounded-full border border-neutral-300;
+}
+
+.style3 {
+  @apply flex-1 flex flex-col;
+}
+
+.style4 {
+  @apply text-neutral-800 text-base font-medium leading-6;
+}
+
+.style5 {
+  @apply text-neutral-600 text-sm leading-5 truncate;
+}

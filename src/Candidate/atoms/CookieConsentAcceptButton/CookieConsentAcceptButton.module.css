@@ -1,0 +1,7 @@
+.button {
+  @apply px-12 py-3.5 bg-blue500 rounded-2xl flex justify-center items-center gap-2.5;
+}
+
+.text {
+  @apply text-center justify-center text-white text-lg font-normal leading-7;
+}

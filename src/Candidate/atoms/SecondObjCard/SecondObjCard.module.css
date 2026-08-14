@@ -1,0 +1,14 @@
+.secondObjCardFrame {
+  @apply rounded-lg border  bg-[#F5F5F5] flex px-8 py-3 justify-between phone:justify-start phone:flex-col cursor-default items-center phone:items-start phone:px-4 phone:py-1.5;
+}
+
+.blinkBorder {
+  @apply border-[#FF0000] border-solid animate-pulse;
+}
+.normalBorder {
+  @apply border-[#C2C2C2];
+}
+
+.secondObjCardDiv {
+  @apply flex gap-4 items-center phone:gap-1;
+}

@@ -1,0 +1,7 @@
+.rowWrapper {
+  @apply self-stretch flex flex-wrap justify-start items-center gap-4;
+}
+
+.courseItem {
+  @apply flex-1 min-w-[200px] max-w-[calc(25%-12px)];
+}

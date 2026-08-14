@@ -1,0 +1,22 @@
+.frame {
+  @apply phone:w-[95%]  rounded-[24px] phone:rounded-[12px]  flex flex-col bg-white;
+}
+/* [640px] */
+.topArea {
+  @apply w-[640px] phone:w-full h-[227px] phone:h-auto relative phone:-mt-1;
+}
+.bottomArea {
+  @apply w-full flex flex-col justify-center items-center mt-4 mb-10;
+}
+.congratText {
+  @apply w-[431px] phone:w-[80%] h-[40px] text-[#919191] mt-4 text-center;
+}
+.bottonArea {
+  @apply w-full h-[48px]  phone:h-auto  flex justify-center  items-center mt-10 gap-x-4;
+}
+.innerBottonArea {
+  @apply w-full phone:w-[90%]  flex justify-center  items-center mt-10 gap-x-4  phone:flex-col phone:gap-y-4;
+}
+.bottomSpace {
+  @apply w-full h-[50px];
+}

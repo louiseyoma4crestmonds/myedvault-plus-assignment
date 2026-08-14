@@ -1,0 +1,12 @@
+.frame {
+  @apply w-full h-full bg-white p-4 phone:px-0 phone:pt-0;
+}
+/* .titleArea{
+    @apply w-full  text-[#262626] text-[36px] font-medium
+} */
+.moduleArea {
+  @apply w-full flex flex-col gap-y-4  mt-6;
+}
+/* .moduleArea {
+  @apply w-full h-[95%] flex flex-col gap-y-4 overflow-y-auto mt-6;
+} */

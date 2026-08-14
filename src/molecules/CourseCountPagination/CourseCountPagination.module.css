@@ -1,0 +1,51 @@
+.style1 {
+  @apply w-full relative flex flex-row items-center justify-start p-4 box-border gap-[10px] text-left text-sm text-[#3c3c3c];
+}
+
+.style2 {
+  @apply flex flex-row;
+}
+
+.style3 {
+  @apply w-[104px] mt-1 mr-2 relative h-8 text-[#192435];
+}
+
+.style4 {
+  @apply absolute top-[6px] left-[4px] leading-5;
+}
+
+.style5 {
+  @apply absolute top-[0.5px] left-[48px] w-14 h-8 flex flex-col items-start justify-start text-[15px] text-[#999fa7];
+}
+
+.style6 {
+  @apply flex-1 w-full overflow-hidden flex flex-col items-start justify-start;
+}
+
+.style7 {
+  @apply w-full flex-1 shadow-[inset_0px_1px_2px_rgba(42, 54, 71, 0.08)] rounded border border-[#c8ccd2] bg-white overflow-hidden flex flex-col items-start justify-center py-[6px] px-0;
+}
+
+.style8 {
+  @apply w-full overflow-hidden flex flex-row items-center justify-start px-2;
+}
+
+.style9 {
+  @apply flex-1 overflow-hidden flex flex-row items-start justify-start pr-2;
+}
+
+.style10 {
+  @apply relative leading-[120%];
+}
+
+.style11 {
+  @apply rounded border border-[#555] overflow-hidden flex flex-row items-center justify-start text-center text-[#4856dd];
+}
+
+.style12 {
+  @apply bg-[#edeefc] border border-[#555] flex flex-col items-center justify-center py-[9px] px-[12px];
+}
+
+.style13 {
+  @apply relative leading-[150%] font-medium;
+}

@@ -1,0 +1,15 @@
+.modal {
+  @apply max-w-[792px] mx-4 bg-white rounded-md shadow-[0px_16px_40px_0px_rgba(145,145,145,0.18)];
+}
+
+.inner {
+  @apply p-6 sm:p-8 inline-flex flex-col justify-start items-start gap-8;
+}
+
+.header {
+  @apply self-stretch flex flex-col justify-start items-center gap-2;
+}
+
+.actions {
+  @apply flex flex-row justify-start items-center gap-3;
+}

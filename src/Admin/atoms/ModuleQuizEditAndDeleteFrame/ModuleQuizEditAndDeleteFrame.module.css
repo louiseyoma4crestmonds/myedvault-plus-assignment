@@ -1,0 +1,3 @@
+.frame {
+  @apply w-full h-14 border-b mt-2 bg-white mb-2 border-neutral-200  rounded-lg flex justify-between items-center px-6  text-[#3c3c3c] text-base font-medium leading-normal;
+}

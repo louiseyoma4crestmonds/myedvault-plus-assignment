@@ -1,0 +1,3 @@
+.style1 {
+  @apply relative font-medium leading-[120%] text-xl sm:text-2xl text-center;
+}

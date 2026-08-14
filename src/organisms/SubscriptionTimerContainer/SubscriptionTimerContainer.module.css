@@ -1,0 +1,12 @@
+.frame {
+  @apply w-3/5 h-auto  absolute top-0 mb-10 mt-4 flex flex-col justify-center phone:w-full;
+}
+.innerFrame {
+  @apply w-full  h-auto  shadow flex flex-col mb-10 mt-4  phone:w-[95%] phone:mt-8 phone:flex phone:justify-center;
+}
+.bottonArea {
+  @apply w-full h-12  flex justify-end phone:ml-2;
+}
+.frameBackground {
+  @apply w-full bg-crest-white phone:rounded-lg md:rounded-lg phone:ml-2;
+}

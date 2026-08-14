@@ -1,0 +1,3 @@
+import SelectLearningObjectiveFormatModal from "./SelectLearningObjectiveFormatModal";
+
+export default SelectLearningObjectiveFormatModal;

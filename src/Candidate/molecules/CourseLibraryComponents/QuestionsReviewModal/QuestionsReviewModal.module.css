@@ -1,0 +1,12 @@
+.frame {
+  @apply w-[45%] phone:w-[95%] bg-white rounded-[8px] p-8 phone:px-4 flex flex-col gap-y-[24px];
+}
+.titleArea {
+  @apply w-full h-[48px] border-b-[1px] border-[#C2C2C2] flex justify-between items-center;
+}
+.failedQuestionFrame {
+  @apply w-full h-[48px] phone:h-auto phone:px-[16px] phone:py-[12px] phone:rounded-[4px] bg-[#FFEAEE] border-[1px] border-[#FF2728] flex items-center px-[16px] gap-x-[12px];
+}
+.frame2 {
+  @apply w-full flex flex-col gap-y-[16px]  h-[200px] overflow-y-auto;
+}

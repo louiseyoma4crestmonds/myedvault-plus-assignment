@@ -1,0 +1,6 @@
+.frame {
+  @apply w-[50%] phone:w-full phone:mx-4 h-auto bg-crest-white rounded-lg py-16;
+}
+.downloadButton {
+  @apply flex items-center phone:w-[90%] phone:justify-center py-4 px-20 bg-[#5C35C3] rounded-lg text-crest-white text-lg;
+}

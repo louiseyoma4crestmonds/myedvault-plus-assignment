@@ -1,0 +1,62 @@
+.frame {
+  @apply w-3/5 h-[75%] phone:h-[85%]  mt-10 rounded-lg bg-crest-white flex flex-row phone:w-full phone:mx-4;
+}
+
+.leftPane {
+  @apply w-2/5 h-full phone:invisible phone:w-0 phone:h-0 bg-orange-100 rounded-tl-lg rounded-bl-lg flex flex-col;
+}
+
+.rightPane {
+  @apply w-3/5 h-full bg-crest-white rounded-tr-lg rounded-br-lg px-10 rounded-l-lg phone:w-full phone:px-4;
+}
+.rightPaneInner {
+  @apply w-full h-full;
+}
+.leftInnerFrame {
+  @apply w-full h-full flex justify-center;
+}
+.topArea {
+  @apply w-full h-auto flex flex-col;
+}
+.lineRule {
+  @apply w-full border border-crest-gray mt-4 border-opacity-50;
+}
+.middleArea {
+  @apply w-full mt-4 flex flex-row;
+}
+.middleArea2 {
+  @apply w-full h-16 mt-12 flex flex-row;
+}
+.middleLeft {
+  @apply w-4/5;
+}
+.middleRight {
+  @apply w-1/5 flex justify-center;
+}
+.textStyle1 {
+  @apply text-sm text-crest-gray font-normal;
+}
+.textStyle2 {
+  @apply text-2xl text-crest-black font-bold;
+}
+.middleArea2Slice {
+  @apply w-[30%] h-full;
+}
+.middleArea2SliceB {
+  @apply w-[40%] h-full border-r-2 border-l-2 border-crest-gray border-opacity-50 flex justify-center;
+}
+.textStyle3 {
+  @apply text-3xl text-crest-black font-bold ml-6;
+}
+.textStyle3a {
+  @apply text-3xl text-crest-black font-bold w-full flex justify-center;
+}
+.textStyle4 {
+  @apply text-crest-red font-bold;
+}
+.bottomArea {
+  @apply w-full h-20 mt-10;
+}
+.imageStyl1 {
+  @apply w-full h-auto;
+}

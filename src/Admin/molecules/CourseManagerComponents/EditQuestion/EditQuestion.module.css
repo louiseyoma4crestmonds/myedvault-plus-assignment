@@ -1,0 +1,30 @@
+.frame {
+  @apply w-full h-full mb-8;
+}
+.innerFrame {
+  @apply w-full bg-white pt-10 px-8 phone:px-2  rounded-lg border-zinc-100;
+}
+.questionHolder {
+  @apply w-full mb-4;
+}
+
+.questionTitleBar {
+  @apply w-full h-14  bg-neutral-100 rounded-lg flex justify-between items-center px-6  text-neutral-700 text-base font-bold leading-normal;
+}
+
+.pastQuestionFrame {
+  @apply w-full bg-white rounded-lg mb-4 py-8 px-8;
+}
+
+.questionFrame {
+  @apply w-full;
+}
+.textAreaStyle {
+  @apply outline-none w-full h-32  px-4 py-3 bg-neutral-50 rounded border border-neutral-200 grow shrink basis-0 self-stretch text-gray-500 text-sm font-normal leading-[21px];
+}
+.optionTextStyle {
+  @apply text-neutral-800 text-base font-medium  leading-normal ml-2;
+}
+.optionRadio {
+  @apply w-6 h-6 bg-white rounded-full  border border-[#663AC9] accent-[#663AC9];
+}

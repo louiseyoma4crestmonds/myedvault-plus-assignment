@@ -1,0 +1,146 @@
+.container {
+  @apply w-full self-stretch px-4 py-8 bg-white rounded-xl flex flex-col gap-2.5;
+}
+
+.headerRow {
+  @apply w-full flex flex-row justify-between items-center;
+}
+
+.desktopButton {
+  @apply py-2 px-4 rounded outline outline-1 outline-offset-[-1px] text-indigo-600 outline-indigo-600 flex justify-center text-sm font-normal items-center gap-1.5 hidden md:flex;
+}
+
+.cardsWrapper {
+  @apply w-full flex flex-col gap-6;
+}
+
+/* Mobile layout */
+.mobileCardsContainer {
+  @apply w-full block md:hidden;
+}
+
+.mobileFirstCard {
+  @apply w-full mb-2;
+}
+
+/* .cardBase {
+    @apply pt-3 bg-white rounded-xl shadow-[4px_6px_16px_0px_rgba(0, 0, 0, 0.05)] outline outline-1 outline-neutral-200 flex flex-col justify-center items-start gap-5;
+} */
+
+.cardInnerRow {
+  @apply w-full px-4 flex flex-row justify-start items-center gap-5;
+}
+
+.cardContent {
+  @apply flex-1 flex flex-col justify-start items-start gap-4;
+}
+
+.cardTitle {
+  @apply justify-center text-neutral-500 text-sm font-normal leading-tight;
+}
+
+.cardValue {
+  @apply justify-center text-neutral-800 text-2xl font-bold leading-loose;
+}
+
+.percentageWrapper {
+  @apply py-0.5 rounded-xl flex justify-center items-center gap-1;
+}
+
+.percentageBadge {
+  @apply pl-1 pr-1.5 py-1 rounded flex justify-start items-center gap-0.5 text-xs font-normal;
+}
+
+.percentageText {
+  @apply justify-center text-[10px] font-normal sm:text-xs;
+}
+
+.percentageSubtitle {
+  @apply justify-center text-neutral-500 text-xs font-normal;
+}
+
+/* Mobile View All Button */
+.mobileViewAllButton {
+  @apply w-full flex justify-center items-center gap-1.5 py-2 px-4 rounded-none outline outline-1 outline-offset-[-1px] text-indigo-600 outline-indigo-600 text-sm font-normal md:rounded md:w-auto;
+}
+
+/* Desktop grid layout */
+.desktopCardsContainer {
+  @apply self-stretch hidden md:inline-flex justify-start items-center gap-4;
+}
+
+.desktopCardsRow {
+  @apply flex-1 inline-flex flex-col justify-start items-start gap-4;
+}
+
+.desktopCardInner {
+  @apply self-stretch px-4 inline-flex justify-start items-center gap-5;
+}
+
+/* Additional classes for remaining inline styles */
+.mobileCardWrapper {
+  @apply w-full;
+}
+
+.mobileCard {
+  @apply w-full pt-3 mb-4 bg-white rounded-xl outline outline-1 outline-neutral-200 flex flex-col justify-center items-start gap-5;
+  box-shadow: 4px 6px 16px 0px rgba(0, 0, 0, 0.05);
+}
+
+.cardTitleRow {
+  @apply flex flex-col justify-start items-start gap-1;
+}
+
+.cardStatsRow {
+  @apply flex flex-col justify-start items-start gap-2;
+}
+
+.cardPercentageRow {
+  @apply py-0.5 rounded-xl flex justify-center items-center gap-1;
+}
+
+.percentageBadgePositive {
+  @apply pl-1 pr-1.5 py-1 bg-teal-50 rounded flex justify-start items-center gap-0.5;
+}
+
+.percentageBadgeNegative {
+  @apply pl-1 pr-1.5 py-1 bg-red-50 rounded flex justify-start items-center gap-0.5;
+}
+
+.percentageTextDefault {
+  @apply justify-center text-xs font-normal text-stone-300;
+}
+
+.percentageSubtitleText {
+  @apply justify-center text-neutral-500 text-[10px] font-normal sm:text-xs;
+}
+
+.mobileGridContainer {
+  @apply w-full grid grid-cols-2 gap-4;
+}
+
+.mobileGridCard {
+  @apply pt-3 bg-white rounded-xl outline outline-1 outline-neutral-200 flex flex-col justify-center items-start gap-5;
+  box-shadow: 4px 6px 16px 0px rgba(0, 0, 0, 0.05);
+}
+
+.mobileViewAllWrapper {
+  @apply w-full mt-4 md:w-auto;
+}
+
+.desktopCardsGrid {
+  @apply self-stretch inline-flex justify-start items-center gap-4;
+}
+
+.desktopCard {
+  @apply flex-1 self-stretch pt-3 bg-white rounded-xl outline outline-1 outline-neutral-200 inline-flex flex-col justify-center items-start gap-5;
+  box-shadow: 4px 6px 16px 0px rgba(0, 0, 0, 0.05);
+}
+
+.desktopCardContent {
+  @apply flex-1 inline-flex flex-col justify-start items-start gap-4;
+}
+
+.desktopPercentageRow {
+  @apply py-0.5 rounded-xl inline-flex justify-center items-center gap-1;
+}

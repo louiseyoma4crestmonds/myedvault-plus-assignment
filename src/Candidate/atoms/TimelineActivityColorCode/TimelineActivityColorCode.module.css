@@ -1,0 +1,26 @@
+.activityColorCodeSpan {
+  @apply flex justify-center mt-0.5 text-xs font-normal text-crest-ash106;
+}
+
+.inactiveActivityColorDiv {
+  @apply h-2.5 w-10 bg-crest-white rounded-sm;
+}
+
+.passiveActivityColorDiv {
+  @apply h-2.5 w-10 bg-crest-light-pink rounded-sm;
+}
+
+.averageActivityColorDiv {
+  @apply h-2.5 w-10 bg-crest-pink rounded-sm;
+}
+
+.activeActivityColorDiv {
+  @apply h-2.5 w-10 bg-crest-dark-pink rounded-sm;
+}
+
+.timelineActivityContainer {
+  @apply flex gap-4 items-center ml-9;
+}
+.timelineActivityInnerSpan {
+  @apply font-normal text-sm text-crest-dark-brown;
+}

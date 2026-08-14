@@ -1,0 +1,11 @@
+.container {
+  @apply w-full px-4 py-4 border-neutral-200 inline-flex sm:hidden flex-col justify-start items-start gap-4;
+}
+
+.header {
+  @apply self-stretch inline-flex items-center justify-between gap-4;
+}
+
+.search {
+  @apply my-3;
+}

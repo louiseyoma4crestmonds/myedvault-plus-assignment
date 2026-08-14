@@ -1,0 +1,19 @@
+.frame {
+  @apply w-full h-full flex;
+}
+.navArea {
+  @apply w-[198px] h-full bg-crest-white;
+}
+.courseNavArea {
+  @apply w-full h-[10%] phone:h-16  phone:px-2;
+}
+.mainPane {
+  @apply w-full phone:w-full h-full pt-2 pb-4;
+}
+
+.titleArea {
+  @apply w-full h-14 phone:h-10 phone:px-2 flex justify-between;
+}
+.buttomArea {
+  @apply w-full h-[9%]  phone:h-auto flex phone:flex-col phone:flex-col-reverse items-center justify-between phone:justify-start  phone:px-2 pt-1;
+}

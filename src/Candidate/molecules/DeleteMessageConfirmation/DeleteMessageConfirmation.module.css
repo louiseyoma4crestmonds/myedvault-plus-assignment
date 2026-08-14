@@ -1,0 +1,25 @@
+.frame {
+  @apply w-4/12 h-auto flex flex-col px-4 pb-4 pt-8 bg-crest-white rounded-lg phone:w-11/12;
+}
+/* .closeButtonArea {
+  @apply w-full flex justify-end;
+} */
+/* .modelImageFrame {
+  @apply flex justify-center pb-8 pt-2 pointer-events-none;
+} */
+.heading {
+  @apply font-bold text-black text-3xl mb-4 flex justify-center phone:text-xl;
+}
+.message {
+  @apply leading-tight text-base  text-center px-4 phone:px-4 text-crest-gray-dark mb-4 phone:text-sm;
+}
+.buttonArea {
+  @apply flex flex-row mt-8  justify-around w-full;
+}
+.buttonFrame {
+  @apply flex justify-center cursor-pointer;
+}
+
+/* .buttonFrame2 {
+  @apply  w-1/2;
+} */

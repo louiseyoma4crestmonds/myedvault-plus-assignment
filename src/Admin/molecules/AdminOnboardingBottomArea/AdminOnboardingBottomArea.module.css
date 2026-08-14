@@ -1,0 +1,10 @@
+.bottomLayer {
+  @apply w-full h-[459px] z-10 phone:h-auto mt-20 phone:px-4 px-36 bg-[#4856DD] flex flex-col justify-between;
+}
+
+.bottomLink {
+  @apply text-[16px] mt-4  leading-[150%] flex flex-col gap-4 text-[#DEDEDE];
+}
+.bottomLink link a:hover {
+  @apply text-red-500;
+}

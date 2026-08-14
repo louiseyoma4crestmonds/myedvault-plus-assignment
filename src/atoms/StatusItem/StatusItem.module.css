@@ -1,0 +1,39 @@
+.style1 {
+  @apply w-full flex flex-col;
+}
+
+.style2 {
+  @apply flex flex-row items-center p-4;
+}
+
+.style3 {
+  @apply w-full h-px bg-gray-200;
+}
+
+.style4 {
+  @apply px-20 py-1 rounded-lg;
+}
+
+.label {
+  @apply leading-[150%] text-xs sm:text-sm truncate rounded-[5px] px-2 py-[0.5px];
+}
+
+.new {
+  @apply text-blue-500 bg-blue-100;
+}
+
+.pendingReview {
+  @apply text-gray-800 bg-gray-100;
+}
+
+.pendingApproval {
+  @apply text-orange-600 bg-orange-100;
+}
+
+.feedbackProvided {
+  @apply text-red-800 bg-red-50;
+}
+
+.approved {
+  @apply text-green-600 bg-green-100;
+}

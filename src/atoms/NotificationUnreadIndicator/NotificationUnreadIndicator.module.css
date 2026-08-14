@@ -1,0 +1,7 @@
+.style1 {
+  @apply w-3 h-3 relative;
+}
+
+.style2 {
+  @apply w-3 h-3 left-0 top-0 absolute bg-red-500 rounded-full border-[0.86px] border-neutral-50;
+}

@@ -1,0 +1,39 @@
+.container {
+  @apply relative sm:static float-right mt-2 sm:mt-0;
+}
+
+.trigger {
+  @apply rounded border h-10 border-[#dedede] bg-[#fafafa] flex flex-row items-center justify-start px-2 py-1 text-xs text-[#262626] cursor-pointer whitespace-nowrap;
+}
+
+.triggerText {
+  @apply relative leading-[150%];
+}
+
+.triggerIcon {
+  @apply relative overflow-hidden shrink-0 object-contain;
+}
+
+.dropdownMenu {
+  @apply absolute z-10 mt-0.5 right-0 w-[160px] bg-white border border-[#dedede] rounded shadow-md text-xs text-[#262626];
+}
+
+.option {
+  @apply px-3 py-3 hover:bg-gray-100 cursor-pointer;
+}
+
+.optionDivider {
+  @apply border-b border-gray-200;
+}
+
+.loadingContainer {
+  @apply relative;
+}
+
+.loadingTrigger {
+  @apply rounded border h-10 border-[#dedede] bg-[#fafafa] flex flex-row items-center justify-start px-2 py-1 gap-1 text-xs text-[#262626] cursor-pointer whitespace-nowrap;
+}
+
+.loadingText {
+  @apply relative leading-[150%];
+}

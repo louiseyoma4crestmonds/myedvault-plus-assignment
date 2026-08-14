@@ -1,0 +1,7 @@
+.frame {
+  @apply w-full   mt-8  overflow-y-auto  overflow-x-hidden;
+}
+
+.topDropDown {
+  @apply w-full h-12 cursor-pointer text-sm px-6 phone:px-2  mt-8 flex justify-between items-center;
+}

@@ -1,0 +1,24 @@
+.frame {
+  @apply w-full  flex flex-col  gap-y-4;
+}
+.title1 {
+  @apply font-medium text-[20px] phone:text-[18px] text-[#262626] mb-2;
+}
+.box1 {
+  @apply w-full flex;
+}
+.itemsFlow {
+  @apply flex items-center gap-x-3 text-[18px] text-[#555555];
+}
+.box2 {
+  @apply w-full flex flex-col mt-2;
+}
+.title2 {
+  @apply text-[16px] text-[#7B7B7B];
+}
+.items2 {
+  @apply font-medium text-[20px] text-[#262626] mt-1;
+}
+.section2 {
+  @apply w-full flex;
+}

@@ -1,0 +1,57 @@
+/* Main Container */
+.container {
+  @apply bg-white rounded-lg flex flex-col sm:inline-flex justify-start items-start w-full sm:w-auto mx-4 sm:mx-0;
+}
+
+/* Header */
+.header {
+  @apply self-stretch px-2 sm:px-6 py-4 inline-flex justify-start items-center;
+}
+
+.headerContent {
+  @apply flex-1 flex justify-start items-center;
+}
+
+.title {
+  @apply justify-start text-neutral-800 text-lg font-bold leading-relaxed;
+}
+
+.closeButton {
+  @apply cursor-pointer p-1;
+}
+
+/* Divider */
+.divider {
+  @apply self-stretch h-px bg-neutral-200;
+}
+
+/* Content */
+.content {
+  @apply self-stretch px-2 sm:px-6 py-4 flex flex-col justify-start items-start gap-5 overflow-hidden;
+}
+
+.description {
+  @apply self-stretch justify-start text-neutral-600 text-lg font-normal leading-relaxed;
+}
+
+.uploadOptions {
+  @apply self-stretch flex flex-col justify-start items-start gap-8;
+}
+
+/* Separator */
+.separator {
+  @apply self-stretch inline-flex justify-start items-center gap-2;
+}
+
+.separatorLine {
+  @apply flex-1 h-0 outline outline-1 outline-offset-[-0.50px] outline-gray-200;
+}
+
+.separatorText {
+  @apply justify-start text-neutral-600 text-lg font-bold leading-relaxed;
+}
+
+/* Hidden Input */
+.hiddenInput {
+  display: none;
+}

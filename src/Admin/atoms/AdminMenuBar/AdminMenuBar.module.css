@@ -1,0 +1,3 @@
+.frame {
+  @apply w-[99.8%] phone:w-full h-12 phone:h-16 phone:overflow-x-auto phone:overflow-y-hidden bg-crest-white mt-[1px] ml-[1px] phone:mt-0 phone:ml-0 flex items-center px-4 scrollbar-thin scrollbar-thumb-gray-500 scrollbar-track-gray-200;
+}

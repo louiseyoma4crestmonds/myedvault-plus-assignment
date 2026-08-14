@@ -1,0 +1,21 @@
+export type QuizFinalPopType = {
+  userGroup: string;
+  currentQuizScore: string;
+  currentQuizCoin: string;
+  currentCorrectScore: string;
+  currentWrongScore: string;
+  totalScore: string;
+  userNextLearningObjectiveId: string;
+  setScreenPhase: (arg: string) => void;
+  quizTitle: string;
+  questionSize: number;
+  mainPassMark: number;
+  refreshPage: () => void;
+  lastObjective: boolean;
+  objectiveState: string;
+  updateNextObjective: boolean;
+  currentObjectiveIdUpdate: string;
+  mainNextObjectiveIdUpdate: string;
+  lastObjectiveIdUpdate: string;
+  learningJourney: string;
+};

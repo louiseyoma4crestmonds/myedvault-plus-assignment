@@ -1,0 +1,24 @@
+.frame {
+  @apply w-1/2 border border-crest-pink border-opacity-20;
+}
+.activeFrame {
+  @apply bg-crest-pink h-full phone:border-b-2 md:border-b-2 border-b-crest-pink;
+}
+.inActiveFrame {
+  @apply h-full;
+}
+.activeTitle {
+  @apply text-black flex justify-center mt-6;
+}
+.inactiveTitle {
+  @apply text-black flex justify-center mt-6;
+}
+.tabFrame {
+  @apply h-full cursor-pointer;
+}
+.activeImageArea {
+  @apply pt-7 flex justify-center;
+}
+.inactiveImageArea {
+  @apply pt-7 flex justify-center;
+}

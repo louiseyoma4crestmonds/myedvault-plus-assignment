@@ -1,0 +1,7 @@
+.container {
+  @apply flex flex-row-reverse sm:flex-row items-center w-full max-w-[560px] sm:w-[560.83px] h-[48px] rounded-2xl border border-gray-300 px-4 gap-2 bg-white focus-within:ring-2 focus-within:ring-blue-500 focus-within:border-transparent;
+}
+
+.input {
+  @apply flex-1 text-black border-none outline-none bg-transparent;
+}

@@ -1,0 +1,18 @@
+.frame {
+  @apply w-full h-full;
+}
+.titleArea {
+  @apply w-full h-14 text-neutral-800 text-2xl font-bold flex items-center;
+}
+.middlePane {
+  @apply w-full  bg-white rounded-lg p-4 mb-8;
+}
+.buttomArea {
+  @apply w-full  h-[9%]  phone:h-auto flex phone:flex-col-reverse phone:gap-2 items-center justify-between phone:justify-start  phone:pr-0 phone:px-2 pt-1;
+}
+.menuFrame {
+  @apply w-[260px] h-[200px] overflow-y-auto phone:invisible phone:w-0 phone:h-0 origin-top-left  bg-white top-10 z-10 absolute py-4 border border-[#f0f0f0] rounded-lg;
+}
+.menuFrameInner {
+  @apply flex phone:invisible phone:w-0 phone:h-0 items-center px-4 py-1 border-[1px] border-b-[#f0f0f0] text-[#262626] text-sm font-normal flex  justify-start items-start;
+}

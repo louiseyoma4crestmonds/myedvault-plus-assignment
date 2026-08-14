@@ -1,0 +1,3 @@
+.frame {
+  @apply w-1/2 h-auto bg-crest-white rounded-md phone:w-full phone:mx-4 phone:h-auto phone:pb-6;
+}

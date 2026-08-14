@@ -1,0 +1,96 @@
+.container {
+  @apply w-full bg-white rounded-lg outline outline-1 outline-offset-[-1px] outline-neutral-200 flex flex-col justify-start items-end overflow-hidden;
+}
+
+.mobileHeader {
+  @apply p-4 self-stretch inline-flex items-center md:hidden;
+}
+
+.title {
+  @apply flex-1 text-black text-xl font-bold leading-normal;
+}
+
+.mobileToggle {
+  @apply block md:hidden;
+}
+
+.divider {
+  @apply self-stretch h-0 outline outline-1 outline-offset-[-0.50px] outline-neutral-100;
+}
+
+.tabSection {
+  @apply self-stretch px-4 pt-2 inline-flex justify-between items-center;
+}
+
+.desktopButton {
+  @apply px-6 py-2 rounded outline outline-1 outline-[#4856DD] inline-flex items-center gap-1.5 text-[#4856DD] text-sm;
+}
+
+.mobileButton {
+  @apply px-6 py-2 rounded outline outline-1 outline-[#4856DD] inline-flex items-center gap-1.5 text-[#4856DD] text-sm mt-4 mr-4;
+}
+
+.contentArea {
+  @apply w-full p-4 max-h-60 overflow-y-auto rounded-md;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.contentArea::-webkit-scrollbar {
+  display: none;
+}
+
+.container:hover .contentArea {
+  scrollbar-width: thin;
+}
+
+.container:hover .contentArea::-webkit-scrollbar {
+  display: block;
+  width: 6px;
+}
+
+.container:hover .contentArea::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.container:hover .contentArea::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.container:hover .contentArea::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.loadingState {
+  @apply flex justify-center items-center h-20;
+}
+
+.loadingText {
+  @apply text-gray-500 text-sm;
+}
+
+.errorState {
+  @apply flex justify-center items-center h-20;
+}
+
+.errorText {
+  @apply text-red-500 text-sm;
+}
+
+.emptyState {
+  @apply w-full h-52 inline-flex flex-col justify-center items-center gap-4;
+}
+
+.emptyStateText {
+  @apply self-stretch text-center justify-start text-neutral-500 text-base font-normal leading-normal;
+}
+
+.emptyStateButton {
+  @apply text-center justify-center text-[#4856DD] text-sm font-normal px-6 py-2 rounded outline outline-1 outline-offset-[-1px] outline-[#4856DD] inline-flex items-center gap-2.5;
+}
+
+.formContainer {
+  @apply w-full p-4;
+}

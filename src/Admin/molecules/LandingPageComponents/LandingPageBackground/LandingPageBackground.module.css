@@ -1,0 +1,72 @@
+.frame {
+  @apply w-full bg-white flex flex-col phone:overflow-x-hidden;
+}
+.secondLayerFrame {
+  @apply w-full px-36  h-[607px]  flex mt-[80px] phone:mt-6 phone:px-4 phone:flex-col phone:h-auto;
+}
+.secondLayerFrameLeftPanel {
+  @apply w-1/2 h-full flex flex-col phone:w-full;
+}
+.secondLayerFrameRightPanel {
+  @apply w-1/2 h-full phone:w-0 phone:h-0 phone:invisible;
+}
+.careerSupportFrame {
+  @apply w-[370px] phone:w-[330px] h-[31px] mt-4 phone:text-[15px] rounded-md border border-[#FC4409] border-l-4 flex items-center px-4 gap-x-2 phone:px-2;
+}
+.header1 {
+  @apply w-full font-medium text-5xl phone:text-2xl text-[#262626] leading-[120%] mt-6 pr-8  phone:pr-0;
+}
+.header2 {
+  @apply w-full font-medium text-2xl phone:text-base phone:font-normal text-[#555555] leading-[140%] mt-6 pr-8 phone:mt-4 phone:pr-0;
+}
+.searchFrame {
+  @apply w-[80%] phone:w-full h-[64px] phone:h-[56px] flex p-2 phone:py-1 justify-between  mt-4 border-2 rounded-2xl bg-[#FAFAFA] border-[#C2C2C2];
+}
+.subEmailFrame {
+  @apply w-full h-[48px] phone:h-auto flex mt-8 phone:flex-col phone:flex-col-reverse;
+}
+.thirdLayerFrame {
+  @apply w-full h-[580px] phone:h-auto phone:px-4 phone:py-6 px-36 flex items-center mt-20 bg-[#4856DD];
+}
+.fourthLayerFrame {
+  @apply w-full flex flex-col mt-28 px-36 phone:px-4 phone:mt-20;
+}
+.fifthLayerFrame {
+  @apply w-full h-[820px] phone:h-auto phone:px-4 phone:mt-16 phone:pt-10 px-36 pt-[32px] flex flex-col mt-20 bg-[#4856DD] justify-between;
+}
+
+.sixthLayerFrame {
+  @apply w-full h-[520px] phone:h-auto phone:px-4 px-36 flex  flex-col mt-20;
+}
+.teamCard {
+  @apply w-1/3  phone:w-full p-[32px]  flex flex-col justify-between h-full border rounded-[12px] border-[#DEDEDE] shadow-md;
+}
+.seventhLayerFrame {
+  @apply w-full h-[410px] px-36 flex phone:pb-6  mt-10 phone:h-auto phone:px-4 phone:flex-col phone:flex-col-reverse;
+}
+.bottomLayer {
+  @apply w-full h-[459px] phone:h-auto mt-20 phone:px-4 px-36 bg-[#4856DD] flex flex-col justify-between;
+}
+.bottomLink {
+  @apply text-[16px] mt-4  leading-[150%] flex flex-col gap-4 text-[#DEDEDE];
+}
+.bottomLink link a:hover {
+  @apply text-red-500;
+}
+.testingStyle {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 24px;
+  object-fit: cover;
+}
+.testingStyle2 {
+  width: 130%;
+  height: 100%;
+  object-fit: cover;
+}
+.testingStyleMobile {
+  width: 100%;
+  height: 200px;
+
+  object-fit: contain;
+}

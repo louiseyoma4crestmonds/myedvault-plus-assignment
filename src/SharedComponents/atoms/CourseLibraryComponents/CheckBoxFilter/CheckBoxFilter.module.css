@@ -1,0 +1,25 @@
+/* Styling for default state*/
+
+.default {
+  @apply border border-black300 rounded-[4px] bg-white hover:border-primaryOne200;
+}
+
+/* Styling for disabled state*/
+.disabled {
+  @apply rounded-lg bg-white200;
+}
+
+/* Styling for error state*/
+.error {
+  @apply rounded-lg border border-red500;
+}
+
+/* Styling for checked*/
+.checked {
+  @apply bg-blue500;
+}
+
+/* Styling for unchecked*/
+.unchecked {
+  @apply bg-white;
+}

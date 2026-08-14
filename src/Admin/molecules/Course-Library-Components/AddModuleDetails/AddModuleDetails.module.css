@@ -1,0 +1,10 @@
+.frame {
+  @apply w-full pb-10;
+}
+
+.topPane {
+  @apply w-full  bg-white py-10 px-8 phone:px-2 rounded-lg border-zinc-100;
+}
+.durationPicker {
+  @apply w-5 h-full outline-none;
+}

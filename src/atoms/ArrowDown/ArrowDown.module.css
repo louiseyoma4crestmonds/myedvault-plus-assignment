@@ -1,0 +1,3 @@
+.arrowdownstyle {
+  @apply w-4 h-4 hover:cursor-pointer;
+}

@@ -1,0 +1,3 @@
+.style1 {
+  @apply justify-center text-indigo-600 text-sm md:text-base font-normal font-['GT_Walsheim_Pro'] leading-6 whitespace-nowrap cursor-pointer hover:text-indigo-800 transition-colors;
+}

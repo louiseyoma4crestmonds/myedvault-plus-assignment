@@ -1,0 +1,12 @@
+.timelineSearchResultContainer {
+  @apply w-6/12 h-3/4 bg-crest-ash108 pl-5 pr-4 pb-5 mt-3 pt-4;
+}
+.timelineSearchResultDate {
+  @apply text-xs font-bold text-crest-ash109 pb-3;
+}
+.timelineSearchResultTitle {
+  @apply text-xs font-bold text-crest-pink uppercase pb-2;
+}
+.timelineSearchResultDescription {
+  @apply text-xs font-normal text-crest-ash109;
+}

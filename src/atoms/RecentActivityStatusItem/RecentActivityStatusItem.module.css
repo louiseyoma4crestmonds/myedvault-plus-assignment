@@ -1,0 +1,19 @@
+.style1 {
+  @apply w-full flex flex-col;
+}
+
+.style2 {
+  @apply flex flex-row items-center p-3;
+}
+
+.style3 {
+  @apply w-full h-px bg-gray-200;
+}
+
+.style4 {
+  @apply py-1 rounded-lg;
+}
+
+.label {
+  @apply leading-[150%] truncate text-blue-500 bg-blue-100 rounded-[5px];
+}

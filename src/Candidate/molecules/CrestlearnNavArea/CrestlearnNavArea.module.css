@@ -1,0 +1,9 @@
+.scorecard_container {
+  @apply bg-crest-white shadow-md rounded px-3  h-auto;
+}
+.verticalLine {
+  @apply h-8 border border-[#818181] mx-3 my-1;
+}
+.notificationDiv {
+  @apply bg-crest-white flex shadow-md rounded h-[48px] px-[15px] py-3;
+}

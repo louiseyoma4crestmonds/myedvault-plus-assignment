@@ -1,0 +1,7 @@
+.style1 {
+  @apply w-[42px] h-[38px] mr-2 bg-[#4856dd] p-2 rounded flex items-center justify-center;
+}
+
+.style2 {
+  @apply relative overflow-hidden shrink-0 object-contain cursor-pointer;
+}

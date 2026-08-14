@@ -1,0 +1,11 @@
+.text {
+  @apply self-stretch justify-start text-neutral-800 text-lg font-['GT_Walsheim_Pro'] leading-7;
+}
+
+.bold {
+  @apply font-bold;
+}
+
+.normal {
+  @apply font-normal;
+}

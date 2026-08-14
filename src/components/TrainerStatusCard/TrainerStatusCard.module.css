@@ -1,0 +1,43 @@
+.style1 {
+  @apply w-full relative rounded-lg bg-white flex flex-col items-start justify-start p-6 box-border text-center text-sm text-white;
+}
+
+.style2 {
+  @apply self-stretch flex flex-col items-start justify-start;
+}
+
+.style3 {
+  @apply self-stretch flex flex-row items-center justify-start gap-4;
+}
+
+.style4 {
+  @apply self-stretch flex-1 flex flex-col items-start justify-start text-left text-[#7b7b7b];
+}
+
+.style5 {
+  @apply grid grid-cols-2 gap-4 w-full sm:flex sm:flex-row sm:justify-start sm:gap-4;
+}
+
+.style6 {
+  @apply self-stretch flex-1 rounded-xl bg-white border border-solid border-[#dedede] flex flex-col items-start justify-center p-2 gap-2.5;
+}
+
+.style7 {
+  @apply flex flex-row items-center justify-start gap-[19px];
+}
+
+.style8 {
+  @apply flex flex-col items-start justify-start gap-6;
+}
+
+.style9 {
+  @apply flex flex-col items-start justify-start gap-1;
+}
+
+.style10 {
+  @apply rounded-xl flex flex-row items-center justify-center py-0.5 px-0 gap-1 text-[10px] sm:text-xs;
+}
+
+.style11 {
+  @apply rounded-lg flex flex-row items-center justify-start py-1 px-1.5 gap-0.5;
+}

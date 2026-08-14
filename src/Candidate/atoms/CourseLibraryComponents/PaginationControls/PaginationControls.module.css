@@ -1,0 +1,43 @@
+.style13 {
+  @apply flex items-center border border-[#555] rounded overflow-hidden ml-auto;
+}
+
+@screen sm {
+  .style13 {
+    @apply ml-0;
+  }
+}
+
+.style14 {
+  @apply p-2 hover:bg-gray-50 transition-colors disabled:opacity-50 w-10 h-10 flex items-center justify-center;
+}
+
+.style15 {
+  @apply w-4 h-4 relative;
+}
+
+.style16 {
+  @apply px-2 py-2 text-[#7b7b7b] flex items-center justify-center min-w-[20px];
+}
+
+.style17 {
+  @apply px-2 py-2 border-x border-[#555] min-w-[30px] h-10 flex items-center justify-center;
+}
+
+.style18 {
+  @apply bg-[#edeefc] text-[#4856dd] font-medium;
+}
+
+.style19 {
+  @apply text-[#7b7b7b] hover:bg-gray-50;
+}
+
+.style20 {
+  @apply mx-auto;
+}
+
+@screen sm {
+  .style20 {
+    @apply ml-0 mx-0;
+  }
+}

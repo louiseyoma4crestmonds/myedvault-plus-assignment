@@ -1,0 +1,3 @@
+.title {
+  @apply self-stretch text-center justify-start text-white text-3xl font-bold leading-10;
+}

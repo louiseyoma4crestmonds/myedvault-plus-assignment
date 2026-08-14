@@ -1,0 +1,6 @@
+.LikesText {
+  @apply text-[#4A4C4F] text-xs font-medium;
+}
+.VideoLikesWrapper {
+  @apply cursor-pointer;
+}

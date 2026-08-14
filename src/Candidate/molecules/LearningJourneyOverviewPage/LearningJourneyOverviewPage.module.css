@@ -1,0 +1,28 @@
+.frame {
+  @apply w-full h-full overflow-auto phone:bg-crest-white phone:h-[618px] phone:mt-0;
+}
+
+.topStatusBar {
+  @apply w-full h-12 phone:h-14 phone:pt-4 flex flex-row mt-4;
+}
+.leftPane {
+  @apply w-1/2 h-full relative;
+}
+.rightPane {
+  @apply w-1/2 h-full relative;
+}
+.imageTextFrame {
+  @apply w-full h-full flex flex-row absolute top-2.5  phone:text-left  justify-center;
+}
+.imageText {
+  @apply w-auto h-8 phone:w-[50%]  phone:text-xs text-white text-xl font-medium  phone:leading-none capitalize;
+}
+.innerImageFrame {
+  @apply w-[10%] h-8 phone:h-full phone:-mt-2.5 flex justify-center items-center;
+}
+.innerImage {
+  @apply w-6 h-8 phone:h-full phone:text-sm phone:flex phone:items-center phone:ml-2 text-white text-xl font-medium;
+}
+.bodyContent {
+  @apply h-[510px] mt-4 px-8 py-10 overflow-y-auto phone:py-1;
+}

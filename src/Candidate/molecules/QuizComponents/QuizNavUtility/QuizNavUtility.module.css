@@ -1,0 +1,15 @@
+.deskTopFrame {
+  @apply w-3/5 h-12 phone:w-full phone:h-14;
+}
+.deskTopContainer {
+  @apply w-full h-full flex phone:invisible phone:w-0 phone:h-0;
+}
+.mobileContainer {
+  @apply phone:w-full phone:h-full flex flex-row invisible phone:visible;
+}
+.topText {
+  @apply text-xl font-bold text-crest-white leading-none;
+}
+.baseText {
+  @apply text-base text-crest-white leading-none;
+}

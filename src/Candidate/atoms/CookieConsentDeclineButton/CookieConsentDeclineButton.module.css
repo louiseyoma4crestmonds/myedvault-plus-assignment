@@ -1,0 +1,7 @@
+.button {
+  @apply px-12 py-3.5 rounded-2xl outline outline-1 outline-offset-[-1px] outline-neutral-400 flex justify-center items-center gap-2.5;
+}
+
+.text {
+  @apply text-center justify-center text-neutral-800 text-lg font-normal leading-7;
+}

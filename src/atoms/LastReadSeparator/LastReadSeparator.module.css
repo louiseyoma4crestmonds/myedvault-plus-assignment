@@ -1,0 +1,7 @@
+.container {
+  @apply w-full border-b-[0.50px] border-[#4856DD] inline-flex justify-center items-center gap-2.5;
+}
+
+.text {
+  @apply text-center justify-start text-[#4856DD] text-base font-normal leading-6;
+}

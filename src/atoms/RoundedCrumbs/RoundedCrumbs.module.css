@@ -1,0 +1,11 @@
+.active {
+  @apply bg-crest-purple100 text-white w-10 h-10 rounded-full flex place-content-center;
+}
+
+.inactive {
+  @apply bg-crest-dark-brown-sat w-10 h-10 rounded-full flex place-content-center;
+}
+
+.done {
+  @apply bg-crest-purple100 w-10 h-10 rounded-full flex place-content-center;
+}

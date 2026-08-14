@@ -1,0 +1,16 @@
+.frame {
+  @apply w-[738px] select-none phone:w-[90%] phone:mx-4 bg-crest-white rounded-md shadow-sm pb-8;
+}
+
+.bottomArea {
+  @apply w-full h-[62px] phone:h-auto flex justify-between mt-6 phone:px-10 phone:gap-y-2 px-[130px] phone:flex-col phone:justify-start;
+}
+.imageFrame {
+  @apply flex justify-center mt-[36px];
+}
+.topBottonArea {
+  @apply w-full flex justify-end mt-[26px] pr-[26px];
+}
+.messageArea {
+  @apply w-full px-[100px] phone:px-[24px] text-center text-[#7B7B7B] text-[16px] phone:text-sm font-normal mt-6;
+}

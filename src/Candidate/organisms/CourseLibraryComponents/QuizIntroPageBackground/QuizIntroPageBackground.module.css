@@ -1,0 +1,75 @@
+.frame {
+  @apply w-screen h-screen bg-[#FAFAFA];
+}
+
+.titleArea {
+  @apply w-full h-[98px]  flex justify-between items-center px-[48px] bg-white;
+}
+.topPane {
+  @apply w-full h-[80px] phone:h-[53px] flex items-center my-4 phone:px-[16px];
+}
+.innerFrame {
+  @apply w-full px-[48px] phone:px-[0px]  flex flex-col  h-[calc(100vh-98px)]  overflow-y-auto;
+}
+.learningArea {
+  @apply w-full flex justify-between gap-x-4 mb-20 phone:justify-start phone:px-[0px] phone:flex-col;
+}
+.leftPane {
+  @apply w-[70%]  flex flex-col bg-[#FDFDFF] rounded-t-[16px] phone:w-full;
+}
+.rightPane {
+  @apply w-[30%] phone:w-full flex flex-col bg-white rounded-t-[16px] gap-y-[24px] overflow-y-auto;
+}
+.rightInnerFrame {
+  @apply w-full px-4  flex flex-col  gap-y-[24px];
+}
+.videoScreen {
+  @apply w-full h-[580px] phone:h-[614px]  phone:p-[16px] rounded-t-[16px] border-[1px] border-[#DEDEDE] phone:border-none;
+}
+.rightHeader1 {
+  @apply w-full border-b-[1px] border-b-[#DEDEDE] h-[76px] p-4 text-[24px] font-medium;
+}
+.rightProgressArea {
+  @apply w-full h-[79px] px-[16px] py-[12px] bg-[#EAF5E899] rounded-[12px];
+}
+.progressText1 {
+  @apply text-[16px] text-[#262626];
+}
+.overviewAndNoteSection {
+  @apply w-full flex flex-col p-4  bg-white;
+}
+.courseAnalysisSection {
+  @apply w-full mt-8 phone:h-auto;
+}
+/* h-[252px]  */
+.noteAnalysisSection {
+  @apply w-full mt-2;
+}
+.tabArea {
+  @apply w-full h-[46px] flex border-b border-b-[#DEDEDE];
+}
+.overviewTab {
+  @apply w-[164px] h-full text-[20px] cursor-pointer text-[#FC4409] border-b border-b-[#FC4409] flex justify-center;
+}
+.moduleTab {
+  @apply text-[20px] w-[164px] h-full cursor-pointer flex justify-center text-[#555555];
+}
+.titleArea2 {
+  @apply w-full  text-[#262626] text-[36px] font-medium  phone:text-[24px];
+}
+.controlPanel {
+  @apply w-full h-[40px] flex gap-x-4 items-center justify-end;
+}
+
+.tabAreaMobile {
+  @apply w-full h-full grid grid-cols-3;
+}
+.mobileTabInactive {
+  @apply w-full h-full flex items-center justify-center text-[18px] text-[#555555];
+}
+.mobileTabActive {
+  @apply w-full h-full flex items-center justify-center text-[18px] text-[#FC4409] font-medium border-b-[1px] border-[#FC4409];
+}
+.selectOption {
+  @apply w-[200px] cursor-pointer h-[52px] border border-[#4856DD] text-[#4856DD] rounded-[4px] mt-4 flex items-center justify-center text-[16px] gap-x-4;
+}

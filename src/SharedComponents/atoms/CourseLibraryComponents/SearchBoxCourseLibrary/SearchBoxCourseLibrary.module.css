@@ -1,0 +1,10 @@
+.searchInput {
+  @apply w-[85%] phone:w-full h-full phone:h-[45px] text-sm relative bg-transparent outline-none px-4;
+}
+
+.searchArea {
+  @apply w-[398px]  phone:w-full  h-[45px] phone:h-12 flex justify-start phone:justify-start;
+}
+.innerSection {
+  @apply w-full bg-white text-black800 hover:border-blue800 focus:border-[2px] focus:border-[#4856DD]  phone:w-full pl-3  border phone:mr-2  border-[#DEDEDE] outline-[#C2C2C2] rounded-lg flex justify-between items-center pr-4;
+}

@@ -1,0 +1,11 @@
+.container {
+  @apply self-stretch justify-center;
+}
+
+.bodyText {
+  @apply text-neutral-600 text-base font-normal leading-6;
+}
+
+.linkText {
+  @apply text-indigo-600 text-base font-normal underline leading-6;
+}

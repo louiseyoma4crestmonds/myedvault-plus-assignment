@@ -1,0 +1,6 @@
+.CourseVideoWrapper {
+  @apply flex flex-row flex-wrap gap-8 phone:justify-center tablet:justify-center laptop:ml-[60px] desktop:gap-x-40 desktop:gap-y-20;
+}
+.CourseVideoDiv {
+  @apply desktop:w-[15%];
+}

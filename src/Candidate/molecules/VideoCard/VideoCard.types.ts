@@ -1,0 +1,26 @@
+export type VideoCardProps = {
+  id: string;
+  videoId: number;
+  thumbnail: string;
+  duration?: any;
+  producer?: string;
+  progress?: number;
+  timeLeft?: number;
+  watchedSeconds?: number;
+  progressWidth?: string;
+  progressHeight?: string;
+  title?: string;
+  likes?: number;
+  views?: number;
+  status: string;
+  category: string;
+  experienceLevel: string;
+  isFavourite: boolean;
+  cardType: "potrait" | "landscape" | "stretched" | "flexible";
+  showRemoveIcon?: boolean;
+  showCheckBox?: boolean;
+  showFavourite?: boolean;
+  selected: boolean | null;
+  getCheckedElement: (checkDetails: any[]) => void;
+  remove?: () => void;
+};

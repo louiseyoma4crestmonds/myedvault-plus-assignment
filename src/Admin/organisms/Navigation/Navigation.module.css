@@ -1,0 +1,58 @@
+.navigationContainer {
+  @apply bg-white py-6;
+}
+.navItemTitle {
+  @apply font-semibold border-t pt-2;
+}
+@screen desktop {
+  .navigationContainer {
+    @apply h-screen w-[260px] flex flex-col justify-between px-6 pb-8 pt-16 fixed left-0 top-0 bottom-0 bg-white;
+  }
+}
+@screen laptop {
+  .navigationContainer {
+    @apply w-[260px] flex flex-col justify-between px-6 pb-8 pt-16 fixed left-0 top-0 bottom-0 bg-white h-screen;
+  }
+}
+
+.navigationBrand {
+  @apply block w-[140px] h-[32px];
+}
+.trialSection {
+  @apply w-full h-[40px] bg-yellow300 px-4 py-2;
+}
+@screen phone {
+  .sidebarContainer {
+    @apply w-full  h-screen flex flex-col phone:text-xs font-medium  phone:flex-row px-4 phone:px-0 pb-8 pt-8 phone:pt-0 fixed top-0  bg-black bg-opacity-60 z-[90];
+  }
+}
+
+/* @screen tablet {
+  .sidebarContainer {
+    @apply flex flex-col justify-between px-8 pb-8 pt-8 fixed top-0 bg-white z-[90] w-[340px] translate-x-64 transition-transform duration-1000;
+  }
+} */
+
+/* @screen laptop {
+  .sidebarContainer {
+    @apply h-[calc(100%-4rem)]  flex flex-col justify-between px-2 pb-8 pt-8 fixed left-0 top-16 mt-1 bottom-0 bg-white h-screen w-[290px];
+  }
+} */
+
+@screen desktop {
+  .sidebarContainer {
+    @apply w-[260px] h-[calc(100%-4rem)]   flex flex-col  pl-2 pb-8 pt-8 fixed left-0 top-16 mt-[1px] bottom-0 bg-white overflow-y-auto  scrollbar-thin scrollbar-thumb-gray-500 scrollbar-track-gray-200;
+  }
+}
+
+.sidebarBrand {
+  @apply ml-2 mb-10 phone:hidden tablet:hidden;
+}
+
+.sidebarPrimaryNav {
+  @apply h-full flex bg-white phone:h-screen flex-col px-4  phone:px-2 gap-2;
+}
+/* transition-all duration-500 transform ease-in-out */
+.sidebar_header {
+  @apply visible flex items-center  justify-between laptop:hidden tablet:hidden desktop:hidden plasma:hidden;
+}

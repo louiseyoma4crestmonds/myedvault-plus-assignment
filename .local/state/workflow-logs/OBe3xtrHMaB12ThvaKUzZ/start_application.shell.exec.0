@@ -1,0 +1,32 @@
+[2K[1G[1myarn run v1.22.22[22m
+[2K[1G[2m$ next dev -p 3000 -p 5000[22m
+[32mready[39m - started server on 0.0.0.0:5000, url: http://localhost:5000
+[36minfo[39m  - Loaded env from /home/runner/workspace/.env
+[36minfo[39m  - automatically enabled Fast Refresh for 1 custom loader
+
+[1m[33mwarn[39m[22m - As of Tailwind CSS v3.3, the `@tailwindcss/line-clamp` plugin is now included by default.
+[1m[33mwarn[39m[22m - Remove it from the `plugins` array in your configuration to eliminate this warning.
+[35mevent[39m - compiled client and server successfully in 2.7s (283 modules)
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled successfully in 430 ms (248 modules)
+[36mwait[39m  - compiling /candidate/video-hub/home (client and server)...
+[35mevent[39m - compiled client and server successfully in 591 ms (556 modules)
+[33mfalse[39m [33mtrue[39m
+[36mwait[39m  - compiling /api/auth/[...nextauth] (client and server)...
+[35mevent[39m - compiled successfully in 70 ms (195 modules)
+[36mwait[39m  - compiling /admin-portal/onboarding/sign-in...
+[33mwarn[39m  - ./node_modules/react-datepicker/dist/index.es.js
+Critical dependency: the request of a dependency is an expression
+[33mwarn[39m  - ./node_modules/react-datepicker/dist/index.es.js
+Critical dependency: the request of a dependency is an expression
+[36mwait[39m  - compiling /admin-portal/course-library/all-courses...
+[33mwarn[39m  - ./node_modules/react-datepicker/dist/index.es.js
+Critical dependency: the request of a dependency is an expression
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled client and server successfully in 819 ms (503 modules)
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled successfully in 531 ms (368 modules)
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled successfully in 450 ms (368 modules)
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled successfully in 589 ms (368 modules)

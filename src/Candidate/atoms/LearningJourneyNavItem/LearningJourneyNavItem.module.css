@@ -1,0 +1,7 @@
+.learningJourneyActiveNavItem {
+  @apply bg-[#EEE7F8] border-b-2 flex  justify-center border-b-[#261BA4] text-[#5C35C3] text-sm font-medium px-4 py-4 w-1/2 capitalize;
+}
+
+.learningJourneyNotActiveNavItem {
+  @apply text-[#555555] flex justify-center text-sm font-medium border-b-2 border-b-[#979797] bg-[#F0F0F0] px-4 py-4 w-1/2 capitalize;
+}

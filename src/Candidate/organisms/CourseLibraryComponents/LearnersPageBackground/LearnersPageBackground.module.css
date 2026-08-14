@@ -1,0 +1,103 @@
+.frame {
+  @apply w-screen h-screen bg-[#FAFAFA] select-none;
+}
+
+.titleArea {
+  @apply w-full h-[98px]  flex justify-between items-center px-[48px] bg-white;
+}
+.topPane {
+  @apply w-full h-[80px] flex items-center my-4 phone:px-[16px];
+}
+.backButtonArea {
+  @apply w-full h-[96px] phone:h-[53px] flex items-center my-4 px-4 phone:border-none  border-b-[1px] border-b-[#DEDEDE];
+}
+.innerFrame {
+  @apply w-full px-[48px] py-6 phone:px-[0px] flex flex-col  h-[calc(100vh-98px)]  overflow-y-auto;
+}
+.learningArea {
+  @apply w-full flex justify-between gap-x-4 mb-20 phone:justify-start;
+}
+.leftPane {
+  @apply w-[70%]  flex flex-col bg-white phone:w-full;
+}
+.rightPane {
+  @apply w-[30%] phone:w-full  flex flex-col bg-white rounded-t-[16px] gap-y-[24px] overflow-y-auto;
+}
+.rightInnerFrame {
+  @apply w-full px-4 phone:px-2 flex flex-col  gap-y-[24px];
+}
+.videoScreen {
+  @apply w-full h-auto rounded-[12px] phone:rounded-none relative;
+}
+/* sm:aspect-[4/3] md:aspect-video  */
+.rightHeader1 {
+  @apply w-full border-b-[1px] border-b-[#DEDEDE] h-[76px] px-4 text-[24px] font-medium;
+}
+.rightProgressArea {
+  @apply w-full h-[79px] px-[16px] py-[12px] bg-[#EAF5E899] rounded-[12px];
+}
+.progressText1 {
+  @apply text-[16px] text-[#262626];
+}
+.overviewAndNoteSection {
+  @apply w-full flex flex-col p-4  gap-y-[24px];
+}
+.courseAnalysisSection {
+  @apply w-full  mt-8 phone:mt-0 phone:h-auto;
+}
+.courseAnalysisSection2 {
+  @apply w-full phone:h-auto;
+}
+.noteAnalysisSection {
+  @apply w-full mt-2;
+}
+.tabArea {
+  @apply w-full h-[46px] flex border-b border-b-[#DEDEDE];
+}
+.tabAreaMobile {
+  @apply w-full h-full grid grid-cols-3;
+}
+.overviewTab {
+  @apply w-[164px] h-full text-[20px] cursor-pointer text-[#FC4409] border-b border-b-[#FC4409] flex justify-center;
+}
+.moduleTab {
+  @apply text-[20px] w-[164px] h-full cursor-pointer flex justify-center text-[#555555];
+}
+.titleArea2 {
+  @apply w-full  text-[#262626] text-[36px] font-medium phone:text-[24px] phone:hidden;
+}
+.titleArea3 {
+  @apply w-full  text-[#262626] text-[36px] font-medium phone:text-[24px] leading-[110%] mb-2;
+}
+.buttonFrame {
+  @apply w-full h-full z-20 rounded-[12px] phone:rounded-none  bg-black bg-opacity-50 absolute top-0 left-0 flex flex-col justify-center items-center;
+}
+.mobileTabInactive {
+  @apply w-full h-full flex items-center justify-center text-[18px] text-[#555555];
+}
+.mobileTabActive {
+  @apply w-full h-full flex items-center justify-center text-[18px] text-[#FC4409] font-medium border-b-[1px] border-[#FC4409];
+}
+.selectOption {
+  @apply w-[200px] cursor-pointer h-[52px] border border-[#4856DD] text-[#4856DD] rounded-[4px] mt-4 flex items-center justify-center text-[16px] gap-x-4;
+}
+/* phone:h-[282px] */
+.documentFrame {
+  @apply w-full  z-0 rounded-[12px] border-b-[1px] border-[#DEDEDE] aspect-[calc(4*3)/6.8] flex items-center  relative justify-center phone:h-[522px]   rounded-lg  phone:rounded-none;
+}
+.documentFrameMobile {
+  @apply w-full  z-0 rounded-[12px] border-b-[1px] border-[#DEDEDE]  relative phone:h-[522px]  phone:rounded-none;
+}
+.iframeComponent {
+  @apply w-full h-full phone:rounded-none;
+}
+.loadingDiv {
+  @apply w-full h-20  text-center absolute top-[50%];
+}
+/*   @apply w-full min-h-[600px] flex-1 scale-x-50 transform origin-top-left */
+.desktopControlTab {
+  @apply w-full flex justify-between;
+}
+.docButtonArea {
+  @apply w-full h-12 -mt-2 flex flex-col gap-y-[12px];
+}

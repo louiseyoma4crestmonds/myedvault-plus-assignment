@@ -1,0 +1,25 @@
+.secondFrameContainer {
+  @apply bg-crest-white rounded-lg border  px-5 py-6 phone:px-1.5 phone:py-2;
+}
+.secondFrameDiv {
+  @apply flex text-[#555555] text-lg font-bold items-center justify-between cursor-default;
+}
+.secondFrameTitle {
+  @apply flex  items-center text-lg flex-row gap-2 break-normal phone:text-xs phone:break-normal;
+}
+.secondObjFrameToggle {
+  @apply mr-1 w-4 h-4 transform duration-200 cursor-pointer;
+}
+.secondObjFrameToggleOpen {
+  @apply rotate-180 cursor-pointer;
+}
+.secondObjProgress {
+  @apply bg-[#FFEBEE] text-[#E43700] px-2.5 phone:px-1 py-0.5 phone:py-0 font-normal rounded-sm text-sm phone:text-[10px];
+}
+
+.blinkBorder {
+  @apply border-[#FF0000] border-solid;
+}
+.normalBorder {
+  @apply border-[#C2C2C2];
+}

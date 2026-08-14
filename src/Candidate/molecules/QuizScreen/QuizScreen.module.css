@@ -1,0 +1,67 @@
+.frame {
+  @apply w-11/12 h-[95%] flex justify-center phone:w-full phone:h-auto phone:pb-4;
+}
+.innerFrame {
+  @apply w-[85%] h-full phone:w-full;
+}
+.topArea {
+  @apply w-full text-3xl font-bold text-crest-black flex justify-between px-14 phone:mt-6 phone:text-xl phone:px-5;
+}
+.quizAreaOutter {
+  @apply w-full h-[90%] flex justify-center phone:h-auto;
+}
+.quizAreaInner {
+  @apply w-[90%] h-full bg-crest-white rounded-md shadow-md flex flex-row phone:flex-col phone:pb-4;
+}
+.leftPane {
+  @apply w-[35%] h-[calc(100%-16px)] bg-orange-100 m-2 rounded-md px-6 pt-24 phone:w-[calc(100%-16px)] phone:py-4 phone:px-4;
+}
+.rightPane {
+  @apply w-[65%] h-full rounded-tr-lg rounded-br-lg phone:w-full;
+}
+
+.textStyle1 {
+  @apply w-full text-2xl font-bold text-crest-black;
+}
+.questionStyle {
+  @apply mt-4 text-lg phone:mt-2;
+}
+.timerArea {
+  @apply w-full h-20 rounded-tr-lg flex flex-row items-center justify-end pr-20 phone:flex-col phone:pr-0;
+}
+.timeLeft {
+  @apply text-lg font-normal mr-2;
+}
+.timerStyle {
+  @apply w-36 h-12 bg-crest-black rounded-md text-crest-white flex flex-row justify-center items-center;
+}
+.timer1 {
+  @apply text-2xl font-bold;
+}
+.timer2 {
+  @apply h-8 ml-1 mt-3;
+}
+.optionFrame {
+  @apply w-full h-[80%] flex justify-center phone:h-auto;
+}
+.optionFrameInner {
+  @apply w-full h-[80%] mt-4 overflow-y-auto flex flex-col phone:h-auto;
+}
+.questionOptionFrame {
+  @apply w-full h-auto py-1 cursor-pointer border border-crest-gray rounded-lg border-opacity-40 mt-4 px-2 flex items-center;
+}
+.buttonArea {
+  @apply w-full flex flex-row justify-end phone:mt-4;
+}
+.gameOverFrame {
+  @apply w-1/4 phone:w-11/12 h-20 bg-crest-red rounded-md p-1;
+}
+.gameOverFrameInner {
+  @apply w-full h-full bg-crest-white rounded-md;
+}
+.timeUpFrame {
+  @apply w-full h-full flex justify-center items-center font-bold text-crest-red text-4xl;
+}
+.topQuestionArea {
+  @apply phone:text-crest-red phone:font-medium;
+}

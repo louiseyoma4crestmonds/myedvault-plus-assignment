@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full h-full py-6;
+}
+.actionFrame {
+  @apply w-full h-20  rounded-lg bg-[#FAFAFA] flex justify-between items-center px-10 phone:px-4 mb-4;
+}

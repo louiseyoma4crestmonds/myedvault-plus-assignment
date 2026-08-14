@@ -1,0 +1,7 @@
+.loadingFrame {
+  @apply z-50 flex flex-col mt-8;
+}
+
+.loadingState {
+  @apply text-transparent mt-12;
+}

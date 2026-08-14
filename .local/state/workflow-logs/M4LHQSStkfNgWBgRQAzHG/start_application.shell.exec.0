@@ -1,0 +1,17 @@
+[2K[1G[1myarn run v1.22.22[22m
+[2K[1G[2m$ next dev -p 3000 -p 5000[22m
+[32mready[39m - started server on 0.0.0.0:5000, url: http://localhost:5000
+[36minfo[39m  - Loaded env from /home/runner/workspace/.env
+[36minfo[39m  - automatically enabled Fast Refresh for 1 custom loader
+
+[1m[33mwarn[39m[22m - As of Tailwind CSS v3.3, the `@tailwindcss/line-clamp` plugin is now included by default.
+[1m[33mwarn[39m[22m - Remove it from the `plugins` array in your configuration to eliminate this warning.
+[35mevent[39m - compiled client and server successfully in 4.8s (283 modules)
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled successfully in 537 ms (248 modules)
+[36mwait[39m  - compiling /_error (client and server)...
+[36mwait[39m  - compiling /candidate/video-hub/home/Watch-History (client and server)...
+[35mevent[39m - compiled client and server successfully in 1757 ms (400 modules)
+[35mevent[39m - compiled client and server successfully (538 modules)
+[36mwait[39m  - compiling /api/auth/[...nextauth] (client and server)...
+[35mevent[39m - compiled successfully in 65 ms (186 modules)

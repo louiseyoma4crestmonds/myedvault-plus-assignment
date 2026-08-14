@@ -1,0 +1,117 @@
+.btn {
+  @apply inline-flex items-center px-4 py-3 rounded-md font-medium ease-in-out duration-300;
+}
+
+.btn svg {
+  @apply inline-block mr-3;
+}
+
+.btn:disabled:hover {
+  @apply animate-shake;
+}
+
+/* Button Widths */
+.btnFull {
+  @apply w-full;
+}
+
+/* Buttorn Width New Implementation */
+.btnLarge {
+  @apply w-56;
+}
+
+.btnMedium {
+  @apply w-28;
+}
+
+.btnAuto {
+  @apply w-auto;
+}
+
+/* ===============================================================================================*/
+
+/* Button Variants New Implementations */
+
+/* Primary variant */
+.btnPrimary {
+  @apply rounded py-3.5 border;
+}
+
+/* Button Color New Implementation */
+
+/* Purple */
+.btnColorPurple {
+  @apply bg-[#663ac9] text-white py-2.5;
+}
+
+.btnColorPurple:hover {
+  @apply text-white;
+}
+
+/* Red */
+.primaryRed500 {
+  @apply bg-red500 text-white;
+}
+
+.secondaryRed500 {
+  @apply border border-red500 bg-white text-red500;
+}
+
+/* Blue */
+.primaryBlue500 {
+  @apply bg-blue500 text-white;
+}
+
+.secondaryBlue500 {
+  @apply border border-blue500 bg-white text-blue500 phone:h-[48px];
+}
+
+/* Green */
+.btnColorGreenSecondary {
+  @apply bg-green50 text-green900 border border-green400;
+}
+
+/* Purple/Primary two */
+.btnColorPrimaryTwoSecondary {
+  @apply bg-primaryTwo50 text-primaryTwo900 border border-primaryTwo300;
+}
+
+.primaryPrimaryTwo500 {
+  @apply bg-primaryTwo500 text-white;
+}
+.primaryOrange500 {
+  @apply bg-primaryOne500 text-white;
+}
+
+.primaryBlue800 {
+  @apply bg-blue800 text-white;
+}
+
+.secondaryBlue800 {
+  @apply bg-white text-blue800 border border-blue800;
+}
+
+.primaryGreen500 {
+  @apply bg-green500 text-white;
+}
+
+.secondaryGreen500 {
+  @apply bg-white text-green500 border border-green500;
+}
+
+.secondaryPrimaryTwo500 {
+  @apply border border-primaryTwo500 bg-white text-primaryTwo500;
+}
+.secondaryBlackFrame {
+  @apply h-[48px] phone:h-full text-[16px] border border-[#979797]  flex justify-center items-center text-[#555555];
+}
+
+.blackFrame {
+  @apply h-full text-[#262626] border-[1px] border-[#C2C2C2] rounded-[4px];
+}
+.quizPrimaryBlue500 {
+  @apply h-full bg-blue500 text-white  rounded-[4px] phone:h-full;
+}
+.playButton {
+  @apply h-full bg-[#EDEEFC] rounded-[8px] px-[18px] py-[12px] text-[#4856DD] font-medium text-[16px];
+}

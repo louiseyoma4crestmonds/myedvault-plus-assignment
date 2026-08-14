@@ -1,0 +1,23 @@
+.objectiveCardFrame {
+  @apply rounded-lg border bg-crest-white flex px-6 py-6 justify-between cursor-default phone:justify-start phone:items-start phone:flex-col items-center phone:px-4 phone:py-4;
+}
+.objectiveCardDiv {
+  @apply text-[#555555] phone:w-[190px]  font-medium text-lg phone:text-[16px];
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.5;
+  }
+}
+
+.blinkBorder {
+  @apply border-[#FF0000] border-solid animate-pulse;
+}
+.normalBorder {
+  @apply border-[#C2C2C2];
+}

@@ -1,0 +1,41 @@
+.frame {
+  @apply w-full  border-[0.5px] border-[#C2C2C2] rounded-md p-4 flex flex-col gap-y-4 justify-between;
+}
+.titleArea {
+  @apply w-full flex justify-between font-bold text-[18px] text-[#262626] phone:text-[16px];
+}
+.middleArea {
+  @apply w-full h-[21px] flex text-[#7B7B7B] gap-x-6;
+}
+.bottomArea {
+  @apply w-full h-[30px] flex justify-between;
+}
+.bottomAreaRight {
+  @apply w-full h-[30px] flex justify-end;
+}
+.flexItems {
+  @apply flex gap-x-2 items-center;
+}
+.addBackground {
+  @apply bg-[#EDEEFC99] border-[1px] border-[#4856DD];
+}
+
+.completedButton {
+  @apply px-4 py-2 bg-[#EDEEFC99] text-[#4856DD] text-[12px] rounded-[8px] border-[0.5px] border-[#4856DD] flex gap-x-2 cursor-pointer items-center justify-center;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.5;
+  }
+}
+
+.blinkBorder {
+  @apply border-[#FF0000] border-solid animate-pulse;
+}
+.normalBorder {
+  @apply border-[#C2C2C2];
+}

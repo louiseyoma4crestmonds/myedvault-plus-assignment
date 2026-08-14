@@ -1,0 +1,34 @@
+.appWrapper {
+  @apply flex flex-col  bg-crest-background h-full min-h-screen select-none phone:px-4;
+}
+.navTop {
+  @apply flex justify-between gap-x-4 items-center phone:my-4 tablet:my-4 laptop:hidden;
+}
+.isOpen {
+  @apply transition-transform duration-1000 tablet:transition-transform tablet:duration-1000;
+}
+.isOpenFalse {
+  @apply phone:hidden tablet:hidden transition-transform duration-1000 translate-x-[-50];
+}
+.counterOutter1 {
+  @apply w-full flex flex-row  phone:mb-0 phone:pb-0 border-b border-b-white phone:px-2;
+}
+.counterOutter {
+  @apply w-[80%] phone:w-full tablet:w-full;
+}
+
+@screen laptop {
+  .appMainWrapperWithNavigation {
+    @apply ml-[300px];
+  }
+}
+
+@screen desktop {
+  .appWrapper {
+    @apply bg-crest-background  h-full min-h-screen px-10;
+  }
+
+  .appMainWrapperWithNavigation {
+    @apply lg:ml-[270px];
+  }
+}

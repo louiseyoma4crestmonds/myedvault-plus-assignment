@@ -1,0 +1,20 @@
+.progressStatusContainer {
+  @apply px-5 py-2 rounded-full capitalize;
+}
+
+/* Statuses */
+.progressStatusNotStated {
+  @apply bg-crest-sub-text/[0.2] text-crest-black phone:bg-crest-white;
+}
+
+.progressStatusInProgress {
+  @apply bg-crest-red/[0.2] text-crest-red phone:bg-crest-white;
+}
+
+.progressStatusCompleted {
+  @apply bg-crest-green/[0.2] text-crest-green phone:bg-crest-white;
+}
+
+.progressStatusUpgrade {
+  @apply bg-crest-red text-crest-white phone:text-crest-red bg-white tablet:bg-crest-red laptop:bg-crest-red desktop:bg-crest-red;
+}

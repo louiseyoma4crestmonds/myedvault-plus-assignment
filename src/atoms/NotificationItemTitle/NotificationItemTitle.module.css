@@ -1,0 +1,3 @@
+.style1 {
+  @apply self-stretch text-left text-neutral-800 text-base font-normal font-['GT_Walsheim_Pro'] leading-5 line-clamp-2;
+}

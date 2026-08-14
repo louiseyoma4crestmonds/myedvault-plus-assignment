@@ -1,0 +1,31 @@
+.style1 {
+  @apply overflow-y-auto max-h-[calc(100vh-11rem)] sm:max-h-[calc(100vh-8rem)];
+}
+
+.style2 {
+  @apply relative bg-white rounded-lg text-center text-[32px] text-[#262626] pt-[10vh] pb-[10vh] px-[5vw] mt-4 mb-8 mx-4 sm:mt-8 sm:mb-12 sm:mx-8 sm:pt-[257px] sm:pb-[257px] sm:pl-[172px] sm:pr-[172px];
+}
+
+.style3 {
+  @apply mb-6;
+}
+
+.style4 {
+  @apply w-full flex flex-col items-center justify-start gap-8 pb-8;
+}
+
+.style5 {
+  @apply w-full flex flex-col items-center justify-center gap-4;
+}
+
+.style6 {
+  @apply w-full relative text-[24px] sm:text-[32px];
+}
+
+.style7 {
+  @apply text-[14px] sm:text-2xl leading-7 text-[#818181];
+}
+
+.style8 {
+  @apply rounded border border-[#4856dd] flex flex-row items-center justify-center py-[14px] px-8 gap-2 text-base text-[#4856dd] hover:cursor-pointer;
+}

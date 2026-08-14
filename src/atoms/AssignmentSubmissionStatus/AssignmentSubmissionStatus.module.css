@@ -1,0 +1,20 @@
+.style1 {
+  @apply w-full relative flex flex-row items-center justify-start gap-6 text-left text-xs text-gray-800 px-4 py-4;
+}
+
+.style2 {
+  @apply flex flex-row items-center justify-start gap-2;
+}
+
+.style3 {
+  @apply rounded flex flex-row items-center justify-center py-1 px-2 cursor-pointer;
+  @apply bg-gray-50 border border-gray-300 text-black;
+}
+
+.style4 {
+  @apply bg-indigo-50 border border-indigo-500 text-indigo-600 font-medium;
+}
+
+.style5 {
+  @apply relative leading-[150%] opacity-80;
+}

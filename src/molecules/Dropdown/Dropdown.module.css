@@ -1,0 +1,12 @@
+.dropdownItems {
+  @apply text-sm font-medium px-4 py-2 hover:bg-[#F0F0F0];
+}
+.rotated {
+  @apply transform rotate-180;
+}
+.input {
+  @apply w-[80%] px-5 py-1 border border-[#D1D5DB] bg-[#F9FAFB] rounded-lg text-sm text-[#6B7280] font-normal outline-none;
+}
+.searchimgDiv {
+  @apply absolute left-0 inset-y-[18px] items-center pl-[20px];
+}

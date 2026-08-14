@@ -1,0 +1,7 @@
+.style2 {
+  @apply self-stretch justify-start text-neutral-800 text-base font-medium leading-normal;
+}
+
+.style3 {
+  @apply self-stretch px-3 py-1.5 bg-neutral-50 rounded border border-neutral-200 text-zinc-500 text-sm font-normal leading-tight resize-none focus:outline-none focus:border-blue-500 focus:bg-white focus:text-black transition-colors;
+}

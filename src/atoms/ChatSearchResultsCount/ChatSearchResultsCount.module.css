@@ -1,0 +1,3 @@
+.text {
+  @apply text-neutral-600 text-base leading-6;
+}

@@ -1,0 +1,17 @@
+.frame {
+  @apply w-full h-full px-4 phone:px-4 py-6 bg-white rounded-lg justify-start items-center gap-5 phone:gap-1 inline-flex;
+}
+.numberCycle {
+  @apply w-5 h-5 rounded-[50%] border  flex justify-center items-center text-sm mr-2;
+}
+
+.optionFrame {
+  @apply flex  items-center cursor-pointer phone:invisible phone:w-0 phone:h-0;
+}
+.arrowMargin {
+  @apply ml-5;
+}
+
+.labelStyle {
+  @apply text-base;
+}

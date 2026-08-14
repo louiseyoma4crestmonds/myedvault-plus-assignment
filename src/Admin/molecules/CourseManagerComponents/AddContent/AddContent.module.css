@@ -1,0 +1,45 @@
+.frame {
+  @apply w-full h-full  mb-8 phone:mb-2;
+}
+.moduleFrame {
+  @apply w-full flex flex-col;
+}
+.noModuleFrame {
+  @apply w-full flex flex-col;
+}
+.dropDownBar {
+  @apply h-14 px-8 py-4 mb-2 bg-white rounded-lg justify-between items-center inline-flex  border border-[#C2C2C2];
+}
+.dropDownBarTitle {
+  @apply text-[#3c3c3c] text-base font-bold;
+}
+.innerFrame {
+  @apply w-full  bg-white py-10  px-8 phone:px-2 rounded-lg border-zinc-100  border border-[#C2C2C2];
+}
+.innerFrameTitleBar {
+  @apply w-full h-11 px-4 py-2.5 bg-neutral-100 rounded-lg justify-between items-center gap-2.5 inline-flex;
+}
+.innerFrameTitle {
+  @apply text-neutral-700 text-base font-bold;
+}
+.dragNDropArea {
+  @apply phone:w-full phone:px-2 bg-neutral-50 rounded-lg border-dashed border-2 border-[#dedede] flex-col justify-center items-center gap-2.5 inline-flex;
+}
+
+.quizFrame {
+  @apply w-full border-t-2 mt-8;
+}
+.quizInnerFrame {
+  @apply w-full  bg-white py-12  phone:px-2  rounded-lg border-zinc-100;
+}
+
+.questionFrame {
+  @apply w-full border-t-2;
+}
+.noQuestionAdded {
+  @apply h-[260px] w-[85%] phone:w-full mt-4 p-4 bg-neutral-50 rounded-lg justify-center items-center gap-[5px] inline-flex;
+}
+
+.questionAddedFrame {
+  @apply w-full flex flex-col;
+}

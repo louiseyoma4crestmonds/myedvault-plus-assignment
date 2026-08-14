@@ -1,0 +1,6 @@
+.frame {
+  @apply w-[99.8%] h-[calc(100vh-140px)] phone:h-[calc(100vh-210px)];
+}
+.addTaskContainer {
+  @apply w-full px-4 phone:px-0;
+}

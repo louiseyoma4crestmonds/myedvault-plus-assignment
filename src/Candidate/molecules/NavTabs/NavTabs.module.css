@@ -1,0 +1,15 @@
+.activeNavTabs {
+  @apply rounded border-b-2 border-[#4856DD] px-5 py-3 text-crest-white bg-[#4856DD] cursor-pointer w-[50%];
+}
+.notActiveNavTabs {
+  @apply rounded px-5 py-3 bg-crest-white text-[#4856DD] cursor-pointer w-[50%];
+}
+.NavTabsDiv {
+  @apply flex items-center gap-3;
+}
+.NavTabsTitle {
+  @apply font-medium text-lg;
+}
+.NavTabsDesc {
+  @apply font-normal text-sm active:text-crest-transparent;
+}

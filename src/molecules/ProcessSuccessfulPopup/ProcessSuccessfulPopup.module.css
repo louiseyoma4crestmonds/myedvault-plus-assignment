@@ -1,0 +1,18 @@
+.frame {
+  @apply w-2/5 h-auto pb-8 rounded-lg bg-crest-white flex flex-col phone:w-full phone:mx-4 md:w-11/12;
+}
+.closeButton {
+  @apply w-full flex justify-end pr-2 mt-2 h-10;
+}
+.centerImage {
+  @apply flex justify-center mt-2;
+}
+.heading {
+  @apply font-bold text-xl text-black text-center mt-2;
+}
+.message {
+  @apply leading-normal text-xl text-justify pl-10 pr-10 pt-2;
+}
+.buttonArea {
+  @apply text-center mt-10 flex justify-center;
+}

@@ -1,0 +1,59 @@
+.style1 {
+  @apply fixed inset-0 bg-black bg-opacity-40 md:hidden;
+}
+
+.style2 {
+  @apply shadow-sm bg-white p-4 gap-2 flex flex-col items-start justify-start text-left text-sm text-gray-500 max-h-[80vh] overflow-auto w-full max-w-[700px] md:w-[687px];
+}
+
+.style3 {
+  @apply fixed bottom-0 left-0 right-0 rounded-t-xl;
+}
+
+.style4 {
+  @apply absolute rounded-lg;
+}
+
+.style5 {
+  @apply w-full flex items-center gap-2;
+}
+
+.style6 {
+  @apply flex-grow flex items-center bg-gray-50 border border-gray-300 focus-within:border-blue-500 rounded-lg px-4 py-2 transition-colors;
+}
+
+.style7 {
+  @apply ml-2 w-full bg-transparent border-none focus:outline-none text-sm leading-[150%] text-gray-800 placeholder:text-gray-400;
+}
+
+.style8 {
+  @apply p-2 shrink-0;
+}
+
+.style9 {
+  @apply w-full flex flex-row items-start justify-start gap-3 text-gray-800;
+}
+
+.style11 {
+  @apply w-full flex items-center justify-start border-b border-gray-100 py-2 gap-4 cursor-pointer;
+}
+
+.style12 {
+  @apply flex items-center gap-2 flex-1;
+}
+
+.style13 {
+  @apply flex-1 truncate font-medium leading-[150%];
+}
+
+.style14 {
+  @apply flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs text-gray-400;
+}
+
+.style15 {
+  @apply flex items-center gap-1 rounded;
+}
+
+.style16 {
+  @apply truncate;
+}

@@ -1,0 +1,7 @@
+.notificationiconstyle {
+  @apply relative flex flex-col items-center justify-center h-12 px-[13.8px] py-[11.1px] border border-[#c2c2c2] rounded-[3.69px] bg-white hover:cursor-pointer;
+}
+
+.notificationimage {
+  @apply relative w-[25.8px] h-[25.8px] z-0;
+}

@@ -1,0 +1,27 @@
+.style1 {
+  @apply w-full relative rounded-lg bg-white flex flex-col items-start justify-start p-6 gap-4 text-left text-base text-[#262626] mt-2;
+}
+
+.style2 {
+  @apply w-full flex flex-col items-start justify-start gap-3;
+}
+
+.style3 {
+  @apply w-full flex flex-row items-center justify-start gap-3 border-b border-[#D1D5DB] pb-4;
+}
+
+.style4 {
+  @apply flex-1 flex flex-row items-center justify-start;
+}
+
+.style5 {
+  @apply flex flex-row items-center justify-start gap-4 text-center text-sm text-[#4856DD];
+}
+
+.style6 {
+  @apply rounded border border-[#4856DD] flex items-center justify-center md:justify-start px-2 py-2 bg-[#F0F4FF] md:px-4 md:bg-transparent gap-1.5;
+}
+
+.style7 {
+  @apply rounded border border-[#FF352D] text-[#FF352D] flex items-center justify-center md:justify-start px-2 py-2 bg-[#FFF1F0] md:px-4 md:bg-transparent gap-1.5;
+}

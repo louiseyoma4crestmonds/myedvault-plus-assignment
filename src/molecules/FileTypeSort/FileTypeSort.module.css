@@ -1,0 +1,16 @@
+/* File type sort styles - matching Sort component design */
+.style1 {
+  @apply flex items-center;
+}
+
+.style2 {
+  @apply flex items-center px-3 py-2 border border-gray-300 rounded cursor-pointer bg-white;
+}
+
+.style3 {
+  @apply text-[12px] text-gray-800 gap-1;
+}
+
+.style4 {
+  @apply ml-2;
+}

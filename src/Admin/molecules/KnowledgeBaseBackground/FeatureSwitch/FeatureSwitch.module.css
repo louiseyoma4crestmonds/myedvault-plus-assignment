@@ -1,0 +1,8 @@
+.BntSecondary {
+  @apply w-full phone:w-fit text-nowrap  h-[48px] cursor-pointer text-start    px-4 py-3 rounded-md font-normal ease-in-out duration-300;
+}
+.BtnPrimary {
+  @apply w-full text-nowrap phone:w-fit h-[48px] cursor-pointer text-start  px-4 py-3 rounded-md font-normal ease-in-out duration-300;
+}
+/* border border-[#DEDEDE] text-[#262626] font-semibold
+bg-saasPrimaryBlue text-white  */

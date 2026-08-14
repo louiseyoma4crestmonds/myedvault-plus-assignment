@@ -1,0 +1,3 @@
+.style1 {
+  @apply text-center justify-start text-neutral-800 text-2xl font-medium leading-9;
+}

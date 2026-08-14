@@ -1,0 +1,31 @@
+.container {
+  @apply self-stretch flex flex-col justify-start items-start gap-4;
+}
+
+.header {
+  @apply self-stretch px-1 pb-3 border-b border-neutral-200 inline-flex justify-start items-center gap-6 overflow-hidden;
+}
+
+.headerContent {
+  @apply px-1 rounded flex justify-center items-center gap-2.5;
+}
+
+.headerText {
+  @apply text-center justify-center text-neutral-800 text-base font-normal leading-6;
+}
+
+.infoGrid {
+  @apply self-stretch inline-flex md:flex-row flex-col justify-start items-start gap-6 md:gap-16;
+}
+
+.infoItemWrapper {
+  @apply w-full md:w-64 flex justify-start items-center gap-3;
+}
+
+.labelWrapper {
+  @apply inline-flex justify-start items-center gap-2;
+}
+
+.labelText {
+  @apply justify-center text-neutral-600 text-base font-normal font-['GT_Walsheim_Pro'] leading-6;
+}

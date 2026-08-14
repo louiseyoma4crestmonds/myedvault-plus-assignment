@@ -1,0 +1,17 @@
+.frame {
+  @apply w-full flex flex-col;
+}
+.mainFrame {
+  @apply w-full  bg-white mt-6;
+}
+.title2 {
+  @apply w-full h-[80px] text-[#555555] text-[22px] p-6;
+}
+.navArea {
+  @apply w-full border-t border-[#DEDEDE] pt-[32px] pb-[16px] px-[24px];
+}
+.courseCardArea {
+  @apply w-full px-[24px] phone:px-0 pt-[16px] pb-[24px];
+}
+
+/* w-full px-[24px] pt-[16px] pb-[24px] grid grid-cols-4 gap-8 */

@@ -1,0 +1,3 @@
+.radio_input {
+  @apply rounded w-6 h-6 border;
+}

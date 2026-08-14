@@ -1,0 +1,11 @@
+.style1 {
+  @apply w-full relative shadow-custom rounded-lg bg-white border border-[#dedede] box-border overflow-hidden flex flex-col items-start justify-start text-left text-sm text-[#1f2a37] mt-2;
+}
+
+.style2 {
+  @apply w-full relative bg-white flex flex-col items-start justify-start p-2 sm:p-4 text-left text-sm text-[#979797];
+}
+
+.style3 {
+  @apply w-full flex flex-row items-center justify-between;
+}

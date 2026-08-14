@@ -1,0 +1,65 @@
+.frame {
+  @apply w-screen h-screen bg-[#FAFAFA];
+}
+
+.titleArea {
+  @apply w-full h-[98px]  flex justify-between items-center px-[48px] phone:px-[16px] bg-white;
+}
+.topPane {
+  @apply w-full h-[80px] flex items-center my-4;
+}
+.innerFrame {
+  @apply w-full px-[48px] phone:px-[16px] flex flex-col  h-[calc(100vh-98px)] overflow-y-auto;
+}
+.learningArea {
+  @apply w-full flex justify-between gap-x-4 mb-20 phone:flex-col;
+}
+.leftPane {
+  @apply w-[70%] phone:w-full flex flex-col bg-[#FDFDFF] rounded-t-[16px];
+}
+.rightPane {
+  @apply w-[30%] phone:w-full  flex flex-col bg-white rounded-t-[16px] gap-y-[24px] overflow-y-auto;
+}
+.rightInnerFrame {
+  @apply w-full px-4  flex flex-col  gap-y-[24px];
+}
+.videoScreen {
+  @apply w-full h-[580px] phone:h-[450px]  rounded-t-[16px] border-[1px] border-[#DEDEDE];
+}
+.rightHeader1 {
+  @apply w-full border-b-[1px] border-b-[#DEDEDE] h-[76px] p-4 text-[24px] font-medium;
+}
+.rightProgressArea {
+  @apply w-full h-[79px] px-[16px] py-[12px] bg-[#EAF5E899] rounded-[12px];
+}
+.progressText1 {
+  @apply text-[16px] text-[#262626];
+}
+.overviewAndNoteSection {
+  @apply w-full flex flex-col p-4  bg-white;
+}
+.courseAnalysisSection {
+  @apply w-full h-[252px] mt-8 phone:h-auto;
+}
+
+.noteAnalysisSection {
+  @apply w-full mt-2;
+}
+.tabArea {
+  @apply w-full h-[46px] flex border-b border-b-[#DEDEDE];
+}
+.overviewTab {
+  @apply w-[164px] h-full text-[20px] cursor-pointer text-[#FC4409] border-b border-b-[#FC4409] flex justify-center;
+}
+.moduleTab {
+  @apply text-[20px] w-[164px] h-full cursor-pointer flex justify-center text-[#555555];
+}
+.titleArea2 {
+  @apply w-full  text-[#262626] text-[36px] font-medium;
+}
+.controlPanel {
+  @apply w-full h-[40px] phone:h-auto phone:mt-6 flex gap-x-4 items-center justify-between;
+}
+.leftButtonArea {
+  @apply w-1/2 h-full  flex gap-x-4 phone:w-full phone:flex-col phone:gap-x-0 phone:gap-y-4;
+}

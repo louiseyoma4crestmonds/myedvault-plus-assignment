@@ -1,0 +1,18 @@
+.frame {
+  @apply w-full h-[134px] border-[0.5px] cursor-pointer border-[#C2C2C2] rounded-[8px] py-[12px] px-[16px] flex flex-col justify-between;
+}
+.titleArea {
+  @apply w-full h-[32px] flex justify-between;
+}
+.middleArea {
+  @apply w-full font-medium text-[20px] text-[#262626] phone:text-[18px] phone:leading-[135%];
+}
+.bottomArea {
+  @apply w-full text-[#7B7B7B] truncate;
+}
+.deleteArea {
+  @apply w-[77px]  flex items-center justify-center gap-x-[8px];
+}
+.moduleTitle {
+  @apply px-[10px] py-[2px] bg-[#FCE7E5] text-[#FC4409] flex justify-center items-center;
+}

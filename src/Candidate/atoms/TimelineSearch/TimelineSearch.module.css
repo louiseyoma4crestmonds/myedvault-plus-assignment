@@ -1,0 +1,11 @@
+.searchContainer {
+  @apply border rounded w-72 h-8 border-crest-ash103 flex flex-row gap-2 pl-4;
+}
+
+.searchInput {
+  @apply text-base outline-none text-crest-ash104 bg-crest-background w-full;
+}
+
+.searchImage {
+  @apply pl-2.5;
+}

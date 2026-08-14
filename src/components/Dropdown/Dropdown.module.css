@@ -1,0 +1,47 @@
+.container {
+  @apply relative;
+}
+
+.trigger {
+  @apply flex items-center justify-between px-3 py-2 border border-gray-300 rounded cursor-pointer bg-white hover:border-gray-400;
+}
+
+.triggerDisabled {
+  @apply opacity-50 cursor-not-allowed bg-gray-100;
+}
+
+.triggerDisabled:hover {
+  @apply border-gray-300;
+}
+
+.label {
+  @apply text-sm text-gray-700 truncate;
+}
+
+.icon {
+  @apply w-4 h-4 ml-2 transition-transform;
+}
+
+.iconOpen {
+  @apply rotate-180;
+}
+
+.menu {
+  @apply absolute mt-1 bg-white border border-gray-300 rounded shadow-lg overflow-y-auto;
+}
+
+.menuLeft {
+  @apply left-0;
+}
+
+.menuRight {
+  @apply right-0;
+}
+
+.option {
+  @apply px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 cursor-pointer;
+}
+
+.optionDivider {
+  @apply border-b border-gray-200;
+}

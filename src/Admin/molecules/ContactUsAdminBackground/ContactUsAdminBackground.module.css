@@ -1,0 +1,11 @@
+.frame {
+  @apply w-full bg-white flex flex-col overflow-hidden phone:overflow-x-hidden ;
+}
+
+.middlePane {
+  @apply w-full  flex justify-center;
+}
+
+.contentArea {
+  @apply w-[40%] phone:w-full mt-20 phone:px-4;
+}

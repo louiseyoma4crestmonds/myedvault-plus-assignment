@@ -1,0 +1,27 @@
+.style1 {
+  @apply w-full relative bg-white border-l border-[#f0f0f0] h-12 text-left text-sm text-[#262626];
+}
+
+.style2 {
+  @apply absolute top-1/2 -translate-y-1/2 left-3 rounded flex flex-row items-center gap-1;
+}
+
+.style3 {
+  @apply flex items-center gap-1;
+}
+
+.style4 {
+  @apply flex items-center justify-center hover:cursor-pointer;
+}
+
+.style5 {
+  @apply relative leading-[150%] font-medium;
+}
+
+.style6 {
+  @apply relative leading-[150%] font-medium;
+}
+
+.style7 {
+  @apply overflow-hidden shrink-0 relative;
+}

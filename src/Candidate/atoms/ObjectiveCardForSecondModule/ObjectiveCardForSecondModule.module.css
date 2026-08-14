@@ -1,0 +1,15 @@
+.objectiveCardFrame {
+  @apply flex gap-5 items-center ml-6 phone:gap-2 phone:bg-[#F9F9F9] phone:px-1 phone:py-0.5 phone:w-[105px] phone:rounded-sm;
+}
+.objectiveCardFirstDiv {
+  @apply flex gap-2 items-center phone:gap-0.5;
+}
+.objectiveTextCoin {
+  @apply font-medium text-base text-[#7B7B7B] mt-1 phone:hidden;
+}
+.objectiveCardSpan {
+  @apply text-crest-red font-bold text-base mt-1 ml-2 phone:text-xs;
+}
+.objectiveTextScore {
+  @apply font-medium text-base text-[#7B7B7B] mt-1 phone:hidden;
+}

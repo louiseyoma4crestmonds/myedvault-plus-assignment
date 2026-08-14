@@ -1,0 +1,6 @@
+.frame {
+  @apply w-[99.8%] h-[calc(100vh-120px)] phone:h-[calc(100vh-180px)] px-4;
+}
+.titleArea {
+  @apply w-full h-14 text-neutral-800 text-2xl font-bold flex items-center;
+}

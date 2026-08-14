@@ -1,0 +1,3 @@
+.container {
+  @apply self-stretch flex flex-col justify-start items-center gap-3;
+}

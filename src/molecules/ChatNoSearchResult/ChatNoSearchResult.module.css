@@ -1,0 +1,19 @@
+.container {
+  @apply self-stretch inline-flex flex-col justify-center items-center gap-3;
+}
+
+.iconWrapper {
+  @apply bg-neutral-50 rounded-full inline-flex justify-start items-center gap-2.5;
+}
+
+.textCol {
+  @apply self-stretch flex flex-col justify-center items-start gap-1;
+}
+
+.title {
+  @apply self-stretch text-center justify-center text-neutral-800 text-2xl font-medium leading-9 line-clamp-2;
+}
+
+.subtitle {
+  @apply self-stretch text-center justify-center text-neutral-500 text-sm font-normal leading-5;
+}

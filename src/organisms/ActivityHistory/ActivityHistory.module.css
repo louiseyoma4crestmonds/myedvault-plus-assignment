@@ -1,0 +1,76 @@
+.container {
+  @apply w-full flex-1 p-4 bg-white rounded-lg outline outline-1 outline-offset-[-1px] outline-neutral-200 flex flex-col gap-4;
+}
+
+.header {
+  @apply flex justify-between items-center;
+}
+
+.title {
+  @apply text-black text-xl font-bold leading-normal;
+}
+
+.mobileToggle {
+  @apply block md:hidden;
+}
+
+.divider {
+  @apply self-stretch mb-0 h-0 border-b border-neutral-100;
+}
+
+.activitiesList {
+  @apply flex-1 overflow-y-auto max-h-64 flex flex-col px-2 gap-2;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.activitiesList::-webkit-scrollbar {
+  display: none;
+}
+
+.container:hover .activitiesList {
+  scrollbar-width: thin;
+}
+
+.container:hover .activitiesList::-webkit-scrollbar {
+  display: block;
+  width: 6px;
+}
+
+.container:hover .activitiesList::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.container:hover .activitiesList::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.container:hover .activitiesList::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.loadingState {
+  @apply flex justify-center items-center h-20;
+}
+
+.loadingText {
+  @apply text-gray-500 text-sm;
+}
+
+.errorState {
+  @apply flex justify-center items-center h-20;
+}
+
+.errorText {
+  @apply text-red-500 text-sm;
+}
+
+.emptyState {
+  @apply flex justify-center items-center h-20;
+}
+
+.emptyText {
+  @apply text-gray-500 text-sm;
+}

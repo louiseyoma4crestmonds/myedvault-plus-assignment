@@ -1,0 +1,3 @@
+.frame {
+  @apply w-[50%] phone:w-full phone:mx-2 pb-10 bg-white rounded-lg;
+}

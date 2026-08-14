@@ -1,0 +1,16 @@
+.frame {
+  @apply w-full h-full;
+}
+.titleArea {
+  @apply w-full h-14 text-[#3c3c3c] text-2xl font-bold  phone:px-4 phone:text-lg;
+}
+.navArea {
+  @apply w-full h-[10%] phone:h-12  phone:px-2;
+}
+.mainPane {
+  @apply w-full py-6;
+}
+
+.buttomArea {
+  @apply w-full h-[9%] phone:h-auto flex phone:flex-col-reverse phone:gap-2 items-center justify-between phone:justify-start pr-6 phone:pr-0 phone:px-2 pt-1;
+}

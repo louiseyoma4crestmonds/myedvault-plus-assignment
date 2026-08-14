@@ -1,0 +1,12 @@
+.frame {
+  @apply w-[720px] phone:w-full h-[360px] phone:h-[478px]  rounded-[24px] border-[1px] border-[#F5F5F5] p-[32px] phone:p-[16px] flex gap-x-[20px] phone:flex-col shadow-md;
+}
+.leftPane {
+  @apply w-[40%] phone:w-full h-full phone:h-[164px] bg-[#EDEEFC] rounded-[12px] flex flex-col justify-center items-center;
+}
+.rightPane {
+  @apply w-[60%] phone:w-full phone:mt-[10px] h-full flex flex-col justify-between;
+}
+.itemList {
+  @apply w-full flex flex-col gap-y-[8px];
+}

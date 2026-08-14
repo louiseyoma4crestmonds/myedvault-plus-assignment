@@ -1,0 +1,27 @@
+.style2 {
+  @apply flex items-center;
+}
+
+.container {
+  @apply w-full h-16 px-4 py-2 bg-white sm:bg-transparent border-stone-300 border-t-[0.50px] sm:border-t-0 border-b-[0.50px] inline-flex justify-between items-center overflow-hidden;
+}
+
+.title {
+  @apply text-right justify-center text-neutral-800 text-2xl font-normal leading-9;
+}
+
+.titleWithBack {
+  @apply ml-3;
+}
+
+.closeContainer {
+  @apply cursor-pointer block sm:hidden;
+}
+
+.backIcon {
+  @apply cursor-pointer translate-y-[5px];
+}
+
+.titleMobileBold {
+  @apply font-bold sm:font-normal;
+}

@@ -1,0 +1,10 @@
+.container {
+  @apply w-full px-4 pt-4 pb-6 bg-white inline-flex justify-center items-end gap-3 shrink-0;
+  position: relative;
+  z-index: 1;
+  box-shadow: none;
+}
+
+.sendButton {
+  @apply p-3 bg-[#F5F5F5] rounded-lg flex justify-center items-center gap-2.5 cursor-pointer self-end;
+}

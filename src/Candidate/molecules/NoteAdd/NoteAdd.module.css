@@ -1,0 +1,35 @@
+.frame {
+  @apply w-full h-auto  z-50 phone:pt-2 relative phone:px-2;
+}
+
+.titleBar {
+  @apply w-full mt-3 flex justify-between px-4 pb-5 phone:pb-2 phone:mt-1;
+}
+/* .titleFrame {
+  @apply border border-[#D1D5DB] rounded bg-[#F9FAFB]
+} */
+.noteTitle {
+  @apply text-lg font-bold text-[#111928] mt-2;
+}
+.titlePane {
+  @apply w-full border border-[#D1D5DB] rounded bg-[#F9FAFB] h-10 px-2 mt-3 text-base   outline-none;
+}
+.textAreaFrame {
+  @apply h-56 px-4 pt-4 pb-5 phone:px-0 phone:pb-3;
+}
+.textarea {
+  @apply w-full h-full  text-base resize-none rounded border py-3 px-2 bg-[#F9FAFB] border-[#D1D5DB] outline-none;
+}
+.buttonArea {
+  @apply w-full mb-4 flex flex-col px-4 pl-4 phone:flex-col phone:justify-center phone:pr-5 phone:pl-0;
+}
+
+.errorPop {
+  @apply flex mb-2 w-full justify-center py-1 text-center phone:justify-center phone:w-full items-center phone:py-0;
+}
+.buttonFrame {
+  @apply flex w-full justify-end gap-6 phone:w-full;
+}
+.buttonFrame2 {
+  @apply flex justify-end;
+}

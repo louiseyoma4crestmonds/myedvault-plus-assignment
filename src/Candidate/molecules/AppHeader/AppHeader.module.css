@@ -1,0 +1,3 @@
+.titleArea {
+  @apply w-full h-[98px]  flex justify-between items-center px-[48px] phone:px-[16px] bg-white;
+}

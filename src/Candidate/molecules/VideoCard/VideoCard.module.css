@@ -1,0 +1,29 @@
+/* Styles for potrait view */
+.potraitWrapper {
+  @apply w-full   phone:h-[280px]  border rounded;
+}
+
+.potraitTitle {
+  @apply h-[52px] phone:h-[34px] phone:leading-4 leading-6 text-crest-brown phone:text-sm phone:font-normal text-xl font-medium whitespace-normal;
+}
+
+.stretchedTitle {
+  @apply phone:h-[34px] phone:leading-4 leading-6 text-crest-brown phone:text-sm phone:font-normal text-xl font-medium whitespace-normal;
+}
+
+.flexibleTitle {
+  @apply phone:h-auto text-crest-brown phone:text-sm phone:font-normal text-xl font-medium whitespace-normal overflow-ellipsis overflow-hidden truncate;
+}
+
+.potraitThumbnail {
+  @apply h-[125px] w-full cursor-pointer rounded-t;
+}
+
+/* Styles for landscape view*/
+.landscapeWrapper {
+  @apply w-[344px]  h-auto phone:w-full border  rounded  flex gap-x-1;
+}
+
+.landscapeTitle {
+  @apply h-[52px] phone:h-[34px] phone:leading-4 leading-6 text-crest-brown phone:text-sm phone:font-normal text-xl font-medium whitespace-normal;
+}

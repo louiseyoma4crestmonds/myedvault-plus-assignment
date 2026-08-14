@@ -1,0 +1,29 @@
+.frame {
+  @apply w-full h-[98%]  flex;
+}
+.navArea {
+  @apply w-[198px] h-full bg-crest-white;
+}
+.topPane {
+  @apply w-full  phone:h-auto phone:flex-col-reverse phone:mb-4 flex justify-between items-center;
+}
+
+.topPane2 {
+  @apply h-[9%];
+}
+
+.mainPane {
+  @apply w-full phone:w-full h-full  px-8 phone:px-0 py-4;
+}
+.titleBar {
+  @apply w-full h-[8%] phone:h-auto text-neutral-700 text-2xl phone:text-lg phone:px-2 font-bold flex items-center px-8;
+}
+.mainContent {
+  @apply w-full h-[88%] px-8 phone:px-2 pt-8 pb-4 bg-white rounded-lg mt-[17px];
+}
+.searchInput {
+  @apply w-full h-full z-10 bg-white text-sm relative bg-opacity-0 outline-none px-4 text-crest-gray100;
+}
+.courseCardContainer {
+  @apply w-full grid grid-cols-3 gap-6;
+}

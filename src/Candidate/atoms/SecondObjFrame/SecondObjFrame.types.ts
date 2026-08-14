@@ -1,0 +1,20 @@
+export type SecondObjFrameProps = {
+  title: string;
+  index: number;
+  status?: string;
+  hasChildren: boolean;
+  duration: string;
+  objectiveId: any;
+  userToken: string;
+  score: string;
+  attempt: string;
+  email: string;
+  isMobile: boolean;
+  lastObjective: boolean;
+  setShowModal: (arg: boolean) => void;
+  setModalValue: (arg: string) => void;
+  blinkState2: boolean;
+  module: any;
+  courseStarted: number;
+  userMainId: any;
+};

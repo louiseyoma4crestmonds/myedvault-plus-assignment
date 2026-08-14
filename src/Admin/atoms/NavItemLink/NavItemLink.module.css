@@ -1,0 +1,39 @@
+.navFrame {
+  @apply select-none h-11  flex items-center phone:text-xs;
+}
+.navLink {
+  @apply flex items-center h-full w-full;
+}
+
+/* .navLink svg {
+  @apply fill-crest-sub-text;
+} */
+
+.navLink:hover {
+  @apply rounded-md  bg-[#eee7f8] text-[#3c3c3c]  py-1;
+}
+
+.navLinkActive:hover {
+  @apply rounded-md bg-[#EEE7F8] text-[#663AC9];
+}
+
+.navLinkActive {
+  @apply rounded-md bg-[#EEE7F8] py-1 text-[#663AC9] font-semibold;
+}
+
+/* .navLinkActive svg {
+  @apply ml-2;
+} */
+
+/* 
+.navLinkText {
+  @apply ml-3 text-crest-sub-text;
+} */
+
+/* .subItemsActive {
+  @apply w-full h-8 flex items-center pl-2 rounded-md bg-crest-white hover:bg-crest-light-pink hover:text-crest-red  cursor-pointer text-[#FC4409];
+}
+.subItemsInActive {
+  @apply w-full h-8 flex items-center pl-2 rounded-md bg-crest-white hover:bg-crest-gray101  cursor-default text-crest-sub-text;
+}
+*/

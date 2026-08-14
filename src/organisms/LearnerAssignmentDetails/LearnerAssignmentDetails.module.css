@@ -1,0 +1,109 @@
+.container {
+  @apply fixed bottom-0 left-0 right-0 z-50 sm:static w-screen max-w-full sm:w-[652px] sm:max-w-[652px] bg-white rounded-t-lg sm:rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 flex flex-col justify-start items-start sm:mx-0;
+}
+
+.loadingContainer {
+  @apply w-full max-w-full sm:w-[652px] sm:max-w-[652px] bg-white rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 inline-flex flex-col justify-start items-center p-8;
+}
+
+.loadingText {
+  @apply text-gray-500;
+}
+
+.errorContainer {
+  @apply w-full max-w-full sm:w-[652px] sm:max-w-[652px] bg-white rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 inline-flex flex-col justify-start items-center p-8;
+}
+
+.errorText {
+  @apply text-red-500;
+}
+
+.header {
+  @apply self-stretch px-4 sm:px-6 pt-6 pb-0 flex justify-start items-center;
+}
+
+.closeButton {
+  @apply absolute top-4 right-4 cursor-pointer p-1 z-50;
+}
+
+.divider {
+  @apply self-stretch h-px bg-neutral-200;
+}
+
+.content {
+  @apply self-stretch px-4 sm:px-6 py-8 flex flex-col justify-start items-start gap-8 overflow-y-auto max-h-[60vh] sm:max-h-[70vh];
+}
+
+.detailsSection {
+  @apply self-stretch flex flex-col justify-start items-start gap-4;
+}
+
+.titleSection {
+  @apply self-stretch flex flex-col justify-center items-start gap-2.5;
+}
+
+.infoRowStart {
+  @apply inline-flex justify-start items-start gap-2;
+}
+
+.infoRow {
+  @apply flex flex-nowrap items-start w-full;
+}
+
+.infoRow .label {
+  @apply flex-shrink-0 mr-2;
+}
+
+.infoRow .value {
+  @apply flex-1;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.descriptionSection {
+  @apply self-stretch flex flex-col justify-start items-start gap-3;
+}
+
+.descriptionContainer {
+  @apply self-stretch flex flex-col justify-start items-start gap-0.5;
+}
+
+.descriptionText {
+  @apply self-stretch text-neutral-800 text-sm font-medium leading-tight whitespace-pre-line;
+}
+
+.statusSection {
+  @apply self-stretch flex justify-start items-start gap-48;
+}
+
+.statusContainer {
+  @apply w-40 flex justify-start items-center gap-2;
+}
+
+.statusLabel {
+  @apply text-neutral-800 text-sm font-bold font-['GT_Walsheim_Pro'] leading-tight;
+}
+
+.deadlineSection {
+  @apply w-full sm:w-[604px] flex flex-col justify-center items-start gap-2.5;
+}
+
+.deadlineLabel {
+  @apply text-neutral-800 text-sm font-bold font-['GT_Walsheim_Pro'] leading-tight;
+}
+
+.deadlineValue {
+  @apply text-gray-500 text-sm font-normal font-['GT_Walsheim_Pro'] leading-tight;
+}
+
+.footerDivider {
+  @apply self-stretch h-px bg-stone-300;
+}
+
+.footer {
+  @apply self-stretch p-4 flex justify-end items-center gap-4;
+}
+
+.uploadButton {
+  @apply w-full sm:w-auto px-8 py-3.5 text-white bg-indigo-600 rounded flex justify-center items-center gap-2.5;
+}

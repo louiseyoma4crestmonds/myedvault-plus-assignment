@@ -1,0 +1,9 @@
+.frame {
+  @apply w-[898px] phone:w-full phone:mx-2  pt-8 bg-white rounded-lg;
+}
+.innerFrameTop {
+  @apply w-full px-12  phone:px-4;
+}
+.titleBar {
+  @apply w-full h-14 px-4 phone:h-11 py-2.5 bg-neutral-100 rounded-lg flex justify-between items-center;
+}

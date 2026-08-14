@@ -1,0 +1,19 @@
+.searchBox {
+  @apply w-[325px] phone:w-full flex justify-between items-center bg-white border border-[#DEDEDE] rounded-lg text-black800 hover:border-blue800 pl-3 pr-4;
+}
+
+.searchBoxInputDiv {
+  @apply w-full self-center;
+}
+
+.input {
+  @apply w-full text-sm bg-transparent phone:px-0 outline-none;
+}
+
+.mobileSearchIcon {
+  @apply cursor-pointer self-center shrink-0 phone:inline-block hidden;
+}
+
+.searchIcon {
+  @apply cursor-pointer self-center shrink-0 tablet:inline-block desktop:inline-block laptop:inline-block plasma:inline-block hidden;
+}

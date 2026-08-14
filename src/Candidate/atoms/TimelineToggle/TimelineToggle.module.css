@@ -1,0 +1,15 @@
+.toggleContainer {
+  @apply border w-12 flex shadow-md rounded-sm bg-crest-ash107 cursor-pointer;
+}
+
+.toggleWeekDiv {
+  @apply flex justify-center items-center w-12 py-0.5 rounded text-sm font-medium;
+}
+
+.activeToggle {
+  @apply bg-crest-pink text-crest-white;
+}
+
+.inActiveToggle {
+  @apply text-crest-black;
+}

@@ -1,0 +1,3 @@
+.frame {
+  @apply w-full h-[30px] flex gap-x-[4px] text-[#979797] text-[14px] phone:text-[10px] flex items-center;
+}

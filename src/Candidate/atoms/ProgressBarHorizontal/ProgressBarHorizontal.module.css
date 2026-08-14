@@ -1,0 +1,23 @@
+.progressBarFrame {
+  @apply w-full h-10 mt-6  mb-2 flex justify-between items-center leading-none phone:mt-1 phone:gap-8;
+}
+.prgressLeftPane {
+  @apply w-1/2 text-crest-black text-xl phone:text-sm pl-4 phone:pt-2;
+}
+
+.prgressRightPane {
+  @apply w-1/2  h-4 flex justify-between  phone:pr-4;
+}
+.progressInnerFrame {
+  @apply w-[80%] h-full phone:w-[75%]  bg-gray-300 rounded-md;
+}
+.greenBar {
+  @apply h-4 bg-crest-green p-0.5 text-center text-xs font-medium leading-none  rounded-lg;
+}
+/* 
+.progressBar{
+  width: 23%;
+  height: 100%;
+  border-radius: 10px;
+  background-color: rgb(10, 158, 10);
+} */

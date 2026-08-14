@@ -1,0 +1,6 @@
+.videoFrame {
+  @apply w-full h-auto  phone:h-[50%];
+}
+.videoControl {
+  @apply w-full max-w-full h-full rounded-lg phone:rounded-none;
+}

@@ -1,0 +1,7 @@
+.container {
+  @apply bg-[#4856DD] py-6 sm:py-8 px-4 sm:px-8 text-white text-center;
+}
+
+.inner {
+  @apply w-full max-w-[1140px] px-1 sm:px-8 inline-flex flex-col justify-start items-center gap-8;
+}

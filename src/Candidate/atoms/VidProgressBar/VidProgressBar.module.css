@@ -1,0 +1,3 @@
+.VidProgressBar {
+  @apply w-24 h-1.5 bg-[#ECA45A] rounded-lg mt-5 ml-2;
+}

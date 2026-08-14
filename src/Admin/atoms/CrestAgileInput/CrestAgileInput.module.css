@@ -1,0 +1,38 @@
+.crestAgileInput {
+  @apply text-black800 hover:border-blue800 focus:border-[2px] focus:border-primaryTwo50 border border-[#C2C2C2] outline-none text-sm  rounded-md  px-4 bg-white;
+}
+
+.textArea {
+  @apply hover:border-blue800 focus:border-[2px] focus:border-primaryTwo50 p-4 w-full border border-[#C2C2C2] rounded-md bg-white outline-none h-[125px];
+}
+
+/* Width Styling*/
+.normalWidth {
+  @apply w-[498px];
+}
+.fullWidth {
+  @apply w-full;
+}
+.middleWidth {
+  @apply w-11/12;
+}
+
+/* Height Styling */
+.smallHeight {
+  @apply h-[33px];
+}
+.mediumHeight {
+  @apply h-11 text-lg;
+}
+.largeHeight {
+  @apply h-20;
+}
+
+/* Variant Styling*/
+.selectVariant {
+  @apply self-center cursor-pointer w-full bg-white h-full outline-none;
+}
+
+.disabled {
+  @apply pointer-events-none h-16 border border-black100 text-base text-black100 rounded-md px-4 bg-black100;
+}

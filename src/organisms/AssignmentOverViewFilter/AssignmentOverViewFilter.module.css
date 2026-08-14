@@ -1,0 +1,24 @@
+.style1 {
+  @apply w-full relative flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-left text-xl text-[#3c3c3c] mb-4;
+}
+
+.style2 {
+  @apply flex flex-row items-center justify-start gap-2;
+}
+
+.style3 {
+  @apply relative text-2xl;
+}
+
+.style4 {
+  @apply w-full sm:w-auto flex flex-col sm:flex-row sm:items-center gap-4 text-sm;
+}
+
+.style5 {
+  @apply hidden sm:block relative;
+}
+
+.style6 {
+  @apply rounded bg-[#4856DD] flex items-center justify-center py-2 px-6 text-center text-white text-sm w-full sm:w-auto gap-2;
+  /* Added gap-2 */
+}

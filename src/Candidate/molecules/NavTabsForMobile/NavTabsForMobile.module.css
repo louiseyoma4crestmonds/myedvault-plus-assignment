@@ -1,0 +1,10 @@
+.secondObjFrameToggle {
+  @apply mr-1 w-4 h-4 transform duration-200 cursor-pointer;
+}
+.secondObjFrameToggleOpen {
+  @apply rotate-180 cursor-pointer;
+}
+
+.selectBox {
+  @apply px-2 py-3 bg-[#434343] border border-[#FE6133] rounded;
+}

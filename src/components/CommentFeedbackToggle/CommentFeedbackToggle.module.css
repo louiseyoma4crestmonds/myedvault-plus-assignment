@@ -1,0 +1,19 @@
+.style1 {
+  @apply justify-start text-xl leading-loose cursor-pointer transition-colors pb-3;
+}
+
+.style2 {
+  @apply inline-flex justify-start items-end gap-8 z-10;
+}
+
+.style3 {
+  @apply flex justify-center items-center;
+}
+
+.style4 {
+  @apply text-[#4856DD] font-medium border-b-2 border-[#4856DD];
+}
+
+.style5 {
+  @apply text-neutral-600 font-normal;
+}

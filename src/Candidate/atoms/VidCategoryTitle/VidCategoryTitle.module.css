@@ -1,0 +1,6 @@
+.VidCategoryTitleWrapper {
+  @apply bg-[#FCDED4] pt-1 rounded-sm w-[105px] h-[30px] ml-2 mt-8 text-center;
+}
+.VidCategoryTitleText {
+  @apply font-normal text-[11px] text-crest-brown pt-[0.2rem];
+}

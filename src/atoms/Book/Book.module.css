@@ -1,0 +1,3 @@
+.style1 {
+  @apply w-[128px] relative max-h-full;
+}

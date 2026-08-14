@@ -1,0 +1,21 @@
+.frame {
+  @apply w-full h-[30%] phone:h-[60%] flex justify-center items-center bg-crest-ash100 fixed inset-x-0 bottom-0 rounded-xl shadow-inner;
+}
+.innerFrame {
+  @apply w-[99%] h-[95%]  bg-crest-white rounded-xl flex flex-row phone:flex-col;
+}
+.textFrame {
+  @apply w-[70%] h-full phone:h-auto text-justify my-8 ml-16 mr-10 phone:ml-0 phone:px-8 phone:w-full phone:text-justify text-xl text-crest-black;
+}
+.buttonFrame {
+  @apply w-[30%] h-full phone:h-[20%] phone:pb-4 flex justify-center items-center phone:w-full;
+}
+.policy {
+  @apply text-crest-red underline cursor-pointer;
+}
+.buttonStyle1 {
+  @apply w-36 h-14 border-2 border-crest-orange rounded-lg text-crest-red hover:text-crest-white font-bold text-xl mr-10 hover:bg-crest-orange;
+}
+.acceptButton {
+  @apply w-36 h-14 bg-crest-orange rounded-lg font-bold text-crest-white text-xl;
+}

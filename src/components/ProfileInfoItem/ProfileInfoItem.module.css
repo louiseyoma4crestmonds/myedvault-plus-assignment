@@ -1,0 +1,11 @@
+.container {
+  @apply self-stretch flex flex-col justify-start items-start gap-2;
+}
+
+.label {
+  @apply text-neutral-500 text-sm font-medium;
+}
+
+.value {
+  @apply text-neutral-900 text-xl font-normal;
+}

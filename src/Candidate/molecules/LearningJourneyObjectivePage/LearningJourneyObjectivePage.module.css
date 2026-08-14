@@ -1,0 +1,7 @@
+.frame {
+  @apply w-full h-full phone:bg-crest-white phone:h-[618px] phone:mt-4;
+}
+
+.bodyContent {
+  @apply w-full  mt-4 px-4;
+}

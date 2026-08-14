@@ -1,0 +1,9 @@
+.frame {
+  @apply w-[99.8%] h-[calc(100vh-118px)] phone:h-[calc(100vh-180px)] px-4  mt-0.5 ml-0.5 flex justify-center items-center;
+}
+.menuFrame {
+  @apply w-[260px] h-[200px] overflow-y-auto phone:invisible phone:w-0 phone:h-0 origin-top-left  bg-white top-10 z-10 absolute py-4 border border-[#f0f0f0] rounded-lg;
+}
+.menuFrameInner {
+  @apply flex phone:invisible phone:w-0 phone:h-0 items-center px-4 py-1 border-[1px] border-b-[#f0f0f0] text-[#262626] text-sm font-normal flex  justify-start items-start;
+}

@@ -1,0 +1,15 @@
+.learningJourneyItemContainer {
+  @apply flex justify-between;
+}
+
+.learningJourneyItemContent {
+  @apply flex items-center;
+}
+
+.learningJourneyItemContent .itemNumber {
+  @apply flex rounded-full text-crest-red  w-10 h-10 text-lg items-center justify-center phone:rounded-sm phone:text-crest-red  phone:w-8 phone:h-8 tablet:bg-[#FFDDC4] laptop:bg-[#FFDDC4] desktop:bg-[#FFDDC4] plasma:bg-[#FFDDC4];
+}
+
+.learningJourneyItemContent .itemTitle {
+  @apply ml-7 text-lg font-medium;
+}

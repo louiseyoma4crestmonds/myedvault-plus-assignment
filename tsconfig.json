@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": ["cypress"],
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@/admin/*": ["src/Admin/*"],
+      "@/components/*": ["src/components/*"],
+      "@/atoms/*": ["src/atoms/*"],
+      "@/molecules/*": ["src/molecules/*"],
+      "@/organisms/*": ["src/organisms/*"],
+      "@/layouts/*": ["src/layouts/*"],
+      "@/hooks/*": ["src/hooks/*"],
+      "@/sharedComponents/*": ["src/SharedComponents/*"],
+      "@/helpers/*": ["src/helpers/*"],
+      "@/constants/*": ["src/constants/*"],
+      "@/services/*": ["src/services/*"],
+      "@/types/*": ["src/types/*"],
+      "@/utils/*": ["src/utils/*"],
+      "@/styles/*": ["styles/*"],
+      "@/lib/*": ["lib/*"]
+    },
+    "incremental": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "cypress/e2e/admin/features.cy.ts",
+    "src/Candidate/organisms/CourseLibraryComponents/PdfBuilder/PdfViewer/PdfViewer.jsx",
+    "public/firebase-messaging-sw.js"
+  ],
+  "exclude": ["node_modules", "mochawesome-report"]
+}

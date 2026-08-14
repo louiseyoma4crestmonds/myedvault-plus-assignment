@@ -1,0 +1,7 @@
+.NavBar {
+  @apply flex px-6  phone:justify-between gap-x-4 phone:gap-x-0 text-xl phone:text-lg font-medium text-black300 border-b;
+}
+
+.activeNavBarItem {
+  @apply text-primaryOne900 border-b-2 border-b-primaryOne900  self-center pb-4 px-8;
+}

@@ -1,0 +1,27 @@
+.style1 {
+  @apply self-stretch flex-1 flex flex-col justify-start items-start w-full;
+}
+
+.style2 {
+  @apply flex-1 w-full flex flex-col justify-start items-start;
+}
+
+.style3 {
+  @apply self-stretch pl-5 pr-4 py-4 border-b-[0.50px] border-neutral-200 inline-flex justify-start items-start gap-6 cursor-pointer;
+}
+
+.style4 {
+  @apply bg-indigo-50;
+}
+
+.style5 {
+  @apply flex-1 flex justify-start items-start gap-3;
+}
+
+.style6 {
+  @apply flex-1 inline-flex flex-col justify-start items-start gap-1;
+}
+
+.style7 {
+  @apply inline-flex flex-col justify-start items-end gap-0.5;
+}

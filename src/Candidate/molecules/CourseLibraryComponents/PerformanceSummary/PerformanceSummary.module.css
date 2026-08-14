@@ -1,0 +1,34 @@
+.frame {
+  @apply w-[45%] phone:w-[95%]  bg-white rounded-[8px] p-8 flex flex-col gap-y-[24px] phone:px-4;
+}
+.titleArea {
+  @apply w-full h-[48px] border-b-[1px] border-[#C2C2C2] flex justify-between items-center;
+}
+/* h-[240px] */
+.tableStyle {
+  @apply w-full h-auto border-[1px] border-[#979797] rounded-lg  phone:text-[12px];
+}
+.rowStyleHeader {
+  @apply w-full h-[40px] flex  border-b-[1px] border-[#979797] rounded-t-lg text-[#262626] font-bold text-[16px];
+}
+.rowStyle {
+  @apply w-full h-[40px] flex  border-b-[1px] border-[#979797];
+}
+.rowStyleBottom {
+  @apply w-full h-[40px] flex;
+}
+.headerStyle {
+  @apply w-1/2 h-full bg-[#FAFAFA] pl-[16px] border-r-[1px] border-[#979797] rounded-tl-lg flex items-center;
+}
+.headerStyleRight {
+  @apply w-1/2 h-full bg-[#FAFAFA] rounded-tr-lg flex items-center pl-[14px];
+}
+.itemBox {
+  @apply w-1/2 h-full text-[#555555]   border-r-[1px] border-[#979797] pl-[16px] flex items-center;
+}
+.itemBoxRight {
+  @apply w-1/2 h-full text-[#555555]  border-[#979797] pl-[16px] flex items-center;
+}
+.itemBoxRightGreen {
+  @apply w-1/2 h-full text-[#05AA4B]  border-[#979797] pl-[16px] flex items-center;
+}

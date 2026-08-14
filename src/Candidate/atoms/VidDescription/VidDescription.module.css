@@ -1,0 +1,6 @@
+.VidDescriptionTitle {
+  @apply text-crest-brown font-medium text-3xl;
+}
+.VidDescriptionDes {
+  @apply text-base font-normal text-crest-deepBlack mt-4;
+}

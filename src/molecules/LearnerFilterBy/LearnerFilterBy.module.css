@@ -1,0 +1,23 @@
+.container {
+  @apply space-y-4;
+}
+
+.header {
+  @apply self-stretch py-1 border-b-[0.8px] border-stone-300 flex justify-between items-center;
+}
+
+.headerTitle {
+  @apply text-neutral-800 text-lg font-bold leading-relaxed;
+}
+
+.closeIcon {
+  @apply cursor-pointer;
+}
+
+.sectionTitle {
+  @apply self-stretch text-neutral-800 text-sm font-bold py-2 leading-tight;
+}
+
+.applyButton {
+  @apply w-full py-3 rounded bg-indigo-600 text-white text-sm font-normal flex justify-center items-center;
+}

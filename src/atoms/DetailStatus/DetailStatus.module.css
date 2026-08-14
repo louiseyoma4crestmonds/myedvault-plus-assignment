@@ -1,0 +1,7 @@
+.style1 {
+  @apply p-1 rounded flex justify-center items-center gap-2;
+}
+
+.style2 {
+  @apply justify-start text-[10px] font-medium;
+}

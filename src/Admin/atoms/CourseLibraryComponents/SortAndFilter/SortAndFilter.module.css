@@ -1,0 +1,12 @@
+.frame {
+  @apply min-w-[128px] h-[34px]   border-[1px] px-[13px] py-[8px] border-[#DEDEDE] bg-[#FAFAFA]  cursor-pointer flex items-center justify-between;
+}
+.textStyle {
+  @apply text-[12px] text-[#3C3C3C] relative;
+}
+.dropdown {
+  @apply min-w-[128px] max-h-[120px] overflow-y-auto border-[1px] absolute origin-bottom-right mt-36  -ml-4 z-50 bg-white px-4 py-2;
+}
+.dropDownOption {
+  @apply text-[12px] h-6 text-[#262626] py-1 border-b-[1px] border-b-[#DEDEDE] cursor-pointer;
+}

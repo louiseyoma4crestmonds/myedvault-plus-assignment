@@ -1,0 +1,6 @@
+.PageNotFoundText {
+  @apply text-lg text-crest-gray100 font-normal text-center tracking-wide;
+}
+.PageNotFoundImg {
+  @apply flex justify-center;
+}

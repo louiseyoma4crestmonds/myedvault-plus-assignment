@@ -1,0 +1,3 @@
+.frame {
+  @apply w-[456px]  pb-12 phone:w-[100%] phone:mx-4 bg-crest-white rounded-md shadow-sm;
+}

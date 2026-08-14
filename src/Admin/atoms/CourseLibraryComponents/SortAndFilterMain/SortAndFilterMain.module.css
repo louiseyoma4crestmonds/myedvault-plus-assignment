@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full  flex flex-col relative;
+}
+.dropDownMenu {
+  @apply w-auto max-h-[200px] rounded-[8px] border-[1px] border-[#C2C2C2] bg-white block transform transition duration-300 ease-in-out absolute top-full right-0 z-10 py-[16px] px-[10px] flex flex-col  overflow-y-auto;
+}

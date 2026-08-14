@@ -1,0 +1,12 @@
+.frame {
+  @apply w-[40%] pb-10 tablet:w-[70%] phone:w-[95%] bg-crest-white rounded-lg phone:pb-7;
+}
+.modalTitle {
+  @apply w-full px-4 text-4xl font-bold text-crest-black items-center flex justify-center mt-8 mb-4 gap-2.5 phone:gap-0 phone:text-xl;
+}
+.messageStyle {
+  @apply w-full px-14 text-xl font-normal text-crest-gray100 text-center phone:px-3 phone:text-base;
+}
+.buttonFrame {
+  @apply w-full flex flex-row justify-center mt-10 gap-2.5 phone:mt-5 phone:px-5;
+}

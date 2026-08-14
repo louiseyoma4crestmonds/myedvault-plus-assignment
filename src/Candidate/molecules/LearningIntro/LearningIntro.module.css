@@ -1,0 +1,30 @@
+.frame {
+  @apply w-3/5 h-auto bg-black bg-opacity-80 rounded-lg pb-6 phone:h-auto phone:w-full phone:mx-4;
+}
+.closeButtonArea {
+  @apply w-full h-8 flex justify-end px-8 mt-2 phone:px-4;
+}
+.middlePane {
+  @apply w-full flex flex-row mt-2 phone:flex-col;
+}
+.leftPane {
+  @apply w-1/3 h-[calc(100%-4rem)] flex flex-col text-center phone:w-full phone:h-auto;
+}
+
+.rightPane {
+  @apply w-2/3 h-[calc(100%-4rem)] phone:w-full phone:flex phone:justify-center;
+}
+.innerFrame {
+  @apply w-11/12 h-[calc(100%-2rem)] bg-black bg-opacity-30 rounded-lg px-8 pb-4 phone:px-4;
+}
+
+.textSize1 {
+  @apply text-3xl font-bold text-crest-white mt-16 phone:mt-0 phone:leading-none;
+}
+
+.textSize2 {
+  @apply text-2xl font-bold text-crest-white pt-4;
+}
+.textStyle3 {
+  @apply text-crest-white ml-6 h-8 phone:ml-2;
+}

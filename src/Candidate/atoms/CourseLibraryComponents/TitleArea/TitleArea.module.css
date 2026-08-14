@@ -1,0 +1,15 @@
+.frame {
+  @apply w-full h-[40px] flex justify-between items-center phone:h-auto phone:flex-col phone:gap-y-[24px] phone:justify-start;
+}
+.searchInput {
+  @apply w-[85%] phone:w-full h-full phone:h-[45px] text-sm relative bg-white outline-none px-4;
+}
+.title {
+  @apply phone:w-full phone:h-[36px] text-[37px] text-[#262626] leading-[120%] phone:font-bold phone:text-[24px];
+}
+.searchArea {
+  @apply w-[40%]  phone:w-full  h-full phone:h-12 flex justify-end phone:justify-start;
+}
+.innerSection {
+  @apply w-[85%] text-black800 bg-white hover:border-blue800 focus:border-[2px] focus:border-primaryTwo50  phone:w-full pl-3  border phone:mr-2  border-[#DEDEDE] outline-[#C2C2C2] rounded-lg flex justify-between items-center pr-4;
+}

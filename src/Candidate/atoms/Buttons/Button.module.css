@@ -1,0 +1,63 @@
+.buttonObject {
+  @apply flex justify-center h-10 items-center mx-8  rounded-sm font-medium phone:mx-0;
+}
+
+.buttonObjectPrimary {
+  @apply bg-crest-green text-crest-white cursor-pointer;
+}
+
+.buttonObjectSeconday {
+  @apply text-black bg-crest-black phone:bg-crest-white rounded-lg md:bg-crest-white cursor-pointer phone:border-2 phone:border-black phone:border-opacity-75 md:border-2 md:border-black md:border-opacity-75;
+}
+
+.buttonObjectWidthNormal {
+  @apply laptop:w-32;
+}
+.flexibleButton {
+  @apply w-auto px-4 phone:px-1 bg-[#F31629] text-crest-white text-lg phone:text-[12px] leading-3 font-medium cursor-pointer rounded-lg;
+}
+.flexibleButton1 {
+  @apply w-auto h-14 px-4 bg-crest-pink text-crest-white cursor-pointer rounded-lg;
+}
+.flexibleButtonSecondary {
+  @apply w-auto h-14 px-4 border-2 border-black border-opacity-75 cursor-pointer rounded-lg;
+}
+.buttonObjectWidthFit {
+  @apply w-full;
+}
+
+.inactiveButton {
+  @apply bg-crest-black text-crest-white cursor-default;
+}
+
+.activeButton {
+  @apply bg-[#FC4409] text-crest-white mx-0 cursor-pointer rounded-md w-40 phone:w-full;
+}
+.errorButton {
+  @apply bg-crest-pink text-crest-white cursor-pointer;
+}
+
+.completeButton {
+  @apply bg-[#009B41] text-crest-white text-lg cursor-pointer rounded-lg mx-0 phone:h-6 phone:px-2 phone:text-xs;
+}
+.completeButtonInactive {
+  @apply bg-[#05AA4B]  text-crest-white bg-opacity-50 text-lg  rounded-lg mx-0   phone:text-xs;
+}
+.retryButton {
+  @apply bg-crest-red-dark text-crest-white cursor-pointer text-lg rounded-lg mx-0  phone:h-6 phone:px-2 phone:text-xs;
+}
+.secondaryRed500 {
+  @apply border border-red500  text-red500 rounded-md;
+}
+.startButton {
+  @apply bg-[#4856DD] text-crest-white items-center cursor-pointer text-lg rounded-lg gap-2 mx-0  phone:h-6 phone:px-2 phone:text-xs;
+}
+.startButton2 {
+  @apply bg-[#4856DD] text-crest-white items-center cursor-pointer text-lg rounded-lg gap-2 mx-0 phone:w-full phone:h-10 phone:px-2 phone:text-xs;
+}
+.inprogressButton {
+  @apply bg-[#FCE7E5] text-[#D62F00] cursor-pointer text-lg rounded-lg mx-0 phone:text-xs phone:h-7 phone:px-2 phone:leading-3;
+}
+.cancelButton {
+  @apply bg-crest-transparent border border-[#3C3C3C] px-4 rounded-lg phone:text-sm phone:px-7;
+}

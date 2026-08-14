@@ -1,0 +1,11 @@
+.container {
+  @apply w-80 flex flex-col items-center gap-2;
+}
+
+.title {
+  @apply text-center text-neutral-800 text-xl font-medium leading-8;
+}
+
+.description {
+  @apply w-72 text-center text-neutral-600 text-sm font-normal leading-5;
+}

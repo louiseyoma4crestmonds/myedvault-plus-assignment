@@ -1,0 +1,7 @@
+.container {
+  @apply w-4 h-4 bg-[#4856DD] rounded-[80px] inline-flex justify-center items-center;
+}
+
+.text {
+  @apply text-center justify-start text-white text-xs font-medium leading-4;
+}

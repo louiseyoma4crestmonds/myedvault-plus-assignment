@@ -1,0 +1,3 @@
+.titleWidth {
+  @apply max-w-[420px]  phone:w-[210px]  text-neutral-800 text-xl phone:text-sm font-medium truncate;
+}

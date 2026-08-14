@@ -1,0 +1,47 @@
+[2K[1G[1myarn run v1.22.22[22m
+[2K[1G[2m$ next dev -p 3000 -p 5000[22m
+[32mready[39m - started server on 0.0.0.0:5000, url: http://localhost:5000
+[36minfo[39m  - Loaded env from /home/runner/workspace/.env
+[36minfo[39m  - automatically enabled Fast Refresh for 1 custom loader
+
+[1m[33mwarn[39m[22m - As of Tailwind CSS v3.3, the `@tailwindcss/line-clamp` plugin is now included by default.
+[1m[33mwarn[39m[22m - Remove it from the `plugins` array in your configuration to eliminate this warning.
+[35mevent[39m - compiled client and server successfully in 2.8s (283 modules)
+[36mwait[39m  - compiling...
+[35mevent[39m - compiled successfully in 433 ms (248 modules)
+[36mwait[39m  - compiling / (client and server)...
+[35mevent[39m - compiled client and server successfully in 393 ms (399 modules)
+Warning: Each child in a list should have a unique "key" prop.
+
+Check the top-level render call using <div>. See https://reactjs.org/link/warning-keys for more information.
+    at div
+    at LandingPageNavArea (webpack-internal:///./src/Admin/molecules/LandingPageComponents/LandingPageNavArea/LandingPageNavArea.tsx:28:13)
+    at div
+    at LandingPageBackground (webpack-internal:///./src/Admin/molecules/LandingPageComponents/LandingPageBackground/LandingPageBackground.tsx:34:74)
+    at div
+    at Home (webpack-internal:///./src/pages/index.tsx:23:84)
+    at CookiesProvider (file:///home/runner/workspace/node_modules/react-cookie/esm/index.mjs:17:15)
+    at SessionProvider (/home/runner/workspace/node_modules/next-auth/react/index.js:454:24)
+    at MyApp (webpack-internal:///./src/pages/_app.tsx:29:18)
+    at StyleRegistry (/home/runner/workspace/node_modules/styled-jsx/dist/index/index.js:448:36)
+    at AppContainer (/home/runner/workspace/node_modules/next/dist/server/render.js:298:29)
+    at AppContainerWithIsomorphicFiberStructure (/home/runner/workspace/node_modules/next/dist/server/render.js:327:57)
+    at div
+    at Body (/home/runner/workspace/node_modules/next/dist/server/render.js:614:21)
+[36mwait[39m  - compiling /_error (client and server)...
+[35mevent[39m - compiled client and server successfully in 127 ms (400 modules)
+[36mwait[39m  - compiling /api/auth/[...nextauth] (client and server)...
+[35mevent[39m - compiled successfully in 32 ms (122 modules)
+[33mwarn[39m  - Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/basic-features/fast-refresh#how-it-works
+[36mwait[39m  - compiling /candidate/video-play/[videoId] (client and server)...
+[33mwarn[39m  - Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/basic-features/fast-refresh#how-it-works
+Load failed
+[35mevent[39m - compiled client and server successfully in 496 ms (559 modules)
+[90mundefined[39m
+[90mundefined[39m
+[36mwait[39m  - compiling /candidate/video-hub/home...
+[35mevent[39m - compiled client and server successfully in 489 ms (614 modules)
+[36mwait[39m  - compiling /_error (client and server)...
+[35mevent[39m - compiled client and server successfully in 85 ms (615 modules)
+[36mwait[39m  - compiling /candidate/video-hub/home/Watch-History...
+[35mevent[39m - compiled client and server successfully in 371 ms (635 modules)

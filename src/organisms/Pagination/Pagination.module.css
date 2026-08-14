@@ -1,0 +1,19 @@
+.paginationContainer {
+  @apply flex text-sm items-center flex-row phone:flex-col phone:space-y-2;
+}
+
+.paginationFrame {
+  @apply flex text-sm items-center flex-row border border-black500 rounded;
+}
+.paginationDiv {
+  @apply px-3 py-1.5 cursor-pointer bg-white font-medium text-sm border border-black500  text-black500 phone:bg-white100;
+}
+.paginationDivActive {
+  @apply bg-red50 text-red500 px-3 py-1.5 cursor-pointer font-medium text-sm border border-black500;
+}
+.paginationDivBtn {
+  @apply px-1 py-1.5 cursor-pointer bg-white border border-[#DEDEDE] text-[#3C3C3C] flex items-center phone:bg-white100;
+}
+.mpaginationDropdown {
+  @apply border outline-none border-[#C8CCD2] rounded px-1 py-2 cursor-pointer text-[15px];
+}

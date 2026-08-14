@@ -1,0 +1,45 @@
+.frame2 {
+  @apply w-full h-full;
+}
+.pageTitle {
+  @apply w-full py-2 text-2xl text-[#262626] font-bold phone:px-2;
+}
+.innerFrame {
+  @apply w-full space-y-6 phone:px-2;
+}
+.emailFrame {
+  @apply w-full h-14 py-2 bg-crest-white rounded-md  px-4 text-neutral-800 text-xl font-bold flex items-center;
+}
+.content {
+  @apply w-full bg-crest-white rounded-lg mt-3 pb-8;
+}
+.base {
+  @apply w-full h-[7%] mt-[1.5%] phone:gap-4 flex justify-between phone:h-auto phone:justify-start phone:flex-col phone:py-16 phone:flex-col-reverse;
+}
+.searchInput {
+  @apply w-full h-10 z-10 ml-6 bg-white text-lg relative bg-opacity-0 outline-none px-4 text-crest-gray100;
+}
+.radioStyleFrame {
+  @apply w-full py-1;
+}
+.radioStyle {
+  @apply w-4 h-4 mr-2 accent-crest-purple200;
+}
+.radioLabel {
+  @apply flex items-center;
+}
+.dateFrame {
+  @apply flex items-center border border-opacity-40 w-full  h-10 border-crest-gray100 rounded text-base  font-normal outline-none py-1 px-3 mt-2 phone:mt-0 text-crest-gray100;
+}
+.horizontalRule {
+  @apply w-[95%] h-1 border-b;
+}
+.stripeInputField {
+  @apply w-full outline-none h-8 px-3 py-1.5 bg-white rounded border border-stone-300 justify-start items-center gap-1 inline-flex;
+}
+.menuFrame {
+  @apply w-[260px] h-[200px] overflow-y-auto phone:invisible phone:w-0 phone:h-0 origin-top-left  bg-white top-10 z-10 absolute py-4 border border-[#f0f0f0] rounded-lg;
+}
+.menuFrameInner {
+  @apply flex phone:invisible phone:w-0 phone:h-0 items-center px-4 py-1 border-[1px] border-b-[#f0f0f0] text-[#262626] text-sm font-normal flex  justify-start items-start;
+}

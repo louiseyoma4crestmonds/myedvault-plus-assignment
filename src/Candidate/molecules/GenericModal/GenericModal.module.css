@@ -1,0 +1,9 @@
+.frame {
+  @apply phone:w-full tablet:w-2/5 laptop:w-2/5 desktop:w-2/5 plasma:w-2/5 h-auto  bg-crest-white rounded-lg px-4;
+}
+.headingText {
+  @apply w-full text-4xl text-crest-black font-bold text-center mt-8;
+}
+.messageBody {
+  @apply text-xl text-crest-black py-10 leading-10 text-center;
+}

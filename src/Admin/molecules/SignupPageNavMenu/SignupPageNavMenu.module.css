@@ -1,0 +1,10 @@
+.frame {
+  @apply h-16 w-full rounded-lg border justify-evenly  px-6 flex phone:justify-start;
+}
+.tabFrame {
+  @apply h-full flex items-center whitespace-nowrap;
+}
+
+.numberCycle {
+  @apply w-9 h-9 rounded-full flex justify-center items-center cursor-pointer;
+}

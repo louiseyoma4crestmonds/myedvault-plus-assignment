@@ -1,0 +1,3 @@
+.style1 {
+  @apply w-full relative shadow-custom rounded-lg bg-white overflow-hidden flex flex-col items-start justify-start text-left text-sm text-[#1f2a37];
+}

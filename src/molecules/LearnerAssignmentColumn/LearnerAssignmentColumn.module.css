@@ -1,0 +1,11 @@
+.container {
+  @apply w-full flex flex-col text-sm items-start justify-start;
+}
+
+.message {
+  @apply text-gray-500 mt-2;
+}
+
+.assignmentRow {
+  @apply w-full cursor-pointer;
+}

@@ -1,0 +1,7 @@
+.style1 {
+  @apply inline-block cursor-pointer hover:opacity-80 transition-opacity pt-3;
+}
+
+.style2 {
+  @apply relative;
+}

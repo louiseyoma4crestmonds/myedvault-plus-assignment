@@ -1,0 +1,10 @@
+export type NoteItemProps = {
+  id: string;
+  title: string;
+  summary: string;
+  timestamp: string;
+  viewCallback: (id: string) => void;
+  deleteCallback: (id: string, id2?: any) => void;
+  setCurrentId: (id: string) => void;
+  taskId?: any;
+};

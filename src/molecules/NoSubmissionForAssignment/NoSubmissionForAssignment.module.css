@@ -1,0 +1,27 @@
+.style1 {
+  @apply w-full relative shadow-custom rounded-lg bg-white overflow-hidden flex flex-col items-start justify-start text-left text-sm text-[#1f2a37] mt-4;
+}
+
+.style2 {
+  @apply w-full relative bg-white flex flex-col items-start justify-start text-left text-sm text-[#979797];
+}
+
+.style3 {
+  @apply w-full relative flex flex-col items-center justify-center gap-6 text-center text-xl text-gray-500 px-4 py-16;
+}
+
+.style4 {
+  @apply w-[94px] relative max-h-full;
+}
+
+.style5 {
+  @apply w-full flex flex-col items-center justify-start;
+}
+
+.style6 {
+  @apply w-full flex flex-col items-center justify-center;
+}
+
+.style7 {
+  @apply w-full relative leading-[30px] font-medium;
+}

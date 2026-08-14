@@ -1,0 +1,11 @@
+.topnav1 {
+  @apply w-full h-full flex;
+}
+
+.topnav {
+  @apply overflow-hidden h-screen;
+}
+
+.topnav2 {
+  @apply flex-1 bg-[#F5F5F5];
+}

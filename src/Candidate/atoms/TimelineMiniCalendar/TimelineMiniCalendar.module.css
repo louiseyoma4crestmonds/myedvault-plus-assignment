@@ -1,0 +1,12 @@
+.timelineMiniCalendarContainer {
+  @apply w-16 h-8 bg-crest-transparent rounded px-2 py-0.5 flex items-center gap-1 cursor-pointer;
+}
+.timelineMiniCalendarIcon {
+  @apply mr-1 w-4 h-4 transform duration-200;
+}
+.timelineMiniCalendarIconOpen {
+  @apply rotate-180;
+}
+.timelineMiniCalendarButton {
+  @apply pt-2;
+}

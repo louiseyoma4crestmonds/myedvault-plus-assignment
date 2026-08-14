@@ -1,0 +1,223 @@
+.style1 {
+  @apply px-0 sm:px-4;
+}
+
+.style2 {
+  @apply relative h-[250px] text-[#3c3c3c] bg-white rounded-lg text-left text-[16px] px-4;
+  @apply md:h-[205px];
+}
+
+.style3 {
+  @apply absolute top-8 left-4 right-4 bg-[#F5F5F5] rounded-lg p-4 flex items-start sm:left-8 sm:max-w-[900px];
+}
+
+.style4 {
+  @apply absolute top-[100px] w-full max-w-full sm:max-w-[900px] left-0 sm:left-8;
+  @apply px-4 sm:px-0;
+  @apply box-border;
+}
+
+.style5 {
+  @apply flex flex-col gap-1 w-full;
+}
+
+.style6 {
+  @apply font-medium leading-6;
+}
+
+.style7 {
+  @apply text-[#ff2728];
+}
+
+.style8 {
+  @apply relative flex flex-col gap-3 text-sm cursor-pointer;
+  @apply md:flex-row md:items-center md:gap-4;
+}
+
+.style9 {
+  @apply flex-1 flex items-center justify-between border border-[#dedede] rounded px-2 py-3;
+}
+
+.style10 {
+  @apply inline-block leading-[150%] w-auto max-w-xs;
+}
+
+.style101 {
+  @apply mt-0 sm:mt-0 w-fit flex items-center justify-center gap-1.5 border border-[#4856dd] rounded px-3 sm:px-6 py-3 text-[#4856dd] text-center cursor-pointer;
+}
+
+.style11 {
+  @apply bg-white text-[16px] text-gray-800 rounded-lg mt-4 mb-4;
+}
+
+.style12 {
+  @apply flex flex-col gap-6 p-4 sm:p-8;
+}
+
+.style13 {
+  @apply w-full max-w-[900px] rounded-md bg-[#F5F5F5] p-4;
+}
+
+.style14 {
+  @apply w-full max-w-[900px] flex flex-col gap-6;
+}
+
+.style15 {
+  @apply flex flex-col sm:flex-row sm:gap-5;
+}
+
+.style16 {
+  @apply flex-1 flex flex-col gap-1;
+}
+
+.style17 {
+  @apply text-[16px] font-medium;
+}
+
+.style18 {
+  @apply text-red-500;
+}
+
+.style19 {
+  @apply border border-gray-300 rounded px-3 py-2 text-gray-800 focus:outline-none focus:border-blue-500 transition-colors;
+}
+
+.style20 {
+  @apply flex-1 flex flex-col gap-1 pt-4 sm:pt-0;
+}
+
+.style21 {
+  @apply text-[16px] font-medium;
+}
+
+.style22 {
+  @apply border border-gray-300 rounded px-3 py-2 text-gray-800 focus:outline-none focus:border-blue-500 transition-colors;
+}
+
+.style23 {
+  @apply flex flex-col gap-1;
+}
+
+.style24 {
+  @apply text-[16px] font-medium text-gray-900;
+}
+
+.style25 {
+  @apply w-full border border-gray-300 rounded px-3 py-2 text-gray-800 focus:outline-none focus:border-blue-500 transition-colors resize-none;
+}
+
+.style26 {
+  @apply text-red-500;
+}
+
+.style27 {
+  @apply text-xs text-right text-gray-500;
+}
+
+.style28 {
+  @apply hidden;
+}
+
+.style29 {
+  @apply flex flex-col gap-3;
+}
+
+.style30 {
+  @apply text-[16px] font-medium;
+}
+
+.style31 {
+  @apply w-full border border-dashed border-gray-300 rounded-lg bg-gray-100 flex flex-col items-center justify-center text-center p-8 gap-4;
+}
+
+.style32 {
+  @apply flex flex-col items-center gap-2;
+}
+
+.style33 {
+  @apply block;
+}
+
+.style34 {
+  @apply flex items-center justify-center gap-1 bg-indigo-600 text-white px-6 py-3 rounded text-sm cursor-pointer;
+}
+
+.style35 {
+  @apply bg-gray-50 mt-4;
+}
+
+.style36 {
+  @apply w-full relative rounded-lg bg-gray-100 border border-dashed border-gray-300 box-border flex flex-col items-start justify-start p-6 gap-8 text-left text-lg text-gray-700;
+}
+
+.style37 {
+  @apply w-full rounded-lg bg-white flex flex-col sm:flex-row sm:items-center sm:justify-between p-4 sm:gap-8 text-sm text-gray-900;
+}
+
+.style38 {
+  @apply w-12 h-12 relative;
+}
+
+.style39 {
+  @apply absolute top-0 left-0 rounded bg-gray-100 border border-gray-200 w-12 h-12 box-border;
+}
+
+.style40 {
+  @apply flex-1 rounded-lg flex flex-col items-center justify-center text-base;
+}
+
+.style41 {
+  @apply flex flex-col items-start justify-start w-full;
+}
+
+.style42 {
+  @apply relative leading-[130%] flex items-center truncate max-w-full sm:max-w-[380px];
+}
+
+.style43 {
+  @apply flex flex-col sm:flex-row items-center justify-center text-sm text-gray-500;
+}
+
+.style44 {
+  @apply relative leading-[150%];
+}
+
+.style45 {
+  @apply flex flex-row items-center justify-start gap-2 text-indigo-600;
+}
+
+.style47 {
+  @apply flex flex-row items-center justify-start gap-2 text-red-600;
+}
+
+.style46 {
+  @apply rounded-lg border border-indigo-600 flex flex-row justify-between items-center py-2 px-4 gap-2 sm:gap-1 cursor-pointer;
+}
+
+.style48 {
+  @apply rounded-lg border border-red-600 flex flex-row justify-between items-center py-2 px-4 gap-2 sm:gap-1 cursor-pointer;
+}
+
+.style49 {
+  @apply relative flex flex-col sm:flex-row items-start justify-between gap-0 text-center text-base text-[#ff352d] my-4 mx-4 sm:mx-0 sm:mt-0 mb-4;
+}
+
+.style50 {
+  @apply w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-start justify-start sm:gap-[150px] pb-3 sm:pb-0;
+}
+
+.style52 {
+  @apply w-full sm:w-auto rounded border border-[#ff352d] flex items-center justify-center py-[14px] px-8 cursor-pointer;
+}
+
+.style53 {
+  @apply w-full sm:w-auto flex flex-col sm:flex-row items-center justify-end gap-2;
+}
+
+.style54 {
+  @apply w-full sm:w-auto rounded border border-[#4856dd] py-[14px] px-8 cursor-pointer;
+}
+
+.style55 {
+  @apply flex items-center justify-center w-full sm:w-auto rounded bg-[#4856dd] py-[14px] px-6 text-white cursor-pointer;
+}

@@ -1,0 +1,28 @@
+.DropableBar {
+  @apply h-fit bg-white  font-medium border-b  py-4 pl-4;
+}
+
+/* Style Variant */
+.DropableBarHeading {
+  @apply text-xl font-semibold;
+}
+
+.DropableBarItem {
+  @apply text-base cursor-pointer;
+}
+
+/* style width */
+
+.normalWidth {
+}
+
+.fullWidth {
+}
+
+.DropableBarChild {
+  @apply h-fit w-full bg-white pt-1 pb-8 hidden;
+}
+
+.collapsedDropableBarChild {
+  @apply h-fit w-full bg-white pt-1 pb-8;
+}

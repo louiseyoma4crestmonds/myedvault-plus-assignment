@@ -1,0 +1,42 @@
+.frame {
+  @apply w-full min-h-[131px] overflow-y-auto border-[0.5px]  border-[#C2C2C2] rounded-md p-4 flex flex-col justify-between;
+}
+.detailFrame {
+  @apply w-full h-full flex flex-col justify-between;
+}
+
+.titleArea {
+  @apply w-full flex justify-between font-bold text-[18px] text-[#262626] phone:text-[16px];
+}
+.middleArea {
+  @apply w-full h-[21px] flex text-[#7B7B7B] gap-x-6;
+}
+.bottomArea {
+  @apply w-full h-[30px] flex;
+}
+.flexItems {
+  @apply flex gap-x-2 items-center;
+}
+.taskDetails {
+  @apply w-full h-[65%]  flex flex-col justify-between;
+}
+.taskArea {
+  @apply w-full flex flex-col mt-4 gap-y-2;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.5;
+  }
+}
+
+.blinkBorder {
+  @apply border-[#FF0000] border-solid animate-pulse;
+}
+.normalBorder {
+  @apply border-[#C2C2C2];
+}

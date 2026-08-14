@@ -1,0 +1,23 @@
+.container {
+  @apply w-56 pb-4 bg-white rounded-lg border border-stone-300 shadow-lg inline-flex flex-col justify-start items-center gap-4 overflow-hidden;
+}
+
+.optionsWrapper {
+  @apply w-full self-stretch flex flex-col justify-start items-start;
+}
+
+.optionItem {
+  @apply w-full cursor-pointer;
+}
+
+.markAsReadWrapper {
+  @apply w-full self-stretch h-12 px-5 py-4 border-b-[0.40px] border-stone-300 inline-flex justify-start items-center gap-2;
+}
+
+.markAsReadText {
+  @apply justify-start text-neutral-800 text-sm font-normal leading-5;
+}
+
+.viewProfileWrapper {
+  @apply self-stretch px-4 flex flex-col justify-start items-start gap-2.5;
+}

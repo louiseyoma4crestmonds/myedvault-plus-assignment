@@ -1,0 +1,3 @@
+.buttonObject {
+  @apply w-6 h-6  rounded-full flex justify-center items-center cursor-pointer;
+}

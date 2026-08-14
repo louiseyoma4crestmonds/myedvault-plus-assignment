@@ -1,0 +1,21 @@
+.frame {
+  @apply w-full h-auto;
+}
+/* h-screen overflow-y-auto  */
+
+.titleBar {
+  @apply w-full h-10 text-3xl font-medium text-crest-black pl-2 capitalize;
+}
+.navFrame {
+  @apply w-full flex justify-center phone:justify-between phone:mt-2;
+}
+.navBar {
+  @apply w-[99%] h-14 bg-crest-white;
+}
+
+.bodyFrame {
+  @apply w-full  phone:h-[720px] flex justify-center;
+}
+.mainBody {
+  @apply w-[99%]  bg-crest-white mt-4 flex flex-col rounded-lg;
+}

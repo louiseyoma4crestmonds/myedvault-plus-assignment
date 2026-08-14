@@ -1,0 +1,7 @@
+.feature1 {
+  @apply w-full flex flex-row items-center justify-start pt-4 pr-1 pb-1 pl-1;
+}
+
+.feature2 {
+  @apply w-[240px] relative leading-[150%] inline-block;
+}

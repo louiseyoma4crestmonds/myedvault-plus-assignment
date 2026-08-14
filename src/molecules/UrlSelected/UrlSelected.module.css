@@ -1,0 +1,63 @@
+.style1 {
+  @apply mx-4 sm:mx-0 bg-white rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 inline-flex flex-col justify-start items-start sm:w-[652px] w-full;
+}
+
+.style2 {
+  @apply self-stretch p-6 inline-flex justify-start items-center;
+}
+
+.style3 {
+  @apply flex-1 flex justify-start items-center;
+}
+
+.style4 {
+  @apply justify-start text-neutral-800 text-lg font-bold leading-relaxed;
+}
+
+.style5 {
+  @apply cursor-pointer p-1;
+}
+
+.style6 {
+  @apply self-stretch h-px bg-neutral-200;
+}
+
+.style7 {
+  @apply self-stretch px-6 py-8 flex flex-col justify-start items-start gap-8;
+}
+
+.style8 {
+  @apply self-stretch flex flex-col justify-start items-start gap-8;
+}
+
+.style9 {
+  @apply self-stretch flex flex-col justify-start items-start gap-1;
+}
+
+.style10 {
+  @apply self-stretch justify-start text-neutral-800 text-base font-medium leading-normal;
+}
+
+.style11 {
+  @apply self-stretch w-full px-3 py-1.5 bg-white rounded outline outline-1 outline-stone-300 inline-flex justify-start items-center gap-1;
+}
+
+.style12 {
+  @apply flex-1 min-w-0 justify-start text-neutral-700 text-sm font-normal leading-tight break-all whitespace-normal;
+}
+
+.style13 {
+  @apply self-stretch h-px bg-stone-300;
+}
+
+.style14 {
+  @apply self-stretch p-6 inline-flex justify-between items-center;
+}
+
+.style15 {
+  @apply px-6 py-3 rounded text-indigo-600 outline outline-1 outline-offset-[-1px] outline-indigo-600 flex justify-center items-center gap-2.5 cursor-pointer;
+}
+
+.style16 {
+  @apply px-6 py-3 bg-indigo-600 text-white rounded flex justify-center items-center gap-2.5 cursor-pointer;
+}

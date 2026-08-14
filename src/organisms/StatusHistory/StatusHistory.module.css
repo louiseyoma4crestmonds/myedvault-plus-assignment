@@ -1,0 +1,100 @@
+.container {
+  @apply w-96 p-4 bg-white rounded-lg outline outline-1 outline-offset-[-1px] outline-neutral-200 flex flex-col gap-4 overflow-hidden md:pb-0 md:pr-0;
+}
+
+.header {
+  @apply self-stretch inline-flex items-center;
+}
+
+.title {
+  @apply flex-1 text-black text-xl font-bold leading-normal;
+}
+
+.mobileToggle {
+  @apply block md:hidden;
+}
+
+.divider {
+  @apply self-stretch h-px bg-neutral-100;
+}
+
+.content {
+  @apply flex-1 w-full overflow-y-auto pr-2 max-h-48;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.content::-webkit-scrollbar {
+  display: none;
+}
+
+.container:hover .content {
+  scrollbar-width: thin;
+}
+
+.container:hover .content::-webkit-scrollbar {
+  display: block;
+  width: 6px;
+}
+
+.container:hover .content::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.container:hover .content::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.container:hover .content::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.loadingState {
+  @apply flex justify-center items-center h-20;
+}
+
+.loadingText {
+  @apply text-gray-500 text-sm;
+}
+
+.errorState {
+  @apply flex justify-center items-center h-20;
+}
+
+.errorText {
+  @apply text-red-500 text-sm;
+}
+
+.emptyState {
+  @apply flex justify-center items-center h-20;
+}
+
+.emptyText {
+  @apply text-gray-500 text-sm;
+}
+
+.historyList {
+  @apply overflow-y-auto pr-1;
+  scrollbar-width: thin;
+  scrollbar-color: #9ca3af #e5e7eb;
+}
+
+.historyList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.historyList::-webkit-scrollbar-track {
+  background: #e5e7eb;
+  border-radius: 3px;
+}
+
+.historyList::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 3px;
+}
+
+.historyList::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}

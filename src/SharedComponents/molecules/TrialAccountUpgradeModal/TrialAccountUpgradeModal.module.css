@@ -1,0 +1,20 @@
+.frame {
+  @apply w-[50%]  phone:w-full  flex flex-col bg-crest-white rounded-lg;
+}
+
+.innerFrame {
+  @apply w-full px-4 phone:pt-0 pb-8 phone:pb-0  flex phone:w-full phone:flex-col phone:absolute phone:h-[80%] phone:bottom-0 phone:overflow-y-hidden;
+}
+.leftPane {
+  @apply w-[30%] phone:invisible phone:w-0 phone:h-0  py-4 phone:py-0 phone:w-full phone:flex phone:flex-col;
+}
+
+.rightPane {
+  @apply w-[70%]  phone:flex phone:flex-col phone:pt-2 phone:w-full  phone:bg-crest-white phone:h-[85%];
+}
+.rightInner {
+  @apply w-full phone:overflow-y-auto  phone:flex phone:flex-col;
+}
+.mobileButtonArea {
+  @apply w-full h-[50px] flex justify-center items-center;
+}

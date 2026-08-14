@@ -1,0 +1,11 @@
+.container {
+  @apply self-stretch justify-start;
+}
+
+.label {
+  @apply text-neutral-800 text-lg font-bold font-['GT_Walsheim_Pro'] leading-7;
+}
+
+.text {
+  @apply text-neutral-800 text-lg font-normal font-['GT_Walsheim_Pro'] leading-7;
+}

@@ -1,0 +1,58 @@
+.navigationContainer {
+  @apply bg-white  py-6;
+}
+
+@screen desktop {
+  .navigationContainer {
+    @apply flex flex-col justify-between px-8 pb-8 pt-16 fixed left-0 top-0 bottom-0 bg-white h-screen w-[280px];
+  }
+}
+@screen laptop {
+  .navigationContainer {
+    @apply flex flex-col justify-between px-8 pb-8 pt-16 fixed left-0 top-0 bottom-0 bg-white h-screen w-[280px];
+  }
+}
+
+.navigationBrand {
+  @apply block w-[140px] h-[32px];
+}
+
+.sidebarContainer {
+  @apply hidden;
+}
+
+@screen phone {
+  .sidebarContainer {
+    @apply flex flex-col justify-between w-[88%] px-4 pb-8 pt-8 fixed top-0 bg-white z-[90] -translate-x-6 transition-transform duration-1000;
+  }
+}
+
+@screen tablet {
+  .sidebarContainer {
+    @apply flex flex-col justify-between px-8 pb-8 pt-8 fixed top-0 bg-white z-[90] w-[340px] translate-x-64 transition-transform duration-1000;
+  }
+}
+
+@screen laptop {
+  .sidebarContainer {
+    @apply flex flex-col justify-between px-4 pb-8 pt-8 fixed left-0 top-0 bottom-0 bg-white h-screen w-[290px];
+  }
+}
+
+@screen desktop {
+  .sidebarContainer {
+    @apply flex flex-col justify-between px-4 pb-8 pt-8 fixed left-0 top-0 bottom-0 bg-white h-screen w-[290px];
+  }
+}
+
+.sidebarBrand {
+  @apply ml-2 mb-10 phone:hidden tablet:hidden;
+}
+
+.sidebarPrimaryNav {
+  @apply phone:h-screen flex flex-col px-4 gap-4;
+}
+
+.sidebar_header {
+  @apply visible flex items-center justify-between laptop:hidden tablet:hidden desktop:hidden plasma:hidden;
+}

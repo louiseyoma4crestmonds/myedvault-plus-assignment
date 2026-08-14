@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full flex flex-col;
+}
+.botton1 {
+  @apply w-[120px] p-2 text-[16px] bg-[#EDEEFC] text-[#4856DD] flex items-center justify-center;
+}

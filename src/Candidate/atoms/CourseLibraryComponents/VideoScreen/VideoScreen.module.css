@@ -1,0 +1,16 @@
+.frame {
+  @apply w-full  aspect-[calc(4*3)/6.8]  flex items-center justify-center phone:h-[282px] rounded-lg  phone:rounded-none;
+}
+/* aspect-[calc(4*3)/6]    aspect-[calc(4*3)/6.8] */
+.videoControl {
+  @apply w-full max-w-full h-full rounded-lg phone:rounded-none;
+}
+/* 
+.videoFrame {
+  @apply w-full h-auto  phone:h-[50%];
+}
+.videoControl {
+  @apply w-full max-w-full h-full rounded-lg phone:rounded-none;
+}
+
+*/

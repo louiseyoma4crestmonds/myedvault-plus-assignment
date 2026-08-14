@@ -1,0 +1,11 @@
+.linkWrapper {
+  @apply self-stretch pl-3 pr-2 py-3 bg-slate-50 rounded-bl-xl rounded-br-xl border-indigo-50 inline-flex justify-between items-center cursor-pointer hover:bg-slate-100 transition-colors;
+}
+
+.linkText {
+  @apply text-center justify-center text-neutral-600 text-sm font-normal leading-none;
+}
+
+.iconWrapper {
+  @apply w-4 h-4 flex items-center justify-center;
+}

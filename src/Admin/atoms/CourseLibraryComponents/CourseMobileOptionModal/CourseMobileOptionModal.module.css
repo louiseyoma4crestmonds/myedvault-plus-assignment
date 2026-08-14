@@ -1,0 +1,10 @@
+.frame {
+  @apply w-[90%]  bg-white rounded-[8px] p-[20px] flex flex-col gap-y-[16px];
+}
+.titleArea {
+  @apply w-full  flex justify-between border-b-[1px] border-[#F0F0F0];
+}
+.controlArea {
+  @apply w-full h-[40px] flex justify-between;
+}
+/* gap-x-[12px] */

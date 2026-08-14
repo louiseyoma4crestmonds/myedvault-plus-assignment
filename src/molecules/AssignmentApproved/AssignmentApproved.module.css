@@ -1,0 +1,23 @@
+.container {
+  @apply px-6 py-8 bg-white rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 inline-flex flex-col justify-center items-center gap-4 mx-4;
+}
+
+.content {
+  @apply self-stretch flex flex-col justify-start items-end gap-8;
+}
+
+.mainContent {
+  @apply self-stretch flex flex-col justify-start items-center gap-12;
+}
+
+.imageSection {
+  @apply flex flex-col justify-start items-center gap-4;
+}
+
+.textSection {
+  @apply flex flex-col justify-start items-center gap-2;
+}
+
+.title {
+  @apply justify-start text-neutral-800 text-xl sm:text-2xl font-medium font-['GT_Walsheim_Pro'] leading-loose whitespace-nowrap;
+}

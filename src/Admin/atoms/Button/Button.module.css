@@ -1,0 +1,144 @@
+.btn {
+  @apply inline-flex items-center h-[44px]  text-[16px] phone:text-[14px]   px-4 py-3 rounded-md font-normal ease-in-out duration-300;
+}
+
+.btn svg {
+  @apply inline-block mr-3;
+}
+
+.btn:disabled:hover {
+  @apply animate-shake;
+}
+
+/* Button Widths */
+.btnFull {
+  @apply w-full;
+}
+
+/* Buttorn Width New Implementation */
+.btnLarge {
+  @apply w-56;
+}
+
+.btnMedium {
+  @apply w-28;
+}
+
+.btnAuto {
+  @apply w-auto;
+}
+
+/* ===============================================================================================*/
+
+/* Button Variants New Implementations */
+
+/* Primary variant */
+.btnPrimary {
+  @apply rounded py-3.5 border;
+}
+
+/* Button Color New Implementation */
+
+/* Purple */
+.btnColorPurple {
+  @apply bg-[#663ac9] text-white py-2.5;
+}
+
+.btnColorPurple:hover {
+  @apply text-white;
+}
+
+/* Red */
+.primaryRed500 {
+  @apply bg-red500 text-white;
+}
+
+.secondaryRed500 {
+  @apply border border-red500  text-red500;
+}
+
+/* Blue */
+.primaryBlue500 {
+  @apply bg-blue500 text-white;
+}
+
+.secondaryBlue500 {
+  @apply border border-blue500  text-blue500;
+}
+
+/* Green */
+.btnColorGreenSecondary {
+  @apply bg-green50 text-green900 border border-green400;
+}
+
+/* Purple/Primary two */
+.btnColorPrimaryTwoSecondary {
+  @apply bg-primaryTwo50 text-primaryTwo900 border border-primaryTwo300;
+}
+
+.primaryPrimaryTwo500 {
+  @apply bg-[#4856DD] text-white;
+}
+.saasPrimaryBlue {
+  @apply bg-saasPrimaryBlue text-white;
+}
+.knowledgeBasePrimaryBlue {
+  @apply w-full h-[48px] text-start bg-saasPrimaryBlue text-white;
+}
+.knowledgeBaseSecondary {
+  @apply w-full h-[48px] text-start border border-[#DEDEDE] text-[#262626];
+}
+.knowledgeBaseTabPrimary {
+  @apply h-[48px] text-[14px] inline-block border border-[#E5E7EB] text-[#4856DD] bg-[#E5E7EB] font-semibold;
+}
+.knowledgeBaseTabSecondary {
+  @apply h-[48px] text-[14px] inline-block border border-[#E5E7EB] text-[#1F2A37] bg-[#E5E7EB];
+}
+.disabledBtn {
+  @apply opacity-50 cursor-default;
+}
+
+.secondaryPrimaryTwo500 {
+  @apply border border-saasPrimaryBlue bg-none text-saasPrimaryBlue;
+}
+
+/* Black */
+.primaryBlack500 {
+  @apply bg-black500 text-white;
+}
+
+.secondaryBlack500 {
+  @apply border border-black500 bg-white text-black500;
+}
+.landingPrimary {
+  @apply bg-[#4856DD] text-white rounded-2xl;
+}
+.landingPrimary2 {
+  @apply w-full bg-[#4856DD] text-white rounded-md;
+}
+.landingSecondary {
+  @apply border border-[#4856DD]  text-[#4856DD] rounded-2xl;
+}
+.landingSecondary2 {
+  @apply w-full border border-[#4856DD]  text-[#4856DD] rounded-md;
+}
+.courseProgress {
+  @apply w-full h-[48px] phone:h-[34px]  flex justify-center items-center border border-[#FC4409] text-[#FC4409];
+}
+.courseNotStarted {
+  @apply w-full h-[48px] phone:h-[34px]  flex justify-center items-center border border-[#4856DD] text-[#4856DD];
+}
+.courseCompleted {
+  @apply w-full h-[48px] phone:h-[34px]  flex justify-center items-center border border-[#05AA4B] text-[#05AA4B];
+}
+.courseBatchDelete {
+  @apply w-full h-[32px] flex justify-center items-center bg-[#FF2728] text-[14px] text-[#FFFFFF];
+}
+
+.courseBatchDeleteActive {
+  @apply w-full h-[32px] flex justify-center items-center bg-[#FF352D] text-[14px] text-[#FFFFFF];
+}
+
+.zoomBtn {
+  @apply w-full h-[44px] phone:h-[34px]  flex justify-center items-center border border-[#C2C2C2] text-[#262626];
+}

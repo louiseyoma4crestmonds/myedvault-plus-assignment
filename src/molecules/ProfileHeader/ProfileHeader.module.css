@@ -1,0 +1,31 @@
+.container {
+  @apply self-stretch relative inline-flex md:flex-row flex-col justify-start items-start md:items-center gap-4;
+}
+
+.avatar {
+  @apply w-20 h-20 md:w-24 md:h-24 rounded-full border-[0.50px] border-zinc-100;
+}
+
+.statusWrapper {
+  @apply w-5 h-5 md:w-4 md:h-4 absolute md:left-[70px] md:top-[76px] left-[68px] top-[70px];
+}
+
+.statusIndicator {
+  @apply w-full h-full left-0 top-0 absolute bg-green-600 rounded-full border border-neutral-50;
+}
+
+.infoWrapper {
+  @apply flex-1 inline-flex flex-col justify-center items-start gap-3;
+}
+
+.textGroup {
+  @apply self-stretch flex flex-col justify-start items-start gap-1;
+}
+
+.name {
+  @apply self-stretch justify-start text-neutral-800 text-2xl font-bold font-['GT_Walsheim_Pro'] leading-7;
+}
+
+.role {
+  @apply self-stretch justify-start text-neutral-600 text-base font-normal font-['GT_Walsheim_Pro'] leading-6;
+}

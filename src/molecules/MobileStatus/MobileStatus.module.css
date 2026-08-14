@@ -1,0 +1,27 @@
+.container {
+  @apply relative flex items-center;
+}
+
+.trigger {
+  @apply flex items-center px-3 py-2 border border-gray-300 rounded cursor-pointer bg-white;
+}
+
+.triggerContent {
+  @apply flex items-center text-xs text-gray-800;
+}
+
+.triggerIcon {
+  @apply mr-2;
+}
+
+.triggerLabel {
+  @apply ml-1 whitespace-nowrap;
+}
+
+.dropdownIcon {
+  @apply ml-2;
+}
+
+.dropdownMenu {
+  @apply absolute top-full right-0 z-50 mt-1;
+}

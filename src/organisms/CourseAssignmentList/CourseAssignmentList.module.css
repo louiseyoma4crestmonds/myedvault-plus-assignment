@@ -1,0 +1,7 @@
+.style1 {
+  @apply self-stretch inline-flex justify-start items-start;
+}
+
+.style2 {
+  @apply hidden sm:flex sm:flex-col sm:w-full;
+}

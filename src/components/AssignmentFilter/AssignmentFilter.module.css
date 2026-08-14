@@ -1,0 +1,19 @@
+.style1 {
+  @apply w-full sm:w-auto rounded bg-[#fafafa] box-border h-11 flex flex-row items-center justify-between py-3 px-2 text-[#3c3c3c] gap-2 border-[1px] border-solid border-[#e9e9e9];
+}
+
+.style2 {
+  @apply flex-1 rounded flex flex-row items-center justify-center py-1 px-4 cursor-pointer text-center;
+}
+
+.style3 {
+  @apply bg-[#4856dd] text-white;
+}
+
+.style4 {
+  @apply hover:bg-gray-100;
+}
+
+.style5 {
+  @apply relative leading-[150%] text-sm sm:text-base w-full text-center whitespace-nowrap;
+}

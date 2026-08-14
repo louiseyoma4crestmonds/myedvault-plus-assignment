@@ -1,0 +1,9 @@
+.VidCommentWrapper {
+  @apply flex gap-8 items-center mb-6;
+}
+.VidCommentName {
+  @apply text-crest-black text-xl font-medium;
+}
+.VidCommentText {
+  @apply text-crest-gray text-base font-normal;
+}

@@ -1,0 +1,13 @@
+.frame {
+  @apply w-[99.8%] h-[calc(100vh-140px)] phone:h-[calc(100vh-200px)]  mt-0.5 ml-0.5 flex justify-center items-center;
+}
+.topPane {
+  @apply w-full h-[8%] flex justify-between phone:h-auto phone:flex-col-reverse phone:gap-y-6;
+}
+.batchDeleteArea {
+  @apply w-full  flex justify-between items-center px-8 phone:p-4;
+}
+
+.searchInput {
+  @apply w-full h-full z-10 bg-white text-sm absolute bg-opacity-0  outline-none px-4;
+}

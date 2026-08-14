@@ -1,0 +1,15 @@
+.container {
+  @apply w-full px-5 py-4 border-b border-neutral-200 flex justify-between items-start gap-6;
+}
+.container:first-child {
+  @apply pt-0;
+}
+.leftWrapper {
+  @apply w-[300px] flex gap-2 flex-1 items-start;
+}
+.avatarWrapper {
+  @apply relative shrink-0 self-start;
+}
+.contentCol {
+  @apply flex flex-col gap-1 min-w-0;
+}

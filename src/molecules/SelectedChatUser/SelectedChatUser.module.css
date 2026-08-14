@@ -1,0 +1,23 @@
+.container {
+  @apply relative mx-2 h-[calc(100vh-11rem)] sm:h-[calc(100vh-20rem)];
+}
+
+.card {
+  @apply w-full mt-4 bg-neutral-100 rounded-lg border-r-4 border-[#4856DD] flex justify-start items-center gap-2;
+}
+
+.cardContent {
+  @apply w-full px-3 py-2 flex items-center gap-3;
+}
+
+.userInfo {
+  @apply flex-1 flex flex-col;
+}
+
+.time {
+  @apply ml-auto mt-1.5 text-right text-neutral-800 text-sm font-normal leading-5 self-start;
+}
+
+.widgetWrapper {
+  @apply absolute bottom-[45px] right-0 z-50;
+}

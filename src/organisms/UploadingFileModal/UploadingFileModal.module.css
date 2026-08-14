@@ -1,0 +1,44 @@
+.modalContainer {
+  @apply p-10 bg-white rounded-lg outline outline-1 outline-offset-[-0.50px] outline-neutral-200 flex flex-col justify-center items-start gap-6 mx-4 sm:mx-0 max-w-md w-full;
+}
+
+.contentWrapper {
+  @apply flex flex-col justify-start items-center gap-10 w-full;
+}
+
+.headerSection {
+  @apply flex flex-col justify-start items-center gap-4 w-full;
+}
+
+.uploadTitle {
+  @apply text-center justify-center text-neutral-800 text-xl font-medium leading-loose;
+}
+
+.progressBarContainer {
+  @apply w-full max-w-96 h-2 relative rounded;
+}
+
+.progressBarBackground {
+  @apply w-full h-2 left-[1px] top-[0.50px] absolute bg-indigo-50 rounded-lg;
+}
+
+.progressBarFill {
+  @apply h-2 left-[1px] top-[0.50px] absolute bg-indigo-600 rounded-lg transition-all duration-300 ease-out;
+  max-width: calc(100% - 2px);
+}
+
+.statusSection {
+  @apply inline-flex justify-center items-center gap-2;
+}
+
+.progressText {
+  @apply justify-start text-indigo-600 text-base font-medium leading-normal;
+}
+
+.separator {
+  @apply w-1 h-1 bg-neutral-500 rounded-full;
+}
+
+.timeText {
+  @apply justify-start text-neutral-500 text-base font-normal leading-normal;
+}

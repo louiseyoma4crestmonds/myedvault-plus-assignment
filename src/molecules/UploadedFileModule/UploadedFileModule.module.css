@@ -1,0 +1,55 @@
+.style35 {
+  @apply bg-gray-50 mt-4;
+}
+
+.style36 {
+  @apply w-full relative rounded-lg bg-gray-100 border border-dashed border-gray-300 box-border flex flex-col items-start justify-start p-6 gap-8 text-left text-lg text-gray-700;
+}
+
+.style37 {
+  @apply w-full rounded-lg bg-white flex flex-col sm:flex-row sm:items-center sm:justify-between p-4 sm:gap-8 text-sm text-gray-900;
+}
+
+.style38 {
+  @apply w-12 h-12 relative;
+}
+
+.style39 {
+  @apply absolute top-0 left-0 rounded bg-gray-100 border border-gray-200 w-12 h-12 box-border;
+}
+
+.style40 {
+  @apply flex-1 rounded-lg flex flex-col items-center justify-center text-base;
+}
+
+.style41 {
+  @apply flex flex-col items-start justify-start w-full;
+}
+
+.style42 {
+  @apply relative leading-[130%] flex items-center truncate max-w-full sm:max-w-[380px];
+}
+
+.style43 {
+  @apply flex flex-col sm:flex-row items-center justify-center text-sm text-gray-500;
+}
+
+.style44 {
+  @apply relative leading-[150%];
+}
+
+.style45 {
+  @apply flex flex-row items-center justify-start gap-2 text-indigo-600;
+}
+
+.style46 {
+  @apply rounded-lg border border-indigo-600 flex flex-row justify-center items-center py-2 px-4 gap-2 sm:gap-1 cursor-pointer min-w-[140px] whitespace-nowrap;
+}
+
+.style47 {
+  @apply flex flex-row items-center justify-start gap-2 text-red-600;
+}
+
+.style48 {
+  @apply rounded-lg border border-red-600 flex flex-row justify-center items-center py-2 px-7 gap-2 sm:gap-1 cursor-pointer;
+}

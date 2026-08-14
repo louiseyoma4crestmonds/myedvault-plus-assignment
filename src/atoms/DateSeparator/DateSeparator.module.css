@@ -1,0 +1,27 @@
+.container {
+  @apply flex justify-center my-2;
+}
+
+.badge {
+  @apply px-2 py-1 rounded inline-flex justify-center items-center gap-2.5;
+}
+
+.badgeToday {
+  @apply bg-neutral-200;
+}
+
+.badgeDefault {
+  @apply bg-zinc-100;
+}
+
+.text {
+  @apply text-center justify-start text-neutral-600 font-normal font-['GT_Walsheim_Pro'];
+}
+
+.textToday {
+  @apply text-base leading-6;
+}
+
+.textDefault {
+  @apply text-xs leading-4;
+}

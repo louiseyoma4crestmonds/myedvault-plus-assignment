@@ -1,0 +1,19 @@
+.optionWrapper {
+  @apply self-stretch flex items-center gap-2 cursor-pointer;
+}
+
+.radioBase {
+  @apply w-4 h-4 rounded flex items-center justify-center;
+}
+
+.radioSelected {
+  @apply bg-blue-500;
+}
+
+.radioUnselected {
+  @apply bg-transparent border border-neutral-500;
+}
+
+.optionLabel {
+  @apply text-neutral-800 text-xs font-normal leading-none;
+}

@@ -1,0 +1,47 @@
+.cardWrapper {
+  @apply w-full py-6 bg-white rounded-lg border border-dashed border-indigo-600 flex flex-col justify-center items-center gap-2.5;
+}
+
+.contentWrapper {
+  @apply w-full flex flex-col justify-start items-center gap-6;
+}
+
+.textGroup {
+  @apply flex flex-col justify-start items-center gap-1.5;
+}
+
+.titleWrapper {
+  @apply text-center justify-center;
+}
+
+.titleMain {
+  @apply text-indigo-600 text-sm font-bold leading-tight;
+}
+
+.titleSecondary {
+  @apply text-neutral-800 text-sm font-normal leading-tight;
+}
+
+.subtitle {
+  @apply text-neutral-500 text-sm font-normal leading-tight;
+}
+
+.fileInfoWrapper {
+  @apply text-center justify-center;
+}
+
+.fileInfoText {
+  @apply text-neutral-500 text-sm font-normal leading-tight;
+}
+
+.fileInfoHighlight {
+  @apply text-neutral-800 text-sm font-bold leading-tight;
+}
+
+.uploadButtonWrapper {
+  @apply self-stretch w-auto max-w-xs mx-auto sm:w-auto sm:px-[80px] px-16 py-3 rounded outline outline-1 outline-offset-[-1px] outline-indigo-600 flex justify-center items-center gap-1 sm:gap-1.5;
+}
+
+.uploadButtonText {
+  @apply text-center justify-center text-indigo-600 text-sm font-normal leading-none;
+}

@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full h-auto p-4 phone:px-0 flex flex-col;
+}
+.topImage {
+  @apply w-full;
+}

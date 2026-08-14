@@ -1,0 +1,70 @@
+.frame {
+  @apply w-full h-full flex-col;
+}
+/* p-[24px] phone:px-[0px] overflow-y-auto flex justify-center items-center */
+
+.innerFrameMain {
+  @apply w-full h-[85%] p-[24px] phone:px-[0px] overflow-y-auto flex justify-center items-center;
+}
+
+.innerFrame {
+  @apply w-[85%]  mt-20  p-[32px] phone:px-[16px] rounded-[16px] border-[1px] border-[#F5F5F5]  flex gap-x-[20px] gap-y-[40px] shadow-md flex-col;
+}
+.topArea {
+  @apply w-full h-[36px] flex justify-between items-center;
+}
+.topLeft {
+  @apply w-1/2 h-full text-[#555555] font-bold text-[24px] phone:text-[18px] phone:flex phone:items-center;
+}
+/* .topLeft {
+  @apply w-1/2 h-full;
+} */
+.timeLeft {
+  @apply text-lg font-normal mr-2;
+}
+.timerStyle {
+  @apply px-[14px] h-[36px] bg-black rounded-md text-white  flex gap-x-2 flex-row justify-center items-center;
+}
+.timer1 {
+  @apply text-[16px] phone:text-[14px] font-bold;
+}
+.questionPane {
+  @apply w-full px-[24px] py-[20px] rounded-[12px] bg-[#EDEEFC99] flex flex-col justify-between gap-y-[16px];
+}
+.question {
+  @apply w-full text-[24px] phone:text-[18px] text-[#262626];
+}
+.category {
+  @apply w-full text-[16px] text-[#4856DD] font-medium;
+}
+.questionOptionFrame {
+  @apply w-full h-[58px] phone:h-[52px] py-1 cursor-pointer rounded-[15px] phone:rounded-[12px] border border-crest-gray rounded-lg gap-x-[33px] border-opacity-40  px-4 flex items-center;
+}
+.optionSection {
+  @apply w-full flex flex-col gap-y-[20px];
+}
+.checkBox {
+  @apply w-[24px] h-[24px];
+}
+.answer {
+  @apply w-[96%] text-[18px] text-[#262626];
+}
+.optionFrameInner {
+  @apply w-full  flex flex-col gap-y-[20px];
+}
+
+.controlPanel {
+  @apply w-full h-[40px] flex gap-x-8 items-center justify-end;
+}
+.controlPanelMobile {
+  @apply w-full h-[40px] flex items-center;
+}
+.gameOverFrame {
+  @apply w-1/4 phone:w-11/12 h-20 bg-crest-red rounded-md p-1;
+}
+.gameOverFrameInner {
+  @apply w-full h-full bg-crest-white rounded-md;
+}
+.timeUpFrame {
+  @apply w-full h-full flex justify-center items-center font-bold text-crest-red text-4xl;
+}

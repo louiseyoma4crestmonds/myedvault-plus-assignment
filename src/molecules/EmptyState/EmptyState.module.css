@@ -1,0 +1,19 @@
+.container {
+  @apply w-full flex-1 flex items-center my-[100px] px-[50px] justify-center;
+}
+
+.contentWrapper {
+  @apply flex flex-col w-full max-w-2xl items-center gap-6;
+}
+
+.textWrapper {
+  @apply w-[400px] text-center space-y-3;
+}
+
+.title {
+  @apply text-neutral-800 text-2xl font-bold leading-9;
+}
+
+.description {
+  @apply text-neutral-600 text-xl font-normal leading-8;
+}

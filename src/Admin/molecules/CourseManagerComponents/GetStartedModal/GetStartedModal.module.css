@@ -1,0 +1,6 @@
+.frame {
+  @apply w-full h-[95%]  pt-7  phone:py-4;
+}
+.innerFrame {
+  @apply w-full h-full bg-crest-white rounded-lg flex justify-center items-center flex-col;
+}

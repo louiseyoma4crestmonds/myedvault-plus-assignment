@@ -1,0 +1,50 @@
+/* OpenAssignmentsCard.module.css */
+
+.container {
+  @apply flex-1 bg-white rounded-lg p-4 flex flex-col gap-4;
+}
+
+.header {
+  @apply font-bold text-neutral-800;
+}
+
+.chartWrapper {
+  @apply relative w-full h-44 flex items-center justify-center mb-4;
+}
+
+.centerLabel {
+  @apply absolute inset-0 flex items-center justify-center pointer-events-none text-2xl font-bold;
+}
+
+.legendContainer {
+  @apply flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-xs;
+}
+
+.legendItem {
+  @apply flex items-center gap-2;
+}
+
+.legendColor {
+  @apply w-3 h-3 rounded-full;
+}
+
+.legendText {
+  @apply text-xs;
+}
+
+.legendTextStrong {
+  @apply font-bold;
+}
+
+/* Optional: color variants for the dots */
+.legendColorNew {
+  @apply bg-indigo-500;
+}
+
+.legendColorPending {
+  @apply bg-pink-400;
+}
+
+.legendColorNotSubmitted {
+  @apply bg-gray-300;
+}
